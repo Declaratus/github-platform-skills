@@ -104,7 +104,7 @@ Task | Enterprise owner | Organization owner | Migrator
 Assigning the migrator role for repository migrations | (icon: dash) | `admin:org` | (icon: dash)
 Running a repository migration (destination organization) | (icon: dash) | `repo`, `admin:org`, `workflow` | `repo`, `read:org`, `workflow`
 Downloading a migration log | (icon: dash) | `repo`, `admin:org`, `workflow` | `repo`, `read:org`, `workflow`
-Reclaiming mannequins | (icon: dash) | `admin:org` | (icon: dash)
+Reclaiming mannequins | (icon: dash) | `repo`, `admin:org`, `workflow` | (icon: dash)
 Running a migration (source organization) | (icon: dash) | `admin:org`, `repo` | `admin:org`, `repo` |
 Running an organization migration (destination enterprise) | `read:enterprise`, `admin:org`, `repo`, `workflow` | (icon: dash) | (icon: dash) |
 
