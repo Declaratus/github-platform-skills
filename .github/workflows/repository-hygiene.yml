@@ -24,3 +24,18 @@ jobs:
         run: python3 -m unittest discover -s build/tests -p test_dependency_manifest.py -v
       - name: Check SKILL.md paths
         run: python3 -m unittest discover -s build/tests -p test_skill_paths.py -v
+
+  # The org tier-oss-public ruleset requires this check by name. if: always() keeps
+  # it from being skipped when a job above fails, since a skipped check counts as passing.
+  ci-summary:
+    name: ci-summary
+    needs: [generated-artifacts]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify required jobs succeeded
+        env:
+          GENERATED_ARTIFACTS: ${{ needs.generated-artifacts.result }}
+        run: |
+          echo "generated-artifacts=$GENERATED_ARTIFACTS"
+          [ "$GENERATED_ARTIFACTS" = success ]
