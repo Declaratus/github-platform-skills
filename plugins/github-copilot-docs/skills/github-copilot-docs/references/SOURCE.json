@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "repository": "https://github.com/github/docs.git",
-  "revision": "44f009da482ef1470b37ffea456821014d892a1f",
-  "upstream_committed_at": "2026-11-24T06:28:18-08:00",
-  "markdown_pages": 577,
+  "revision": "e350b34925a57614128545a48f95ba18627dd84f",
+  "upstream_committed_at": "2026-11-30T15:27:04-08:00",
+  "markdown_pages": 578,
   "source_inputs": [
     "content/copilot",
     "data/variables",
