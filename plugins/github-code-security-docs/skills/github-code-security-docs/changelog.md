@@ -3,155 +3,186 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list covers 2026-06-03 to 2026-12-01. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it. For anything after 2026-12-01, check the label feeds:
+This list was built on 2026-12-23 and starts at 2026-06-03. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
-- https://github.blog/changelog/label/application-security/feed/
-- https://github.blog/changelog/label/supply-chain-security/feed/
+For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
-Older entries are on `?paged=2`, `?paged=3` and so on.
+The feed carries every label, 10 entries per page, with older entries on `?paged=2`, `?paged=3` and so on. Keep the items whose `changelog-label` category is one of these (the links are for a browser and show the current year only):
+
+- Application Security: https://blog.github.com/changelog/?label=application-security
+- Supply Chain Security: https://blog.github.com/changelog/?label=supply-chain-security
 
 | Date | Type | Entry |
 |---|---|---|
-| 2026-11-30 | Deprecation | [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps) |
-| 2026-11-30 | Improvement | [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes) |
-| 2026-11-30 | New | [npm batch approval releases for staged packages](https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages) |
-| 2026-11-23 | Improvement | [Secret scanning reduces false positives for Slack](https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack) |
-| 2026-11-23 | Improvement | [Code coverage uploads now flag invalid report formats](https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats) |
-| 2026-11-20 | Improvement | [Security advisory permissions are now generally available](https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available) |
-| 2026-11-18 | Improvement | [Security risk assessments run automatically on GitHub Team](https://github.blog/changelog/2026-11-18-security-risk-assessments-run-automatically-on-github-team) |
-| 2026-11-17 | New | [Secret scanning on demand for developers and agents](https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents) |
-| 2026-11-17 | Improvement | [Dependabot alert dismissal requests now last one year](https://github.blog/changelog/2026-11-16-dependabot-alert-dismissal-requests-now-last-one-year) |
-| 2026-11-16 | Improvement | [Bulk start AI Scan for repositories](https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories) |
-| 2026-11-13 | Improvement | [Manage AI Scan for repositories using the REST API](https://github.blog/changelog/2026-11-13-manage-ai-scan-for-repositories-using-the-rest-api) |
-| 2026-11-12 | Improvement | [Secret scanning detects Cloudflare service tokens](https://github.blog/changelog/2026-11-12-secret-scanning-adds-a-detector-for-cloudflare) |
-| 2026-11-12 | Improvement | [Public monitoring alerts now have direct links](https://github.blog/changelog/2026-11-12-public-monitoring-alerts-now-have-direct-links) |
-| 2026-11-10 | Improvement | [Dependabot alerts will pause on inactive repositories](https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories) |
-| 2026-11-09 | Improvement | [Secret scanning detects secrets in GitHub Actions workflow logs](https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs) |
-| 2026-11-05 | Improvement | [Secret scanning upgrades detectors, adds SpaceX as partner](https://github.blog/changelog/2026-11-05-secret-scanning-upgrades-detectors-adds-spacex-as-partner) |
-| 2026-11-04 | Improvement | [CodeQL 2.27.4 improves accuracy and query metadata](https://github.blog/changelog/2026-11-04-codeql-2-27-4-improves-accuracy-and-query-metadata) |
-| 2026-11-03 | Improvement | [Dependabot version updates support Agent Package Manager](https://github.blog/changelog/2026-11-03-dependabot-version-updates-support-agent-package-manager) |
-| 2026-11-03 | Improvement | [CodeQL 2.27.3 adds Python 3.15 features and JSON data extensions](https://github.blog/changelog/2026-11-03-codeql-2-27-3-adds-python-3-15-features-and-json-data-extensions) |
-| 2026-11-03 | Improvement | [Dependabot now supports Python 3.15](https://github.blog/changelog/2026-11-03-dependabot-now-supports-python-3-15) |
-| 2026-11-03 | Improvement | [GitHub Desktop adds short-lived authentication tokens](https://github.blog/changelog/2026-11-02-github-desktop-adds-short-lived-authentication-tokens) |
-| 2026-11-02 | Improvement | [Security risk assessments include repository protection status](https://github.blog/changelog/2026-11-02-security-risk-assessments-include-repository-protection-status) |
-| 2026-11-02 | Deprecation | [pull_request_target blocked by default December 2](https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2) |
-| 2026-10-28 | New | [Security extension for the GitHub Copilot app](https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app) |
-| 2026-10-28 | New | [Prioritize Dependabot alerts with reachability analysis](https://github.blog/changelog/2026-10-28-prioritize-dependabot-alerts-with-reachability-analysis) |
-| 2026-10-28 | New | [AI Scan for repositories in public preview](https://github.blog/changelog/2026-10-28-ai-scan-for-repositories-in-public-preview) |
-| 2026-10-28 | New | [Code scanning for AI applications in public preview](https://github.blog/changelog/2026-10-28-code-scanning-for-ai-applications-in-public-preview) |
-| 2026-10-28 | New | [Push protection beyond predefined secret patterns](https://github.blog/changelog/2026-10-28-push-protection-beyond-predefined-secret-patterns) |
-| 2026-10-28 | New | [Public monitoring for enterprises generally available](https://github.blog/changelog/2026-10-28-public-monitoring-for-enterprises-generally-available) |
-| 2026-10-23 | Improvement | [Public monitoring adds triage, validity, API, and webhooks](https://github.blog/changelog/2026-10-23-public-monitoring-adds-triage-validity-api-and-webhooks) |
-| 2026-10-22 | Improvement | [Public monitoring now available with data residency](https://github.blog/changelog/2026-10-22-public-monitoring-now-available-with-data-residency) |
-| 2026-10-21 | New | [GitHub CLI: Opt in to expiring, auto-refreshing OAuth tokens](https://github.blog/changelog/2026-10-21-github-cli-opt-in-to-expiring-auto-refreshing-oauth-tokens) |
-| 2026-10-20 | Improvement | [Updates to GitHub secret scanning](https://github.blog/changelog/2026-10-20-updates-to-github-secret-scanning) |
-| 2026-10-20 | Improvement | [Dependabot alerts REST API now includes dependency versions](https://github.blog/changelog/2026-10-20-dependabot-alerts-rest-api-now-includes-dependency-versions) |
-| 2026-10-20 | New | [GitHub package firewall in public preview](https://github.blog/changelog/2026-10-20-github-package-firewall-in-public-preview) |
-| 2026-10-20 | Improvement | [Dependabot now supports npm 12, pnpm 11 and 12, and Bun 1.4](https://github.blog/changelog/2026-10-20-dependabot-now-supports-npm-12-pnpm-11-and-12-and-bun-1-4) |
-| 2026-10-19 | Deprecation | [CodeQL changes for macOS 27, Xcode 27, and Swift 6.4](https://github.blog/changelog/2026-10-19-codeql-changes-for-macos-27-xcode-27-and-swift-6-4) |
-| 2026-10-16 | New | [Open source license compliance generally available](https://github.blog/changelog/2026-10-16-open-source-license-compliance-generally-available) |
-| 2026-10-15 | Improvement | [Download GitHub Code Quality license usage as a CSV](https://github.blog/changelog/2026-10-15-download-github-code-quality-license-usage-as-a-csv) |
-| 2026-10-15 | New | [AI Scan for pull requests generally available](https://github.blog/changelog/2026-10-15-ai-scan-for-pull-requests-generally-available) |
-| 2026-10-15 | New | [Agentic autofix for code scanning alerts general availability](https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability) |
-| 2026-10-13 | Improvement | [Audit GitHub Code Quality finding dismissals and reopenings](https://github.blog/changelog/2026-10-13-audit-github-code-quality-finding-dismissals-and-reopenings) |
-| 2026-10-13 | Improvement | [Secret scanning blocks Anthropic keys by default, adds Salesforce](https://github.blog/changelog/2026-10-13-secret-scanning-blocks-anthropic-keys-by-default-adds-salesforce) |
-| 2026-10-13 | Improvement | [Improved detection for withdrawn Dependabot alerts](https://github.blog/changelog/2026-10-13-improved-detection-for-withdrawn-dependabot-alerts) |
-| 2026-10-13 | Improvement | [Code scanning AI Scan metrics in security overview](https://github.blog/changelog/2026-10-13-code-scanning-ai-scan-metrics-in-security-overview) |
-| 2026-10-12 | New | [Push attribution for commits in limited public preview](https://github.blog/changelog/2026-10-12-push-attribution-public-preview) |
-| 2026-10-12 | Improvement | [Anonymous organization-level registries for Dependabot](https://github.blog/changelog/2026-10-12-anonymous-organization-level-registries-for-dependabot) |
-| 2026-10-09 | Improvement | [CodeQL 2.27.2 improves C++, Go, Rust, and JavaScript analysis](https://github.blog/changelog/2026-10-09-codeql-2-27-2-improves-c-go-rust-and-javascript-analysis) |
-| 2026-10-07 | New | [Purpose-built model for leaked secret detection](https://github.blog/changelog/2026-10-07-purpose-built-model-for-leaked-secret-detection) |
-| 2026-10-07 | New | [Local sandboxing for GitHub Copilot now generally available](https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available) |
-| 2026-10-06 | Improvement | [Code scanning AI Scan enablement status in security overview](https://github.blog/changelog/2026-10-06-code-scanning-ai-scan-enablement-status-in-security-overview) |
-| 2026-10-05 | Improvement | [Secret scanning adds detectors for Lovable, Supabase, and more](https://github.blog/changelog/2026-10-05-secret-scanning-adds-detectors-for-lovable-supabase-and-more) |
-| 2026-10-02 | Deprecation | [Unvalidated npm trusted publishing configurations now expire](https://github.blog/changelog/2026-10-02-unvalidated-npm-trusted-publishing-configurations-now-expire) |
-| 2026-10-02 | Improvement | [npm staged publishing now supports creating new packages](https://github.blog/changelog/2026-10-02-npm-staged-publishing-now-supports-creating-new-packages) |
-| 2026-10-02 | Improvement | [New fields for SecurityAdvisory GraphQL API](https://github.blog/changelog/2026-10-02-new-fields-for-securityadvisory-graphql-api) |
-| 2026-10-02 | New | [Confidential comments on repository security advisories](https://github.blog/changelog/2026-10-02-confidential-comments-on-repository-security-advisories) |
-| 2026-10-02 | New | [Repository security advisory comments API in public preview](https://github.blog/changelog/2026-10-02-repository-security-advisory-comments-api-in-public-preview) |
-| 2026-10-01 | Improvement | [Rate limits for private vulnerability reports](https://github.blog/changelog/2026-10-01-rate-limits-for-private-vulnerability-reports) |
-| 2026-10-01 | New | [Structured forms for private vulnerability reports](https://github.blog/changelog/2026-10-01-structured-forms-for-private-vulnerability-reports) |
-| 2026-10-01 | Improvement | [Scheduled code scanning skips inactive repositories](https://github.blog/changelog/2026-10-01-scheduled-code-scanning-skips-inactive-repositories) |
-| 2026-10-01 | Improvement | [Code coverage uploads no longer fail CI for new branches](https://github.blog/changelog/2026-10-01-code-coverage-uploads-no-longer-fail-ci-for-new-branches) |
-| 2026-09-30 | Improvement | [Opt-in dist-tag permissions for npm trusted publishing](https://github.blog/changelog/2026-09-30-opt-in-dist-tag-permissions-for-npm-trusted-publishing) |
-| 2026-09-30 | New | [GitHub Advanced Security trials for GitHub Team](https://github.blog/changelog/2026-09-30-github-advanced-security-trials-for-github-team) |
-| 2026-09-30 | Deprecation | [X25519-only TLS ends for GHE.com on October 7](https://github.blog/changelog/2026-09-30-x25519-only-tls-ends-for-ghe-com-on-september-15) |
-| 2026-09-29 | Improvement | [Repository custom runner settings for Dependabot](https://github.blog/changelog/2026-09-29-repository-custom-runner-settings-for-dependabot) |
-| 2026-09-25 | Improvement | [Agentic autofix now uses Copilot Memory](https://github.blog/changelog/2026-09-25-agentic-autofix-now-uses-copilot-memory) |
-| 2026-09-25 | Improvement | [CodeQL 2.27.1 adds C and C++ query and Kotlin 2.4.20 support](https://github.blog/changelog/2026-09-25-codeql-2-27-1-adds-c-and-c-query-and-kotlin-2-4-20-support) |
-| 2026-09-24 | New | [Require proof of presence for high-impact actions](https://github.blog/changelog/2026-09-24-require-proof-of-presence-for-high-impact-actions) |
-| 2026-09-22 | Deprecation | [Security improvements for SSH](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh) |
-| 2026-09-22 | Deprecation | [Deprecation notice: All-platform CodeQL bundle](https://github.blog/changelog/2026-09-22-deprecation-notice-all-platform-codeql-bundle) |
-| 2026-09-21 | New | [GitHub Enterprise adds credential inventory exports](https://github.blog/changelog/2026-09-21-github-enterprise-adds-credential-inventory-exports) |
-| 2026-09-18 | Improvement | [Manage the code coverage ruleset condition with the REST API](https://github.blog/changelog/2026-09-18-manage-the-code-coverage-ruleset-condition-with-the-rest-api) |
-| 2026-09-18 | Improvement | [Stage-only npm tokens for safer automation](https://github.blog/changelog/2026-09-18-stage-only-npm-tokens-for-safer-automation) |
-| 2026-09-17 | New | [Workflow execution protections in GitHub Actions generally available](https://github.blog/changelog/2026-09-17-workflow-execution-protections-in-github-actions-generally-available) |
-| 2026-09-16 | Improvement | [Code scanning AI Scan no longer requires CodeQL default setup](https://github.blog/changelog/2026-09-16-code-scanning-ai-scan-no-longer-requires-codeql-default-setup) |
-| 2026-09-15 | Improvement | [Enforce GitHub Advanced Security configurations](https://github.blog/changelog/2026-09-15-enforce-github-advanced-security-configurations) |
-| 2026-09-10 | Improvement | [AI Scan for pull request APIs in public preview](https://github.blog/changelog/2026-09-10-ai-scan-for-pull-request-apis-in-public-preview) |
-| 2026-09-10 | Improvement | [Control GitHub Actions cache access with cache-mode](https://github.blog/changelog/2026-09-10-control-github-actions-cache-access-with-cache-mode) |
-| 2026-09-09 | Improvement | [npm extends recovery-code security holds to all accounts](https://github.blog/changelog/2026-09-09-npm-extends-recovery-code-security-holds-to-all-accounts) |
-| 2026-09-09 | Improvement | [CodeQL 2.27.0 adds support for Linux ARM64](https://github.blog/changelog/2026-09-09-codeql-2-27-0-adds-support-for-linux-arm64) |
-| 2026-09-09 | Improvement | [GitHub Advanced Security expands trial availability](https://github.blog/changelog/2026-09-09-github-advanced-security-expands-trial-availability) |
-| 2026-09-09 | Improvement | [Block pull requests with exposed secrets from merging](https://github.blog/changelog/2026-09-09-block-pull-requests-with-exposed-secrets-from-merging) |
-| 2026-09-09 | New | [Remediate Code Quality findings with agentic autofix](https://github.blog/changelog/2026-09-09-remediate-code-quality-findings-with-agentic-autofix) |
-| 2026-09-08 | Improvement | [Automatic Dependabot access to GitHub-hosted registries](https://github.blog/changelog/2026-09-08-automatic-dependabot-access-to-github-hosted-registries) |
-| 2026-09-03 | New | [Multiple trusted publishing configurations for npm](https://github.blog/changelog/2026-09-03-multiple-trusted-publishing-configurations-for-npm) |
-| 2026-09-03 | Improvement | [CodeQL 2.26.4 improves GitHub actions security detections](https://github.blog/changelog/2026-09-03-codeql-2-26-4-improves-github-actions-security-detections) |
-| 2026-08-20 | New | [Code scanning adds a mitigated alert dismissal reason](https://github.blog/changelog/2026-08-20-code-scanning-adds-a-mitigated-alert-dismissal-reason) |
-| 2026-08-20 | Improvement | [Separate GitHub Actions path for GitHub Code Quality](https://github.blog/changelog/2026-08-20-separate-github-actions-path-for-github-code-quality) |
-| 2026-08-20 | Improvement | [Track GitHub Code Quality enablement changes in the audit log](https://github.blog/changelog/2026-08-20-track-github-code-quality-enablement-changes-in-the-audit-log) |
-| 2026-08-19 | Improvement | [CodeQL 2.26.3 improves GitHub Actions queries and JavaScript modeling](https://github.blog/changelog/2026-08-19-codeql-2-26-3-improves-github-actions-queries-and-javascript-modeling) |
-| 2026-08-19 | Improvement | [Track organization code quality trends](https://github.blog/changelog/2026-08-19-track-organization-code-quality-trends) |
-| 2026-08-18 | Improvement | [Credential revocation and deauthorization by token type](https://github.blog/changelog/2026-08-18-credential-revocation-and-deauthorization-by-token-type) |
-| 2026-08-13 | Improvement | [License data quality improvements](https://github.blog/changelog/2026-08-13-license-data-quality-improvements) |
-| 2026-08-07 | Improvement | [Secret scanning coverage updates](https://github.blog/changelog/2026-08-07-secret-scanning-coverage-updates) |
-| 2026-08-07 | Deprecation | [GitHub Code Quality no longer adds Copilot as a reviewer](https://github.blog/changelog/2026-08-07-github-code-quality-no-longer-adds-copilot-as-a-reviewer) |
-| 2026-08-04 | New | [Customize code scanning default setup at scale](https://github.blog/changelog/2026-08-04-customize-code-scanning-default-setup-at-scale) |
-| 2026-08-04 | Improvement | [Customize Dependabot pull request branch names](https://github.blog/changelog/2026-08-04-customize-dependabot-pull-request-branch-names) |
-| 2026-08-04 | Improvement | [Code coverage automatic enablement in Code Quality settings](https://github.blog/changelog/2026-08-04-code-coverage-automatic-enablement-in-code-quality-settings) |
-| 2026-08-04 | Improvement | [CodeQL 2.26.2 adds Swift 6.3.3 and Kotlin 2.4.10 support](https://github.blog/changelog/2026-08-04-codeql-2-26-2-adds-swift-6-3-3-and-kotlin-2-4-10-support) |
-| 2026-07-31 | Deprecation | [Restricting npm bypass-2FA granular access tokens](https://github.blog/changelog/2026-07-31-restricting-npm-bypass-2fa-granular-access-tokens) |
-| 2026-07-29 | Improvement | [CodeQL 2.26.1 improves analysis accuracy and framework coverage](https://github.blog/changelog/2026-07-29-codeql-2-26-1-improves-analysis-accuracy-and-framework-coverage) |
-| 2026-07-28 | New | [npm publish-time malware scanning and dual-use metadata](https://github.blog/changelog/2026-07-28-npm-publish-time-malware-scanning-and-dual-use-metadata) |
-| 2026-07-28 | Improvement | [Dependabot alerts on malicious packages across more ecosystems](https://github.blog/changelog/2026-07-28-dependabot-alerts-on-malicious-packages-across-more-ecosystems) |
-| 2026-07-28 | Improvement | [GitHub Actions holds potentially malicious workflows for approval](https://github.blog/changelog/2026-07-28-github-actions-holds-potentially-malicious-workflows-for-approval) |
-| 2026-07-20 | New | [GitHub Code Quality is now generally available](https://github.blog/changelog/2026-07-20-github-code-quality-is-now-generally-available) |
-| 2026-07-15 | Improvement | [Improvements to secret scanning and public monitoring](https://github.blog/changelog/2026-07-15-improvements-to-secret-scanning-and-public-monitoring) |
-| 2026-07-14 | New | [Code scanning shows AI security detections on pull requests](https://github.blog/changelog/2026-07-14-code-scanning-shows-ai-security-detections-on-pull-requests) |
-| 2026-07-14 | Improvement | [Dependabot version updates introduce default package cooldown](https://github.blog/changelog/2026-07-14-dependabot-version-updates-introduce-default-package-cooldown) |
-| 2026-07-14 | Improvement | [Security reviews now available in the GitHub Copilot app](https://github.blog/changelog/2026-07-14-security-reviews-now-available-in-the-github-copilot-app) |
-| 2026-07-13 | New | [Manage secret scanning custom patterns via REST API](https://github.blog/changelog/2026-07-13-create-and-manage-secret-scanning-custom-patterns-via-rest-api) |
-| 2026-07-13 | New | [GitHub Code Quality license estimate in public preview](https://github.blog/changelog/2026-07-13-github-code-quality-license-estimate-in-public-preview) |
-| 2026-07-10 | Improvement | [CodeQL 2.26.0 adds Kotlin 2.4.0 support and AI prompt injection detection](https://github.blog/changelog/2026-07-10-codeql-2-26-0-adds-kotlin-2-4-0-support-and-ai-prompt-injection-detection) |
-| 2026-07-10 | Improvement | [Clearer names for secret scanning detector types](https://github.blog/changelog/2026-07-10-clearer-names-for-secret-scanning-detector-types) |
-| 2026-07-10 | New | [Agentic autofix for code scanning alerts in public preview](https://github.blog/changelog/2026-07-10-agentic-autofix-for-code-scanning-alerts-in-public-preview) |
-| 2026-07-09 | New | [Organization-level targeting for GitHub Code Quality](https://github.blog/changelog/2026-07-09-organization-level-targeting-for-github-code-quality) |
-| 2026-07-08 | New | [Innersource security advisories are generally available](https://github.blog/changelog/2026-07-08-innersource-security-advisories-are-generally-available) |
-| 2026-07-08 | Deprecation | [npm install-time security and GAT bypass2fa deprecation](https://github.blog/changelog/2026-07-08-npm-install-time-security-and-gat-bypass2fa-deprecation) |
-| 2026-07-07 | New | [Secret scanning extended metadata and multipart validation](https://github.blog/changelog/2026-07-07-secret-scanning-extended-metadata-and-multipart-validation) |
-| 2026-07-02 | New | [Secret scanning public monitoring for enterprises](https://github.blog/changelog/2026-07-01-secret-scanning-public-monitoring-for-enterprises) |
-| 2026-07-01 | Improvement | [Secret scanning adds validators for Asana, IBM, and MessageBird](https://github.blog/changelog/2026-07-01-secret-scanning-adds-validators-for-asana-ibm-and-messagebird) |
-| 2026-06-30 | Improvement | [GitHub code coverage merge protection for pull requests](https://github.blog/changelog/2026-06-30-github-code-coverage-merge-protection-for-pull-requests) |
-| 2026-06-30 | New | [Open source license compliance is in public preview](https://github.blog/changelog/2026-06-30-open-source-license-compliance-is-in-public-preview) |
-| 2026-06-30 | Improvement | [Dependabot no longer infers .npmrc](https://github.blog/changelog/2026-06-30-dependabot-no-longer-infers-npmrc) |
-| 2026-06-30 | Improvement | [Upcoming cloud data retention policy for closed security alerts](https://github.blog/changelog/2026-06-30-cloud-data-retention-policy-for-closed-security-alerts) |
-| 2026-06-30 | Deprecation | [Upcoming access restrictions to public API endpoints and UI views](https://github.blog/changelog/2026-06-30-upcoming-access-restrictions-to-public-api-endpoints-and-ui-views) |
-| 2026-06-26 | Improvement | [Read-only Actions cache for untrusted triggers](https://github.blog/changelog/2026-06-26-read-only-actions-cache-for-untrusted-triggers) |
-| 2026-06-25 | Improvement | [npm adds preventive account protection for high-impact accounts](https://github.blog/changelog/2026-06-25-npm-adds-preventive-account-protection-for-high-impact-accounts) |
-| 2026-06-24 | Improvement | [Self-service credential revocation for incident response](https://github.blog/changelog/2026-06-24-self-service-credential-revocation-for-incident-response) |
-| 2026-06-23 | Improvement | [Secret scanning adds extended metadata for Replicate secrets](https://github.blog/changelog/2026-06-23-secret-scanning-adds-extended-metadata-for-replicate-secrets) |
-| 2026-06-23 | New | [Fetch Code Quality findings via REST API](https://github.blog/changelog/2026-06-23-fetch-code-quality-findings-via-rest-api) |
-| 2026-06-23 | Deprecation | [Deprecation of Python 3.9 for Dependabot](https://github.blog/changelog/2026-06-23-deprecation-of-python-3-9-for-dependabot) |
-| 2026-06-18 | New | [Safer pull_request_target defaults for GitHub Actions checkout](https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout) |
-| 2026-06-18 | New | [Control who and what triggers GitHub Actions workflows](https://github.blog/changelog/2026-06-18-control-who-and-what-triggers-github-actions-workflows) |
-| 2026-06-17 | Improvement | [Secret scanning updates – June 2026](https://github.blog/changelog/2026-06-17-secret-scanning-updates-june-2026) |
-| 2026-06-16 | New | [GitHub Code Quality generally available July 20, 2026](https://github.blog/changelog/2026-06-16-github-code-quality-generally-available-july-20-2026) |
-| 2026-06-16 | New | [Organization-level enablement for GitHub Code Quality](https://github.blog/changelog/2026-06-16-organization-level-enablement-for-github-code-quality) |
-| 2026-06-10 | Improvement | [Incremental analysis for Go, C/C++, and CodeQL CLI](https://github.blog/changelog/2026-06-10-incremental-analysis-for-go-c-c-and-codeql-cli) |
-| 2026-06-10 | Improvement | [Dedicated security review command now available in Copilot CLI](https://github.blog/changelog/2026-06-10-dedicated-security-review-command-now-available-in-copilot-cli) |
-| 2026-06-10 | New | [Dependabot version updates now support the Deno ecosystem](https://github.blog/changelog/2026-06-09-dependabot-version-updates-now-support-the-deno-ecosystem) |
-| 2026-06-09 | Deprecation | [Upcoming breaking changes for npm v12](https://github.blog/changelog/2026-06-09-upcoming-breaking-changes-for-npm-v12) |
-| 2026-06-09 | New | [Periodic code scanning of inactive repositories](https://github.blog/changelog/2026-06-09-periodic-code-scanning-of-inactive-repositories) |
-| 2026-06-09 | Improvement | [Security validation for third-party coding agents](https://github.blog/changelog/2026-06-09-security-validation-for-third-party-coding-agents) |
-| 2026-06-05 | Improvement | [CodeQL 2.25.6 adds Swift 6.3.2 support and improves C# coverage](https://github.blog/changelog/2026-06-05-codeql-2-25-6-adds-swift-6-3-2-support-and-improves-c-coverage) |
+| 2026-12-23 | Improvement | [Secret scanning adds CrowdStrike and GoDaddy detectors](https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/) |
+| 2026-12-22 | Improvement | [Secret scanning adds a detector for Confluent](https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/) |
+| 2026-12-22 | Improvement | [Public monitoring adds alerts for generic patterns](https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/) |
+| 2026-12-21 | New | [Code scanning webhook for completed SARIF uploads](https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/) |
+| 2026-12-18 | New | [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) |
+| 2026-12-18 | Improvement | [AI Scan adds alerts for weak and classical cryptography](https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/) |
+| 2026-12-17 | Improvement | [List GitHub Code Quality findings with the GitHub MCP server](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/) |
+| 2026-12-17 | Improvement | [Secret risk assessments now show enterprise public leaks](https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/) |
+| 2026-12-17 | Improvement | [GitHub Code Quality checks billing before you enable it](https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/) |
+| 2026-12-16 | Improvement | [GitHub CLI: Expiring tokens by default for new sign-ins](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/) |
+| 2026-12-16 | Improvement | [Assign code scanning alerts to agentic autofix via REST API](https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/) |
+| 2026-12-16 | New | [Weekly scheduled AI scans for repositories](https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/) |
+| 2026-12-15 | Improvement | [Secret scanning adds detectors for Datadog and Siemens](https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/) |
+| 2026-12-15 | New | [On-demand secret scanning expands to VS Code Chat](https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/) |
+| 2026-12-15 | Improvement | [Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount](https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/) |
+| 2026-12-15 | New | [Trigger Dependabot version updates with the REST API](https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/) |
+| 2026-12-14 | Deprecation | [npm to end direct publishing with bypass-2FA tokens](https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/) |
+| 2026-12-14 | Improvement | [Package firewall now supports Python packages](https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/) |
+| 2026-12-10 | Improvement | [View and remove organization access to your npm packages](https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/) |
+| 2026-12-08 | Improvement | [Dependabot self-hosted runners will require Docker 23+](https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/) |
+| 2026-12-08 | Improvement | [Dependabot alerts now pause on inactive repositories](https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/) |
+| 2026-12-08 | Improvement | [Manage custom pattern dry runs via REST API](https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/) |
+| 2026-12-08 | New | [Secret scanning for GitHub Actions workflow logs is generally available](https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/) |
+| 2026-12-08 | Improvement | [New Lightfield detector, fewer Google false positives](https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/) |
+| 2026-12-04 | Improvement | [Billing contact email verification is now available](https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/) |
+| 2026-12-04 | Improvement | [New GitHub Apps and OAuth apps require expiring user tokens](https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/) |
+| 2026-12-04 | New | [Repository code coverage view is now in public preview](https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/) |
+| 2026-12-04 | Improvement | [CodeQL 2.27.5/6 improves precision and updates bundled JDK](https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/) |
+| 2026-12-03 | New | [Copilot code review: Dependency vulnerability and license compliance scans](https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/) |
+| 2026-11-30 | Deprecation | [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/) |
+| 2026-11-30 | Improvement | [GitHub Code Quality enablement and disablement fixes](https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/) |
+| 2026-11-30 | New | [npm batch approval releases for staged packages](https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/) |
+| 2026-11-23 | Improvement | [Secret scanning reduces false positives for Slack](https://blog.github.com/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/) |
+| 2026-11-23 | Improvement | [Code coverage uploads now flag invalid report formats](https://blog.github.com/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats/) |
+| 2026-11-20 | Improvement | [Security advisory permissions are now generally available](https://blog.github.com/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available/) |
+| 2026-11-18 | Improvement | [Security risk assessments run automatically on GitHub Team](https://blog.github.com/changelog/2026-11-18-security-risk-assessments-run-automatically-on-github-team/) |
+| 2026-11-17 | New | [Secret scanning on demand for developers and agents](https://blog.github.com/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/) |
+| 2026-11-16 | Improvement | [Dependabot alert dismissal requests now last one year](https://blog.github.com/changelog/2026-11-16-dependabot-alert-dismissal-requests-now-last-one-year/) |
+| 2026-11-16 | Improvement | [Bulk start AI Scan for repositories](https://blog.github.com/changelog/2026-11-16-bulk-start-ai-scan-for-repositories/) |
+| 2026-11-13 | Improvement | [Manage AI Scan for repositories using the REST API](https://blog.github.com/changelog/2026-11-13-manage-ai-scan-for-repositories-using-the-rest-api/) |
+| 2026-11-12 | Improvement | [Secret scanning detects Cloudflare service tokens](https://blog.github.com/changelog/2026-11-12-secret-scanning-adds-a-detector-for-cloudflare/) |
+| 2026-11-12 | Improvement | [Public monitoring alerts now have direct links](https://blog.github.com/changelog/2026-11-12-public-monitoring-alerts-now-have-direct-links/) |
+| 2026-11-10 | Improvement | [Dependabot alerts will pause on inactive repositories](https://blog.github.com/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/) |
+| 2026-11-09 | Improvement | [Secret scanning detects secrets in GitHub Actions workflow logs](https://blog.github.com/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs/) |
+| 2026-11-05 | Improvement | [Secret scanning upgrades detectors, adds SpaceX as partner](https://blog.github.com/changelog/2026-11-05-secret-scanning-upgrades-detectors-adds-spacex-as-partner/) |
+| 2026-11-04 | Improvement | [CodeQL 2.27.4 improves accuracy and query metadata](https://blog.github.com/changelog/2026-11-04-codeql-2-27-4-improves-accuracy-and-query-metadata/) |
+| 2026-11-03 | Improvement | [Dependabot version updates support Agent Package Manager](https://blog.github.com/changelog/2026-11-03-dependabot-version-updates-support-agent-package-manager/) |
+| 2026-11-03 | Improvement | [CodeQL 2.27.3 adds Python 3.15 features and JSON data extensions](https://blog.github.com/changelog/2026-11-03-codeql-2-27-3-adds-python-3-15-features-and-json-data-extensions/) |
+| 2026-11-03 | Improvement | [Dependabot now supports Python 3.15](https://blog.github.com/changelog/2026-11-03-dependabot-now-supports-python-3-15/) |
+| 2026-11-02 | Improvement | [GitHub Desktop adds short-lived authentication tokens](https://blog.github.com/changelog/2026-11-02-github-desktop-adds-short-lived-authentication-tokens/) |
+| 2026-11-02 | Improvement | [Security risk assessments include repository protection status](https://blog.github.com/changelog/2026-11-02-security-risk-assessments-include-repository-protection-status/) |
+| 2026-11-02 | Deprecation | [pull_request_target blocked by default December 2](https://blog.github.com/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/) |
+| 2026-10-28 | New | [Security extension for the GitHub Copilot app](https://blog.github.com/changelog/2026-10-28-security-extension-for-the-github-copilot-app/) |
+| 2026-10-28 | New | [AI Scan for repositories in public preview](https://blog.github.com/changelog/2026-10-28-ai-scan-for-repositories-in-public-preview/) |
+| 2026-10-28 | New | [Code scanning for AI applications in public preview](https://blog.github.com/changelog/2026-10-28-code-scanning-for-ai-applications-in-public-preview/) |
+| 2026-10-28 | New | [Prioritize Dependabot alerts with reachability analysis](https://blog.github.com/changelog/2026-10-28-prioritize-dependabot-alerts-with-reachability-analysis/) |
+| 2026-10-28 | New | [Public monitoring for enterprises generally available](https://blog.github.com/changelog/2026-10-28-public-monitoring-for-enterprises-generally-available/) |
+| 2026-10-28 | New | [Push protection beyond predefined secret patterns](https://blog.github.com/changelog/2026-10-28-push-protection-beyond-predefined-secret-patterns/) |
+| 2026-10-23 | Improvement | [Public monitoring adds triage, validity, API, and webhooks](https://blog.github.com/changelog/2026-10-23-public-monitoring-adds-triage-validity-api-and-webhooks/) |
+| 2026-10-22 | Improvement | [Public monitoring now available with data residency](https://blog.github.com/changelog/2026-10-22-public-monitoring-now-available-with-data-residency/) |
+| 2026-10-21 | New | [GitHub CLI: Opt in to expiring, auto-refreshing OAuth tokens](https://blog.github.com/changelog/2026-10-21-github-cli-opt-in-to-expiring-auto-refreshing-oauth-tokens/) |
+| 2026-10-20 | Improvement | [Updates to GitHub secret scanning](https://blog.github.com/changelog/2026-10-20-updates-to-github-secret-scanning/) |
+| 2026-10-20 | Improvement | [Dependabot alerts REST API now includes dependency versions](https://blog.github.com/changelog/2026-10-20-dependabot-alerts-rest-api-now-includes-dependency-versions/) |
+| 2026-10-20 | New | [GitHub package firewall in public preview](https://blog.github.com/changelog/2026-10-20-github-package-firewall-in-public-preview/) |
+| 2026-10-20 | Improvement | [Dependabot now supports npm 12, pnpm 11 and 12, and Bun 1.4](https://blog.github.com/changelog/2026-10-20-dependabot-now-supports-npm-12-pnpm-11-and-12-and-bun-1-4/) |
+| 2026-10-19 | Deprecation | [CodeQL changes for macOS 27, Xcode 27, and Swift 6.4](https://blog.github.com/changelog/2026-10-19-codeql-changes-for-macos-27-xcode-27-and-swift-6-4/) |
+| 2026-10-16 | New | [Open source license compliance generally available](https://blog.github.com/changelog/2026-10-16-open-source-license-compliance-generally-available/) |
+| 2026-10-15 | Improvement | [Download GitHub Code Quality license usage as a CSV](https://blog.github.com/changelog/2026-10-15-download-github-code-quality-license-usage-as-a-csv/) |
+| 2026-10-15 | New | [AI Scan for pull requests generally available](https://blog.github.com/changelog/2026-10-15-ai-scan-for-pull-requests-generally-available/) |
+| 2026-10-15 | New | [Agentic autofix for code scanning alerts general availability](https://blog.github.com/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/) |
+| 2026-10-13 | Improvement | [Audit GitHub Code Quality finding dismissals and reopenings](https://blog.github.com/changelog/2026-10-13-audit-github-code-quality-finding-dismissals-and-reopenings/) |
+| 2026-10-13 | Improvement | [Secret scanning blocks Anthropic keys by default, adds Salesforce](https://blog.github.com/changelog/2026-10-13-secret-scanning-blocks-anthropic-keys-by-default-adds-salesforce/) |
+| 2026-10-13 | Improvement | [Improved detection for withdrawn Dependabot alerts](https://blog.github.com/changelog/2026-10-13-improved-detection-for-withdrawn-dependabot-alerts/) |
+| 2026-10-13 | Improvement | [Code scanning AI Scan metrics in security overview](https://blog.github.com/changelog/2026-10-13-code-scanning-ai-scan-metrics-in-security-overview/) |
+| 2026-10-12 | New | [Push attribution for commits in limited public preview](https://blog.github.com/changelog/2026-10-12-push-attribution-public-preview/) |
+| 2026-10-12 | Improvement | [Anonymous organization-level registries for Dependabot](https://blog.github.com/changelog/2026-10-12-anonymous-organization-level-registries-for-dependabot/) |
+| 2026-10-09 | Improvement | [CodeQL 2.27.2 improves C++, Go, Rust, and JavaScript analysis](https://blog.github.com/changelog/2026-10-09-codeql-2-27-2-improves-c-go-rust-and-javascript-analysis/) |
+| 2026-10-07 | New | [Purpose-built model for leaked secret detection](https://blog.github.com/changelog/2026-10-07-purpose-built-model-for-leaked-secret-detection/) |
+| 2026-10-07 | New | [Local sandboxing for GitHub Copilot now generally available](https://blog.github.com/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available/) |
+| 2026-10-06 | Improvement | [Code scanning AI Scan enablement status in security overview](https://blog.github.com/changelog/2026-10-06-code-scanning-ai-scan-enablement-status-in-security-overview/) |
+| 2026-10-05 | Improvement | [Secret scanning adds detectors for Lovable, Supabase, and more](https://blog.github.com/changelog/2026-10-05-secret-scanning-adds-detectors-for-lovable-supabase-and-more/) |
+| 2026-10-02 | Deprecation | [Unvalidated npm trusted publishing configurations now expire](https://blog.github.com/changelog/2026-10-02-unvalidated-npm-trusted-publishing-configurations-now-expire/) |
+| 2026-10-02 | Improvement | [npm staged publishing now supports creating new packages](https://blog.github.com/changelog/2026-10-02-npm-staged-publishing-now-supports-creating-new-packages/) |
+| 2026-10-02 | Improvement | [New fields for SecurityAdvisory GraphQL API](https://blog.github.com/changelog/2026-10-02-new-fields-for-securityadvisory-graphql-api/) |
+| 2026-10-02 | New | [Confidential comments on repository security advisories](https://blog.github.com/changelog/2026-10-02-confidential-comments-on-repository-security-advisories/) |
+| 2026-10-02 | New | [Repository security advisory comments API in public preview](https://blog.github.com/changelog/2026-10-02-repository-security-advisory-comments-api-in-public-preview/) |
+| 2026-10-01 | Improvement | [Rate limits for private vulnerability reports](https://blog.github.com/changelog/2026-10-01-rate-limits-for-private-vulnerability-reports/) |
+| 2026-10-01 | New | [Structured forms for private vulnerability reports](https://blog.github.com/changelog/2026-10-01-structured-forms-for-private-vulnerability-reports/) |
+| 2026-10-01 | Improvement | [Scheduled code scanning skips inactive repositories](https://blog.github.com/changelog/2026-10-01-scheduled-code-scanning-skips-inactive-repositories/) |
+| 2026-10-01 | Improvement | [Code coverage uploads no longer fail CI for new branches](https://blog.github.com/changelog/2026-10-01-code-coverage-uploads-no-longer-fail-ci-for-new-branches/) |
+| 2026-09-30 | Improvement | [Opt-in dist-tag permissions for npm trusted publishing](https://blog.github.com/changelog/2026-09-30-opt-in-dist-tag-permissions-for-npm-trusted-publishing/) |
+| 2026-09-30 | New | [GitHub Advanced Security trials for GitHub Team](https://blog.github.com/changelog/2026-09-30-github-advanced-security-trials-for-github-team/) |
+| 2026-09-30 | Deprecation | [X25519-only TLS ends for GHE.com on October 7](https://blog.github.com/changelog/2026-09-30-x25519-only-tls-ends-for-ghe-com-on-september-15/) |
+| 2026-09-29 | Improvement | [Repository custom runner settings for Dependabot](https://blog.github.com/changelog/2026-09-29-repository-custom-runner-settings-for-dependabot/) |
+| 2026-09-25 | Improvement | [Agentic autofix now uses Copilot Memory](https://blog.github.com/changelog/2026-09-25-agentic-autofix-now-uses-copilot-memory/) |
+| 2026-09-25 | Improvement | [CodeQL 2.27.1 adds C and C++ query and Kotlin 2.4.20 support](https://blog.github.com/changelog/2026-09-25-codeql-2-27-1-adds-c-and-c-query-and-kotlin-2-4-20-support/) |
+| 2026-09-24 | New | [Require proof of presence for high-impact actions](https://blog.github.com/changelog/2026-09-24-require-proof-of-presence-for-high-impact-actions/) |
+| 2026-09-22 | Deprecation | [Security improvements for SSH](https://blog.github.com/changelog/2026-09-22-security-improvements-for-ssh/) |
+| 2026-09-22 | Deprecation | [Deprecation notice: All-platform CodeQL bundle](https://blog.github.com/changelog/2026-09-22-deprecation-notice-all-platform-codeql-bundle/) |
+| 2026-09-21 | New | [GitHub Enterprise adds credential inventory exports](https://blog.github.com/changelog/2026-09-21-github-enterprise-adds-credential-inventory-exports/) |
+| 2026-09-18 | Improvement | [Manage the code coverage ruleset condition with the REST API](https://blog.github.com/changelog/2026-09-18-manage-the-code-coverage-ruleset-condition-with-the-rest-api/) |
+| 2026-09-18 | Improvement | [Stage-only npm tokens for safer automation](https://blog.github.com/changelog/2026-09-18-stage-only-npm-tokens-for-safer-automation/) |
+| 2026-09-17 | New | [Workflow execution protections in GitHub Actions generally available](https://blog.github.com/changelog/2026-09-17-workflow-execution-protections-in-github-actions-generally-available/) |
+| 2026-09-16 | Improvement | [Code scanning AI Scan no longer requires CodeQL default setup](https://blog.github.com/changelog/2026-09-16-code-scanning-ai-scan-no-longer-requires-codeql-default-setup/) |
+| 2026-09-15 | Improvement | [Enforce GitHub Advanced Security configurations](https://blog.github.com/changelog/2026-09-15-enforce-github-advanced-security-configurations/) |
+| 2026-09-10 | Improvement | [AI Scan for pull request APIs in public preview](https://blog.github.com/changelog/2026-09-10-ai-scan-for-pull-request-apis-in-public-preview/) |
+| 2026-09-10 | Improvement | [Control GitHub Actions cache access with cache-mode](https://blog.github.com/changelog/2026-09-10-control-github-actions-cache-access-with-cache-mode/) |
+| 2026-09-09 | Improvement | [npm extends recovery-code security holds to all accounts](https://blog.github.com/changelog/2026-09-09-npm-extends-recovery-code-security-holds-to-all-accounts/) |
+| 2026-09-09 | Improvement | [CodeQL 2.27.0 adds support for Linux ARM64](https://blog.github.com/changelog/2026-09-09-codeql-2-27-0-adds-support-for-linux-arm64/) |
+| 2026-09-09 | Improvement | [GitHub Advanced Security expands trial availability](https://blog.github.com/changelog/2026-09-09-github-advanced-security-expands-trial-availability/) |
+| 2026-09-09 | Improvement | [Block pull requests with exposed secrets from merging](https://blog.github.com/changelog/2026-09-09-block-pull-requests-with-exposed-secrets-from-merging/) |
+| 2026-09-09 | New | [Remediate Code Quality findings with agentic autofix](https://blog.github.com/changelog/2026-09-09-remediate-code-quality-findings-with-agentic-autofix/) |
+| 2026-09-08 | Improvement | [Automatic Dependabot access to GitHub-hosted registries](https://blog.github.com/changelog/2026-09-08-automatic-dependabot-access-to-github-hosted-registries/) |
+| 2026-09-03 | New | [Multiple trusted publishing configurations for npm](https://blog.github.com/changelog/2026-09-03-multiple-trusted-publishing-configurations-for-npm/) |
+| 2026-09-03 | Improvement | [CodeQL 2.26.4 improves GitHub actions security detections](https://blog.github.com/changelog/2026-09-03-codeql-2-26-4-improves-github-actions-security-detections/) |
+| 2026-08-20 | New | [Code scanning adds a mitigated alert dismissal reason](https://blog.github.com/changelog/2026-08-20-code-scanning-adds-a-mitigated-alert-dismissal-reason/) |
+| 2026-08-20 | Improvement | [Separate GitHub Actions path for GitHub Code Quality](https://blog.github.com/changelog/2026-08-20-separate-github-actions-path-for-github-code-quality/) |
+| 2026-08-20 | Improvement | [Track GitHub Code Quality enablement changes in the audit log](https://blog.github.com/changelog/2026-08-20-track-github-code-quality-enablement-changes-in-the-audit-log/) |
+| 2026-08-19 | Improvement | [CodeQL 2.26.3 improves GitHub Actions queries and JavaScript modeling](https://blog.github.com/changelog/2026-08-19-codeql-2-26-3-improves-github-actions-queries-and-javascript-modeling/) |
+| 2026-08-19 | Improvement | [Track organization code quality trends](https://blog.github.com/changelog/2026-08-19-track-organization-code-quality-trends/) |
+| 2026-08-18 | Improvement | [Credential revocation and deauthorization by token type](https://blog.github.com/changelog/2026-08-18-credential-revocation-and-deauthorization-by-token-type/) |
+| 2026-08-13 | Improvement | [License data quality improvements](https://blog.github.com/changelog/2026-08-13-license-data-quality-improvements/) |
+| 2026-08-07 | Improvement | [Secret scanning coverage updates](https://blog.github.com/changelog/2026-08-07-secret-scanning-coverage-updates/) |
+| 2026-08-07 | Deprecation | [GitHub Code Quality no longer adds Copilot as a reviewer](https://blog.github.com/changelog/2026-08-07-github-code-quality-no-longer-adds-copilot-as-a-reviewer/) |
+| 2026-08-04 | New | [Customize code scanning default setup at scale](https://blog.github.com/changelog/2026-08-04-customize-code-scanning-default-setup-at-scale/) |
+| 2026-08-04 | Improvement | [Customize Dependabot pull request branch names](https://blog.github.com/changelog/2026-08-04-customize-dependabot-pull-request-branch-names/) |
+| 2026-08-04 | Improvement | [Code coverage automatic enablement in Code Quality settings](https://blog.github.com/changelog/2026-08-04-code-coverage-automatic-enablement-in-code-quality-settings/) |
+| 2026-08-04 | Improvement | [CodeQL 2.26.2 adds Swift 6.3.3 and Kotlin 2.4.10 support](https://blog.github.com/changelog/2026-08-04-codeql-2-26-2-adds-swift-6-3-3-and-kotlin-2-4-10-support/) |
+| 2026-07-31 | Deprecation | [Restricting npm bypass-2FA granular access tokens](https://blog.github.com/changelog/2026-07-31-restricting-npm-bypass-2fa-granular-access-tokens/) |
+| 2026-07-29 | Improvement | [CodeQL 2.26.1 improves analysis accuracy and framework coverage](https://blog.github.com/changelog/2026-07-29-codeql-2-26-1-improves-analysis-accuracy-and-framework-coverage/) |
+| 2026-07-28 | New | [npm publish-time malware scanning and dual-use metadata](https://blog.github.com/changelog/2026-07-28-npm-publish-time-malware-scanning-and-dual-use-metadata/) |
+| 2026-07-28 | Improvement | [Dependabot alerts on malicious packages across more ecosystems](https://blog.github.com/changelog/2026-07-28-dependabot-alerts-on-malicious-packages-across-more-ecosystems/) |
+| 2026-07-28 | Improvement | [GitHub Actions holds potentially malicious workflows for approval](https://blog.github.com/changelog/2026-07-28-github-actions-holds-potentially-malicious-workflows-for-approval/) |
+| 2026-07-20 | New | [GitHub Code Quality is now generally available](https://blog.github.com/changelog/2026-07-20-github-code-quality-is-now-generally-available/) |
+| 2026-07-15 | Improvement | [Improvements to secret scanning and public monitoring](https://blog.github.com/changelog/2026-07-15-improvements-to-secret-scanning-and-public-monitoring/) |
+| 2026-07-14 | New | [Code scanning shows AI security detections on pull requests](https://blog.github.com/changelog/2026-07-14-code-scanning-shows-ai-security-detections-on-pull-requests/) |
+| 2026-07-14 | Improvement | [Dependabot version updates introduce default package cooldown](https://blog.github.com/changelog/2026-07-14-dependabot-version-updates-introduce-default-package-cooldown/) |
+| 2026-07-14 | Improvement | [Security reviews now available in the GitHub Copilot app](https://blog.github.com/changelog/2026-07-14-security-reviews-now-available-in-the-github-copilot-app/) |
+| 2026-07-13 | New | [Manage secret scanning custom patterns via REST API](https://blog.github.com/changelog/2026-07-13-create-and-manage-secret-scanning-custom-patterns-via-rest-api/) |
+| 2026-07-13 | New | [GitHub Code Quality license estimate in public preview](https://blog.github.com/changelog/2026-07-13-github-code-quality-license-estimate-in-public-preview/) |
+| 2026-07-10 | Improvement | [CodeQL 2.26.0 adds Kotlin 2.4.0 support and AI prompt injection detection](https://blog.github.com/changelog/2026-07-10-codeql-2-26-0-adds-kotlin-2-4-0-support-and-ai-prompt-injection-detection/) |
+| 2026-07-10 | Improvement | [Clearer names for secret scanning detector types](https://blog.github.com/changelog/2026-07-10-clearer-names-for-secret-scanning-detector-types/) |
+| 2026-07-10 | New | [Agentic autofix for code scanning alerts in public preview](https://blog.github.com/changelog/2026-07-10-agentic-autofix-for-code-scanning-alerts-in-public-preview/) |
+| 2026-07-09 | New | [Organization-level targeting for GitHub Code Quality](https://blog.github.com/changelog/2026-07-09-organization-level-targeting-for-github-code-quality/) |
+| 2026-07-08 | New | [Innersource security advisories are generally available](https://blog.github.com/changelog/2026-07-08-innersource-security-advisories-are-generally-available/) |
+| 2026-07-08 | Deprecation | [npm install-time security and GAT bypass2fa deprecation](https://blog.github.com/changelog/2026-07-08-npm-install-time-security-and-gat-bypass2fa-deprecation/) |
+| 2026-07-07 | New | [Secret scanning extended metadata and multipart validation](https://blog.github.com/changelog/2026-07-07-secret-scanning-extended-metadata-and-multipart-validation/) |
+| 2026-07-01 | New | [Secret scanning public monitoring for enterprises](https://blog.github.com/changelog/2026-07-01-secret-scanning-public-monitoring-for-enterprises/) |
+| 2026-07-01 | Improvement | [Secret scanning adds validators for Asana, IBM, and MessageBird](https://blog.github.com/changelog/2026-07-01-secret-scanning-adds-validators-for-asana-ibm-and-messagebird/) |
+| 2026-06-30 | Improvement | [GitHub code coverage merge protection for pull requests](https://blog.github.com/changelog/2026-06-30-github-code-coverage-merge-protection-for-pull-requests/) |
+| 2026-06-30 | New | [Open source license compliance is in public preview](https://blog.github.com/changelog/2026-06-30-open-source-license-compliance-is-in-public-preview/) |
+| 2026-06-30 | Improvement | [Dependabot no longer infers .npmrc](https://blog.github.com/changelog/2026-06-30-dependabot-no-longer-infers-npmrc/) |
+| 2026-06-30 | Improvement | [Upcoming cloud data retention policy for closed security alerts](https://blog.github.com/changelog/2026-06-30-cloud-data-retention-policy-for-closed-security-alerts/) |
+| 2026-06-30 | Deprecation | [Upcoming access restrictions to public API endpoints and UI views](https://blog.github.com/changelog/2026-06-30-upcoming-access-restrictions-to-public-api-endpoints-and-ui-views/) |
+| 2026-06-26 | Improvement | [Read-only Actions cache for untrusted triggers](https://blog.github.com/changelog/2026-06-26-read-only-actions-cache-for-untrusted-triggers/) |
+| 2026-06-25 | Improvement | [npm adds preventive account protection for high-impact accounts](https://blog.github.com/changelog/2026-06-25-npm-adds-preventive-account-protection-for-high-impact-accounts/) |
+| 2026-06-24 | Improvement | [Self-service credential revocation for incident response](https://blog.github.com/changelog/2026-06-24-self-service-credential-revocation-for-incident-response/) |
+| 2026-06-23 | Improvement | [Secret scanning adds extended metadata for Replicate secrets](https://blog.github.com/changelog/2026-06-23-secret-scanning-adds-extended-metadata-for-replicate-secrets/) |
+| 2026-06-23 | New | [Fetch Code Quality findings via REST API](https://blog.github.com/changelog/2026-06-23-fetch-code-quality-findings-via-rest-api/) |
+| 2026-06-23 | Deprecation | [Deprecation of Python 3.9 for Dependabot](https://blog.github.com/changelog/2026-06-23-deprecation-of-python-3-9-for-dependabot/) |
+| 2026-06-18 | New | [Safer pull_request_target defaults for GitHub Actions checkout](https://blog.github.com/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout/) |
+| 2026-06-18 | New | [Control who and what triggers GitHub Actions workflows](https://blog.github.com/changelog/2026-06-18-control-who-and-what-triggers-github-actions-workflows/) |
+| 2026-06-17 | Improvement | [Secret scanning updates – June 2026](https://blog.github.com/changelog/2026-06-17-secret-scanning-updates-june-2026/) |
+| 2026-06-16 | New | [GitHub Code Quality generally available July 20, 2026](https://blog.github.com/changelog/2026-06-16-github-code-quality-generally-available-july-20-2026/) |
+| 2026-06-16 | New | [Organization-level enablement for GitHub Code Quality](https://blog.github.com/changelog/2026-06-16-organization-level-enablement-for-github-code-quality/) |
+| 2026-06-10 | Improvement | [Incremental analysis for Go, C/C++, and CodeQL CLI](https://blog.github.com/changelog/2026-06-10-incremental-analysis-for-go-c-c-and-codeql-cli/) |
+| 2026-06-10 | Improvement | [Dedicated security review command now available in Copilot CLI](https://blog.github.com/changelog/2026-06-10-dedicated-security-review-command-now-available-in-copilot-cli/) |
+| 2026-06-09 | New | [Dependabot version updates now support the Deno ecosystem](https://blog.github.com/changelog/2026-06-09-dependabot-version-updates-now-support-the-deno-ecosystem/) |
+| 2026-06-09 | Deprecation | [Upcoming breaking changes for npm v12](https://blog.github.com/changelog/2026-06-09-upcoming-breaking-changes-for-npm-v12/) |
+| 2026-06-09 | New | [Periodic code scanning of inactive repositories](https://blog.github.com/changelog/2026-06-09-periodic-code-scanning-of-inactive-repositories/) |
+| 2026-06-09 | Improvement | [Security validation for third-party coding agents](https://blog.github.com/changelog/2026-06-09-security-validation-for-third-party-coding-agents/) |
+| 2026-06-05 | Improvement | [CodeQL 2.25.6 adds Swift 6.3.2 support and improves C# coverage](https://blog.github.com/changelog/2026-06-05-codeql-2-25-6-adds-swift-6-3-2-support-and-improves-c-coverage/) |

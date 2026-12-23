@@ -38,7 +38,27 @@ jobs:
 
       # Runs after the rebuild because each window starts from the new snapshot date.
       - name: Regenerate changelog lists
+        id: changelog
+        # The changelog has no stable API. If it breaks, the docs refresh still goes out
+        # with the last good lists, and the final step turns the run red.
+        continue-on-error: true
         run: python3 build/lib/build_changelog.py
+
+      # The branch is rebuilt from main, so a list that failed today would otherwise
+      # replace a newer one already in the open PR.
+      - name: Keep lists from the open refresh PR
+        if: steps.changelog.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh pr list --head "$BRANCH" --state open --json number --jq length)
+          if [ "$open" = 0 ]; then exit 0; fi
+          git fetch --quiet --depth=1 origin "$BRANCH"
+          git ls-files 'plugins/*/changelog.md' | while read -r list; do
+            if git diff --quiet -- "$list" && git cat-file -e "FETCH_HEAD:$list" 2>/dev/null; then
+              git restore --source=FETCH_HEAD -- "$list"
+            fi
+          done
 
       - name: Check for changes
         id: diff
@@ -65,6 +85,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TESTS: ${{ steps.tests.outcome }}
+          CHANGELOG: ${{ steps.changelog.outcome }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898283+github-actions[bot]@users.noreply.github.com'
@@ -80,6 +101,10 @@ jobs:
             echo
             git diff --stat origin/main...HEAD | tail -1
             echo
+            if [ "$CHANGELOG" != success ]; then
+              echo 'Some changelog lists failed to rebuild and are older than this PR, see the workflow run.'
+              echo
+            fi
             if [ "$TESTS" = success ]; then
               echo 'Tests passed.'
             else
@@ -102,3 +127,9 @@ jobs:
             gh pr create --base main --head "$BRANCH" --title 'Refresh upstream references' \
               --body-file .build-cache/pr-body.md ${draft:+"$draft"}
           fi
+
+      - name: Fail if the changelog lists did not build
+        if: steps.changelog.outcome == 'failure'
+        run: |
+          echo '::error::build_changelog.py failed, see the Regenerate changelog lists step.'
+          exit 1

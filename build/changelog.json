@@ -1,5 +1,5 @@
 {
-  "api": "https://github.blog/wp-json/wp/v2",
+  "site": "https://blog.github.com",
   "lookback_days": 365,
   "plugins": {
     "github-projects-issues-docs": {

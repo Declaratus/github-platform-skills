@@ -1,34 +1,34 @@
 # GitHub Changelog entries newer than the docs snapshots
 
-Status: accepted, 2026-11-23. Shipped in #8 and #10.
+Status: accepted, 2026-11-23. Shipped in #8 and #10. Source changed 2026-12-23 after GitHub moved the blog, see below.
 
 ## Decision
 
-Generate each docs plugin's `changelog.md` from the GitHub Changelog REST API with one shared script, `build/lib/build_changelog.py`, driven by `build/changelog.json`. The daily refresh workflow runs it after the docs rebuild, so changelog updates land in the same refresh PR as the docs. No standalone changelog skill, and no hand-maintained seed lists.
+Generate each docs plugin's `changelog.md` from the GitHub Changelog's year pages with one shared script, `build/lib/build_changelog.py`, driven by `build/changelog.json`. The daily refresh workflow runs it after the docs rebuild, so changelog updates land in the same refresh PR as the docs. No standalone changelog skill, and no hand-maintained seed lists.
 
-## What exists upstream (checked 2026-11-23)
+## What exists upstream (checked 2026-12-23)
 
-There is no git-backed source. `github/changelog` and `github/blog` do not exist (404 via `gh api`). `github/roadmap` exists but was last pushed 2024-10-15. `github/docs` has a `CHANGELOG.md`, but it records docs-team edits, not product changes.
-
-The changelog runs on WordPress, and two machine-readable sources work:
+Around 2026-12-02 the blog moved from WordPress on `github.blog` to a new site on `blog.github.com`. The WordPress REST API this build used is gone (404), and the per-label feeds redirect to the unfiltered one. The daily refresh failed from 2026-12-02 until the build moved to the sources below.
 
 | Source | Result |
 |---|---|
-| `https://github.blog/wp-json/wp/v2/changelogs` | 200, JSON. Filters: `label`, `type`, `after`, `before`, `modified_after`, `search`. `X-WP-Total` reported 3942 entries. 100 per page. |
-| `https://github.blog/wp-json/wp/v2/label` | 200, the 12 current labels plus legacy ones, with ids and counts |
-| `https://github.blog/wp-json/wp/v2/type` | 200: `new-releases`, `improvements`, `deprecations` |
-| `https://github.blog/changelog/feed/` | 200, RSS, 10 items per page |
-| `https://github.blog/changelog/label/<slug>/feed/` | 200, RSS, 10 items per page, `?paged=N` for older |
+| `https://blog.github.com/changelog/<year>/` | HTML, every entry of the year in one request, back to 2018. Date, title, link, type and labels, no summary. 978 entries for 2026. |
+| `https://blog.github.com/api/article/?pathname=/changelog/<slug>/` | JSON for one entry: `intro`, `publishedAt`, `changeTypes`, `labels`, markdown `body`. Linked from each entry page but not documented. No listing. |
+| `https://blog.github.com/changelog/feed/` | RSS with full bodies, types and labels, 10 items per page, `?paged=N` back to 2018. `?label=` is ignored. |
+| `https://blog.github.com/changelog/?label=<slug>` | HTML filtered for a browser, current year only. The other entries are still in the markup, marked `hidden`. |
+| `https://blog.github.com/sitemap-changelog.xml` | Every entry URL with a timestamp, nothing else |
 
-The RSS feeds are fine for an agent checking live, but 10 items per page makes them poor for a build. The REST API gives a full date window in one or two requests, so the build uses that.
+The build reads the year pages, and calls the article API only for plugins with a `match` regex, for entries whose title did not match. That reproduces the old filter: every entry in the billing and migrations lists built from the REST API on 2026-12-01 is still there. A year from the feed would take about 98 requests, and its timestamps are UTC, so some entries (57 of 978 in 2026) land on the day after the date the site shows.
 
-Nothing here is pinnable the way a github/docs commit is. Entries can be edited after publication and there is no revision id. The generated file records the window it covers instead (`This list covers <start> to <build date>`), and the refresh PR diff shows what changed.
+No public git source turned up. `github/changelog`, `github/blog` and `github/blog.github.com` return 404 via `gh api`, the site's pages and scripts name no repo, `github/roadmap` only tracks plans in issues, and the `CHANGELOG.md` in `github/docs` records docs-team edits. The GitHub MCP server documents no changelog tool. Third-party mirrors exist (`garysassano/news-archive` commits the entries as JSONL), but none is a safe build dependency.
+
+Nothing here is pinnable the way a github/docs commit is. Entries can be edited after publication and there is no revision id. The generated file records its window start and build date instead, and the refresh PR diff shows what changed.
 
 ## Labels
 
 Current labels with useful counts: `copilot` (861), `application-security` (715), `platform-governance` (517), `collaboration-tools` (483), `enterprise-management-tools` (429), `actions` (397), `ecosystem-and-accessibility` (299), `supply-chain-security` (292), `community-engagement` (219), `client-apps` (215), `account-management` (184), `projects-and-issues` (136).
 
-There is no billing label. `/changelog/label/billing/` and `/changelog/label/enterprise-management/` return 404. The working slugs are `account-management` and `enterprise-management-tools` (both the HTML page and `/feed/` return 200). `enterprise-management-tools` is broad and carries a lot of Copilot admin news, so the billing config adds a `match` regex over title and excerpt. It still lets a few non-billing entries through (for example "EMU deletions fix"), which is cheap compared to missing a budget or SKU change.
+There is no billing label. The slugs to use are `account-management` and `enterprise-management-tools`. `enterprise-management-tools` is broad and carries a lot of Copilot admin news, so the billing config adds a `match` regex over title and summary. It still lets a few non-billing entries through (for example "EMU deletions fix"), which is cheap compared to missing a budget or SKU change.
 
 Plugin mapping in `build/changelog.json`:
 
@@ -56,11 +56,11 @@ Per-plugin files generated from one script and one config give the same SKILL.md
 
 ## SKILL.md wording
 
-Each docs SKILL.md keeps a short "Check for newer changes first" section pointing at `changelog.md`: the list covers up to its build date, and the label feed it names covers anything after. The projects-issues SKILL.md on this branch shows the wording.
+Each docs SKILL.md keeps a short "Check for newer changes first" section pointing at `changelog.md`: the list covers up to its build date, and the feed it names covers anything after, filtered by the labels it lists. The projects-issues SKILL.md on this branch shows the wording.
 
 ## Open questions
 
 - github-copilot-docs has no changelog file and instead tells the agent to fetch live pages. Adding `copilot` to the config would give it a list, but that label averages over 2 entries a day, so it needs a short lookback (60 to 90 days) or a `match` filter. Left out of the prototype.
-- The REST API is stock WordPress, not a documented GitHub API. If it goes away, the script fails loudly and the last good `changelog.md` stays in place; the fallback is paging the RSS feeds.
+- None of this is a documented API, so a redesign can break the parser. It refuses a page with no entries, an entry missing its date, title, link or labels, or no entry from January (a sign the page is cut short). A plugin that fails keeps its last good list and the others still build. The refresh workflow then opens the docs PR anyway, says so in the PR, and ends red. The fallback is paging the RSS feed.
 - Changelog entries change daily, so the refresh PR will open most days even when the docs pins do not move. That is the point, but it is more PR traffic than today.
 - billing and code-security branches each carry a hand-written `changelog.md`. When they merge, delete those and run `python3 build/lib/build_changelog.py`.
