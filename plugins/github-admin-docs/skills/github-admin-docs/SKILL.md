@@ -33,16 +33,16 @@ Say which branch you used ("on GHES 3.20 and later..."), so the user can spot a 
 
 The docs snapshot lags the product. For Enterprise Cloud and GHE.com, read `changelog.md` (next to this file) when the question is about recent features or preview vs GA status. It lists GitHub Changelog entries up to its build date and names the feed and labels to check for anything later. Compare against `upstream_committed_at` in `references/SOURCE.json`.
 
-GHES release notes are not bundled (the local `release-notes.md` and `all-releases.md` are layout stubs). For known issues, deprecations, patch-level fixes or upgrade planning on a specific version, use the live pages:
+GHES release notes are not bundled (the local `release-notes.md` is a layout stub). For known issues, deprecations, patch-level fixes or upgrade planning on a specific version, use the live pages:
 
 - Release notes for one version: `https://docs.github.com/en/enterprise-server@<version>/admin/release-notes` (for example `@3.22`).
-- Support window, closing-down dates and minimum supporting versions: https://docs.github.com/en/enterprise-server@latest/admin/all-releases
+- Support window and closing-down dates: https://docs.github.com/en/enterprise-server@latest/admin/all-releases. The recommended CodeQL CLI and minimum Actions runner versions per release are in the local `references/all-releases.md`.
 - Supported upgrade paths: `references/upgrading-your-instance/preparing-to-upgrade/upgrade-requirements.md`, then the target version's release notes.
 
 ## How to find the right page
 
 1. Pick the section from the table below.
-2. Read that section's `index.md`. Its `children:` frontmatter lists pages in order.
+2. Read that section's `index.md`. Its `children:` frontmatter lists pages in order. A child starting with `/content/` lives in another docs section and is not bundled; drop `/content` and cite `https://docs.github.com/en<path>`.
 3. Otherwise `Grep` the whole `references/` tree for the feature, setting or `ghe-` command name. File names match URL slugs.
 
 | Topic | Start in |
@@ -99,7 +99,7 @@ Product-name variables and reusable snippets are resolved at build time. Remaini
 
 - `[AUTOTITLE](/admin/a/b)` links another page. Map it to `references/a/b.md` or `references/a/b/index.md`. Links with a version prefix such as `/enterprise-cloud@latest/admin/a/b` or `/enterprise-server@latest/admin/a/b` point at the same local page, read with that deployment's branch. Links outside `/admin/` are not bundled; cite them as `https://docs.github.com/en<path>`.
 - If that local path does not exist, search frontmatter `redirect_from:` for the original `/admin/...` path. A redirect alias is not a missing page.
-- `release-notes.md`, `all-releases.md` and `enterprise-onboarding.md` are rendered from layouts or data that are not bundled. Use their live URLs.
+- `release-notes.md`, `enterprise-onboarding.md` and the release date tables in `all-releases.md` are rendered from layouts or data that are not bundled. Use their live URLs.
 - `{% raw %}...{% endraw %}` wraps literal expressions in examples. Drop the wrapper when copying.
 - `(icon: name)` marks a UI icon next to a button label. Images were stripped; alt text remains.
 
