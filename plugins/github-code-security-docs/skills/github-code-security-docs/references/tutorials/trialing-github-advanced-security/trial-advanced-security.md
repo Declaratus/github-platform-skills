@@ -39,11 +39,15 @@ Your payment method does not affect whether you can start a trial. However, you 
 To set up a trial of GitHub Advanced Security using this method, you must meet the following criteria:
 
 * You are an owner of an enterprise account. See [AUTOTITLE](/enterprise-cloud@latest/admin/concepts/enterprise-fundamentals/enterprise-accounts).
+* You pay by credit card or PayPal.
+* You have not previously purchased GitHub Advanced Security and do not currently have a paid license.
 * You are not already using metered billing for GitHub Advanced Security.
 * If you have had a previous GitHub Advanced Security trial, you have had no more than one previous trial. That trial ended at least 180 days ago.
+* Your enterprise has 300 or fewer seats.
 
 > [!TIP]
-> **No enterprise account?** Start a trial of GitHub Enterprise Cloud with GitHub Advanced Security. See [AUTOTITLE](/enterprise-cloud@latest/admin/overview/setting-up-a-trial-of-github-enterprise-cloud).
+> * **No enterprise account?** Start a trial of GitHub Enterprise Cloud with GitHub Advanced Security. See [AUTOTITLE](/enterprise-cloud@latest/admin/overview/setting-up-a-trial-of-github-enterprise-cloud).
+> * **Pay by invoice:** Contact [GitHub's Sales team](https://github.com/enterprise/contact) to arrange a trial.
 
 {% endif %}
 
