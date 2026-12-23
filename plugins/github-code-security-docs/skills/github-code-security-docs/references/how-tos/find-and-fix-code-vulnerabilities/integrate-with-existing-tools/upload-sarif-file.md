@@ -89,7 +89,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      # required for all workflows
+      # required for this workflow
       security-events: write
       # only required for workflows in private repositories
       actions: read
@@ -130,7 +130,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      # required for all workflows
+      # required for this workflow
       security-events: write
       # only required for workflows in private repositories
       actions: read

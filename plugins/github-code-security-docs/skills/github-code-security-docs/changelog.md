@@ -3,7 +3,7 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list was built on 2026-12-23 and starts at 2026-06-03. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
+This list was built on 2026-12-23 and starts at 2026-06-26. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
 For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
@@ -169,20 +169,3 @@ The feed carries every label, 10 entries per page, with older entries on `?paged
 | 2026-06-30 | Improvement | [Upcoming cloud data retention policy for closed security alerts](https://blog.github.com/changelog/2026-06-30-cloud-data-retention-policy-for-closed-security-alerts/) |
 | 2026-06-30 | Deprecation | [Upcoming access restrictions to public API endpoints and UI views](https://blog.github.com/changelog/2026-06-30-upcoming-access-restrictions-to-public-api-endpoints-and-ui-views/) |
 | 2026-06-26 | Improvement | [Read-only Actions cache for untrusted triggers](https://blog.github.com/changelog/2026-06-26-read-only-actions-cache-for-untrusted-triggers/) |
-| 2026-06-25 | Improvement | [npm adds preventive account protection for high-impact accounts](https://blog.github.com/changelog/2026-06-25-npm-adds-preventive-account-protection-for-high-impact-accounts/) |
-| 2026-06-24 | Improvement | [Self-service credential revocation for incident response](https://blog.github.com/changelog/2026-06-24-self-service-credential-revocation-for-incident-response/) |
-| 2026-06-23 | Improvement | [Secret scanning adds extended metadata for Replicate secrets](https://blog.github.com/changelog/2026-06-23-secret-scanning-adds-extended-metadata-for-replicate-secrets/) |
-| 2026-06-23 | New | [Fetch Code Quality findings via REST API](https://blog.github.com/changelog/2026-06-23-fetch-code-quality-findings-via-rest-api/) |
-| 2026-06-23 | Deprecation | [Deprecation of Python 3.9 for Dependabot](https://blog.github.com/changelog/2026-06-23-deprecation-of-python-3-9-for-dependabot/) |
-| 2026-06-18 | New | [Safer pull_request_target defaults for GitHub Actions checkout](https://blog.github.com/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout/) |
-| 2026-06-18 | New | [Control who and what triggers GitHub Actions workflows](https://blog.github.com/changelog/2026-06-18-control-who-and-what-triggers-github-actions-workflows/) |
-| 2026-06-17 | Improvement | [Secret scanning updates – June 2026](https://blog.github.com/changelog/2026-06-17-secret-scanning-updates-june-2026/) |
-| 2026-06-16 | New | [GitHub Code Quality generally available July 20, 2026](https://blog.github.com/changelog/2026-06-16-github-code-quality-generally-available-july-20-2026/) |
-| 2026-06-16 | New | [Organization-level enablement for GitHub Code Quality](https://blog.github.com/changelog/2026-06-16-organization-level-enablement-for-github-code-quality/) |
-| 2026-06-10 | Improvement | [Incremental analysis for Go, C/C++, and CodeQL CLI](https://blog.github.com/changelog/2026-06-10-incremental-analysis-for-go-c-c-and-codeql-cli/) |
-| 2026-06-10 | Improvement | [Dedicated security review command now available in Copilot CLI](https://blog.github.com/changelog/2026-06-10-dedicated-security-review-command-now-available-in-copilot-cli/) |
-| 2026-06-09 | New | [Dependabot version updates now support the Deno ecosystem](https://blog.github.com/changelog/2026-06-09-dependabot-version-updates-now-support-the-deno-ecosystem/) |
-| 2026-06-09 | Deprecation | [Upcoming breaking changes for npm v12](https://blog.github.com/changelog/2026-06-09-upcoming-breaking-changes-for-npm-v12/) |
-| 2026-06-09 | New | [Periodic code scanning of inactive repositories](https://blog.github.com/changelog/2026-06-09-periodic-code-scanning-of-inactive-repositories/) |
-| 2026-06-09 | Improvement | [Security validation for third-party coding agents](https://blog.github.com/changelog/2026-06-09-security-validation-for-third-party-coding-agents/) |
-| 2026-06-05 | Improvement | [CodeQL 2.25.6 adds Swift 6.3.2 support and improves C# coverage](https://blog.github.com/changelog/2026-06-05-codeql-2-25-6-adds-swift-6-3-2-support-and-improves-c-coverage/) |

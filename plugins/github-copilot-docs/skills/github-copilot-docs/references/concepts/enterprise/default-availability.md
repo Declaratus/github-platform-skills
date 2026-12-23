@@ -66,8 +66,9 @@ The default policy applies to models that you have not explicitly configured. Th
 The following models are **not** in scope. They are disabled by default, regardless of your "Default availability" policy setting.
 
 * Pre-GA models
-* Open weight models (DeepSeek, Kimi K3)
-* Models that are not covered by GitHub's data retention agreement (Claude Fable 5, Claude Fable 5.1, Claude Fable 5.2)
+* Open weight models (DeepSeek, Kimi K3.1 Pro)
+* Models that are not covered by GitHub's data retention agreement (Claude Fable 5.1, Claude Fable 5.2)
+* Claude Opus 5.6, unless your enterprise has been approved for zero data retention (ZDR) access. For approved enterprises, Claude Opus 5.6 follows your default policy.
 * For enterprises that have restricted models to data-resident or FedRAMP-compliant models, any models that do not respect these policies
 
 ### Policy states

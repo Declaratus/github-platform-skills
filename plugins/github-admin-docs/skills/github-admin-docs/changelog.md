@@ -3,7 +3,7 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list was built on 2026-12-23 and starts at 2026-08-02. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
+This list was built on 2026-12-23 and starts at 2026-08-25. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
 For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
@@ -95,18 +95,3 @@ The feed carries every label, 10 entries per page, with older entries on `?paged
 | 2026-08-26 | New | [GitHub Apps can now access enterprise billing data](https://blog.github.com/changelog/2026-08-26-github-apps-can-now-access-enterprise-billing-data/) |
 | 2026-08-25 | Improvement | [Rule insights dashboard generally available](https://blog.github.com/changelog/2026-08-25-rule-insights-dashboard-generally-available/) |
 | 2026-08-25 | Improvement | [Push rules in rulesets now support path exceptions](https://blog.github.com/changelog/2026-08-25-push-rules-in-rulesets-now-support-path-exceptions/) |
-| 2026-08-20 | Improvement | [Track GitHub Code Quality enablement changes in the audit log](https://blog.github.com/changelog/2026-08-20-track-github-code-quality-enablement-changes-in-the-audit-log/) |
-| 2026-08-19 | Improvement | [Track organization code quality trends](https://blog.github.com/changelog/2026-08-19-track-organization-code-quality-trends/) |
-| 2026-08-18 | New | [Enterprise managed settings in GitHub Copilot for JetBrains](https://blog.github.com/changelog/2026-08-18-enterprise-managed-settings-in-github-copilot-for-jetbrains/) |
-| 2026-08-18 | Improvement | [Credential revocation and deauthorization by token type](https://blog.github.com/changelog/2026-08-18-credential-revocation-and-deauthorization-by-token-type/) |
-| 2026-08-12 | Improvement | [Rule insights for organizations in public preview](https://blog.github.com/changelog/2026-08-12-rule-insights-for-organizations-in-public-preview/) |
-| 2026-08-11 | New | [Copilot memory and Ollama in GitHub Copilot for JetBrains](https://blog.github.com/changelog/2026-08-11-copilot-memory-and-ollama-in-github-copilot-for-jetbrains/) |
-| 2026-08-11 | New | [Automatically migrate branch protection rules to repository rulesets](https://blog.github.com/changelog/2026-08-11-automatically-migrate-branch-protection-rules-to-repository-rulesets/) |
-| 2026-08-11 | Improvement | [Per-model token breakdown in the usage report](https://blog.github.com/changelog/2026-08-11-per-model-token-breakdown-in-the-usage-report/) |
-| 2026-08-10 | Improvement | [GitHub billing in India now supports automatic recurring payments](https://blog.github.com/changelog/2026-08-10-github-billing-in-india-now-supports-automatic-recurring-payments/) |
-| 2026-08-07 | Improvement | [Enterprises can now install third-party GitHub Apps](https://blog.github.com/changelog/2026-08-07-enterprises-can-now-install-third-party-github-apps/) |
-| 2026-08-07 | Improvement | [Copilot impact dashboard adds a return on investment section](https://blog.github.com/changelog/2026-08-07-copilot-impact-dashboard-adds-a-return-on-investment-section/) |
-| 2026-08-07 | Improvement | [Copilot usage metrics API adds agent app activity](https://blog.github.com/changelog/2026-08-07-copilot-usage-metrics-api-adds-agent-app-activity/) |
-| 2026-08-04 | Deprecation | [Retiring the Copilot Billing Preview app](https://blog.github.com/changelog/2026-08-04-retiring-the-copilot-billing-preview-app/) |
-| 2026-08-03 | New | [Enterprise team specialization for managed settings](https://blog.github.com/changelog/2026-08-03-enterprise-team-specialization-for-managed-settings/) |
-| 2026-08-03 | New | [Migrate from GitLab to GitHub with GitHub Enterprise Importer](https://blog.github.com/changelog/2026-08-03-migrate-from-gitlab-to-github-with-github-enterprise-importer/) |

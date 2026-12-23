@@ -66,18 +66,10 @@ Enterprise teams can:
 * Be **added to organizations**, where organization administrators can grant the team additional access and permissions.
 * Receive **bypass access** on rulesets.
 {%- ifversion enterprise-teams-ga %}
-* Be mentioned, assigned, or requested for review in **issues and pull requests**.
+* Be mentioned, assigned, or requested for review in **issues and pull requests** (mentions require special syntax, see [AUTOTITLE](/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#mentioning-enterprise-teams)).
 {%- endif %}
 
-{%- ifversion enterprise-teams-ga %}
-
-To @-mention an enterprise team, or request a review from the team, use the team's slug in the format `@/ent:TEAM-SLUG`. GitHub generates the slug from the team's name and adds the `ent:` prefix, so an enterprise team named `Platform SRE` has the slug `ent:platform-sre`.
-
-To mention the team from an organization it is assigned to, such as `octo-org`, use `@octo-org/ent:platform-sre`. You can mention an enterprise team from any organization the team is assigned to.
-
-{%- endif %}
-
-However, unlike organization teams, enterprise teams currently do **not** support:
+Unlike organization teams, enterprise teams currently do **not** support:
 
 {%- ifversion enterprise-teams-ga %}
 {%- else %}
@@ -93,6 +85,6 @@ However, unlike organization teams, enterprise teams currently do **not** suppor
 * Nested teams
 * Team maintainers
 
-There are **limits on enterprise teams**. You can create up to 2,500 teams for a single enterprise and add up to 5,000 users to each team. Each team can be assigned to a maximum of {% ifversion ghes %}15,000{% else %}1,000{% endif %} organizations.
+There are **limits on enterprise teams**. You can create up to 2,500 teams for a single enterprise and add up to {% ifversion ghes %}5,000{% else %}15,000{% endif %} users to each team. Each team can be assigned to a maximum of {% ifversion ghes %}15,000{% else %}1,000{% endif %} organizations.
 
 For more information about the capabilities of organization teams, see [AUTOTITLE](/organizations/organizing-members-into-teams/about-teams).

@@ -18,7 +18,7 @@ docsTeamMetrics:
 
 You can use the settings in the GitHub Copilot app or the `/sandbox` slash command in Copilot CLI to grant extra paths, adjust network access, or turn sandboxing on or off.
 
-Local sandboxing limits access to files, network resources, and credentials on your machine, reducing the potential impact of an unintended command. Settings are configured separately in the Copilot app and Copilot CLI. Changing them in one does not change them in the other.
+Local sandboxing limits access to files, network resources, and credentials on your machine, reducing the potential impact of an unintended command. Settings are configured separately in the Copilot app and Copilot CLI. Changing them in one does not change them in the other. The one exception is keychain access on macOS, which the Copilot app takes from your Copilot CLI settings. See [Configuring authentication settings](#configuring-authentication-settings).
 
 > [!NOTE]
 > If you get your Copilot license from an enterprise, some or all sandbox settings may be controlled by enterprise managed settings.
@@ -68,7 +68,7 @@ In the repository settings, you can configure:
 
 #### Configuring filesystem access
 
-By default, a sandboxed session has read/write access to its workspace and current working directory. You can grant access to additional folders or prevent access to specific folders.
+By default, a sandboxed session has read/write access to its workspace and current working directory. It also has read/write access to local files and folders that you add to **Library** for the session, and read-only access to files that you attach to a prompt. These automatic grants don't appear in the sandbox settings. You can grant access to additional folders or prevent access to specific folders.
 
 In the "Sandbox" section of the repository settings, configure any of the following lists:
 
@@ -93,7 +93,7 @@ Network restrictions can affect package installation, API calls, preview servers
 
 On Linux, sandboxed processes cannot connect directly to servers on your computer's localhost. The local network setting still controls requests through the built-in local proxy, as well as in-process operations such as web requests and remote MCP connections.
 
-The operating-system limitations described in [Configuring network settings](#configuring-network-settings) also apply to the app. Unlike the app's **Local network** setting, the CLI's **Allow local network** setting is turned off by default.
+Local network access in the app is subject to the same operating-system limitations as in the CLI. For details of how it works on macOS, Linux, and Windows, see [Configuring network settings](#configuring-network-settings).
 
 #### Configuring credentials
 
@@ -135,7 +135,8 @@ The **General** tab controls the top-level sandbox behavior. When enterprise man
 
 | Setting | Description |
 | --- | --- |
-| **Enable sandbox** | Run shell commands inside the sandbox. You can also toggle this with `/sandbox enable` and `/sandbox disable`. |
+| **Enable sandbox for this session** | Run shell commands inside the sandbox in the current session. This does not change your saved setting. |
+| **Enable sandbox on new sessions** | Set the saved sandboxing default in `settings.json` without changing the current session. Unlike this checkbox, `/sandbox enable` and `/sandbox disable` ordinarily change both the saved default and the current session. |
 | **Allow sandbox bypass** | Let the model request that individual commands run outside the sandbox, subject to approval. A bypass prompt can also let you disable sandboxing for the rest of the current session. Turned on by default. For more information, see [Allowing sandbox bypass](#allowing-sandbox-bypass). |
 | **Sandbox MCP servers** | Run MCP servers inside the sandbox. Turned on by default. |
 | **Sandbox LSP servers** | Run language servers (LSP servers) inside the sandbox. Turned on by default. |
@@ -164,6 +165,8 @@ The **Credentials** tab controls authentication for Git and GitHub CLI, and lets
 | **Masked environment variables** | Choose additional environment variables to replace with placeholders, and the HTTPS hosts that can receive their real values. |
 
 On macOS, keychain access is turned off by default. To allow sandboxed commands to use the system keychain, set `sandbox.userPolicy.seatbelt.keychainAccess` to `true` in your personal `settings.json` file. This option is not available through `/sandbox` or `/settings`.
+
+The Copilot app has no keychain setting of its own. Local sessions in the app use the `keychainAccess` value from this same `settings.json` file. A change applies to app sessions when they start or restart.
 
 #### Masking environment variables
 
@@ -233,7 +236,9 @@ You can specify paths that you want to add to the sandbox. This allows you to gr
 1. Type a file or directory path. Use an absolute path—for example, `/Users/octocat/projects/app` on macOS or Linux, or `C:\Users\octocat\projects\app` on Windows. Then press <kbd>Enter</kbd>.
 
    > [!NOTE]
-   > Adding a directory includes its entire subtree. Wildcards are not supported.
+   > Adding a directory includes its entire subtree. Wildcards are supported only for denied paths.
+   >
+   > A wildcard blocks only the matching files and folders that exist when a command starts. If a matching file or folder is created after that, it is not blocked for that command. It is blocked for commands that start later. MCP servers and language servers run until they are restarted, so new matches are not blocked for them until then.
 
 1. Use the left and right arrow keys on your keyboard to navigate between the permissions options: **Read/Write**, **Read-Only**, **Denied**. Then press <kbd>Enter</kbd> to select an option.
 
@@ -254,7 +259,7 @@ The **Network** tab controls whether sandboxed processes can make network connec
 | Setting | Description |
 | --- | --- |
 | **Allow outbound connections** | Turned on by default. Allows connections to public and private networks, subject to any host rules. Turning it off disables the remote proxy, but host rules still apply to permitted local connections. |
-| **Allow local network** | Turned off by default. Controls host-local access, such as connections to a development server on your machine. Private IP ranges are distinct from localhost and follow outbound and host rules. Platform requirements still apply, as described below. |
+| **Allow local network** | Turned on by default. Controls host-local access, such as connections to a development server on your machine. Private IP ranges are distinct from localhost and follow outbound and host rules. Platform requirements still apply, as described below. |
 | **Host rules** | Allow or deny connections to hostnames, IP addresses, or CIDR blocks. See [Allowing or blocking specific hosts](#allowing-or-blocking-specific-hosts). |
 | **Remote proxy** | Route the sandbox's outbound traffic through an HTTP proxy. See [Routing traffic through an HTTP proxy](#routing-traffic-through-an-http-proxy). |
 
@@ -322,6 +327,34 @@ Keep the following in mind:
 * On macOS and Linux, sandboxed programs cannot bypass the proxy by connecting directly. On Windows, the sandbox relies on programs honoring the proxy settings. Windows also requires a supported version and **Allow local network**, which permits private-network access as well.
 * Your organization can enforce the proxy URL through managed settings. When it does, the URL is shown as `(managed)`, but you can still provide your own username and password.
 
+#### Trusting additional CA certificates
+
+In Copilot CLI, you can trust an additional CA for a TLS-inspecting proxy by adding `sandbox.userPolicy.network.extraCaCertificates` to your personal `settings.json` file:
+
+```json
+{
+  "sandbox": {
+    "userPolicy": {
+      "network": {
+        "extraCaCertificates": [
+          "/etc/ssl/corp-root-ca.pem"
+        ]
+      }
+    }
+  }
+}
+```
+
+Each entry must be an absolute path to a readable public PEM file containing one or more X.509 CA certificates, all marked `CA:TRUE`, and no private keys. If a path is relative or the file is missing, unreadable, contains a private key, or contains a non-CA certificate, affected sandboxed launches that use the local proxy stop with an error naming the path.
+
+Trust only CAs you recognize. A trusted CA can vouch for any destination, so restrict write access to certificate files. These certificates are added to the local proxy trust roots while it is active. Enable sandboxing and configure an upstream proxy to activate the local proxy. An inherited host proxy alone does not activate it. Network permissions and TLS verification still apply.
+
+These certificates are available to sandboxed applications that honor the standard CA environment variables. Applications that use a separate trust store, including Java and Windows built-in `curl.exe`, need separate configuration. This setting does not configure destination-certificate trust for the built-in web requests or remote MCP connections.
+
+Your administrator can add CA paths through managed settings. You can also add your own paths, but you cannot remove paths set by your administrator. Repository settings cannot set this key. For more information, see [AUTOTITLE](/copilot/reference/enterprise-administrators/enterprise-managed-settings#sandboxuserpolicynetwork).
+
+When sandboxing is enabled, run `/sandbox policy` to see the configured CA file paths. The list does not show whether the files exist, are valid, or are currently in use.
+
 ### Enabling and disabling the sandbox quickly
 
 You can toggle the sandbox on or off without opening the full configuration interface:
@@ -329,7 +362,7 @@ You can toggle the sandbox on or off without opening the full configuration inte
 * **Enable**: Enter `/sandbox enable` in the Copilot CLI session.
 * **Disable**: Enter `/sandbox disable` in the Copilot CLI session.
 
-Ordinarily, these commands change the saved **Enable sandbox** setting. If managed settings require sandboxing and permit bypass, `/sandbox disable` instead turns sandboxing off only for the current session. Running `/sandbox enable` restores it for that session.
+Ordinarily, these commands change the saved **Enable sandbox on new sessions** setting. If managed settings require sandboxing and permit bypass, `/sandbox disable` instead turns sandboxing off only for the current session. Running `/sandbox enable` restores it for that session.
 
 ### Viewing your current sandbox settings
 

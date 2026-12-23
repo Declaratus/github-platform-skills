@@ -28,7 +28,7 @@ GitHub Copilot CLI gives you quick access to a powerful AI agent, without having
 
 * Linux
 * macOS
-* Windows from within Powershell and [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about)
+* Windows from within PowerShell and [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about)
 
 For installation instructions, see [AUTOTITLE](/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli).
 
@@ -42,7 +42,7 @@ To start an interactive session, enter `copilot`. Within an interactive session,
 
   ![Screenshot of the Welcome message in the interactive interface of Copilot.](/assets/images/help/copilot/copilot-cli-welcome.png)
 
-  The interactive interface has two modes. In addition to the default ask/execute mode there is also a **plan mode** in which Copilot will build a structured implementation plan for a task you want to complete.
+  The interactive interface has three modes: the default ask/execute mode, **plan mode** for building a structured implementation plan, and **Autopilot mode** for working through a task autonomously.
 
   Press <kbd>Shift</kbd>+<kbd>Tab</kbd> to cycle between modes. In plan mode, Copilot analyzes your request, asks clarifying questions to understand scope and requirements, and builds a plan before writing any code. This helps you catch misunderstandings before any code is written, and stay in control of complex, multi-step tasks.
 
@@ -50,16 +50,17 @@ To start an interactive session, enter `copilot`. Within an interactive session,
 
 You can also pass the CLI a single prompt directly on the command line. The CLI completes the task and then exits.
 
-To use the CLI programmatically, include the `-p` or `--prompt` command-line option in your command. To allow Copilot to modify and execute files you should also use one of the approval options described later in this article—see [Allowing tools to be used without manual approval](#allowing-tools-to-be-used-without-manual-approval) ). For example:
+To use the CLI programmatically, include the `-p` or `--prompt` command-line option in your command. To allow Copilot to modify and execute files you should also use one of the approval options described later in this article—see [Allowing tools to be used without manual approval](#allowing-tools-to-be-used-without-manual-approval). For example:
 
   ```bash copy
-  copilot -p "Show me this week's commits and summarize them" --allow-tool='shell(git)'
+  copilot -p "Show me this week's commits and summarize them" --allow-tool='shell(git log)'
   ```
 
-  Alternatively, you can use a script to output command-line options and pipe this to `copilot`. For example:
+  Alternatively, you can pipe a prompt to `copilot`. Pass command-line options as arguments to `copilot`, not as part of the piped input. For example:
 
   ```bash copy
-  ./script-outputting-options.sh | copilot
+  echo "Show me this week's commits and summarize them" \
+    | copilot --allow-tool='shell(git log)'
   ```
 
 > [!CAUTION]
@@ -130,7 +131,7 @@ You can enable browser use to let Copilot interact with websites as part of a ta
 
 ### Computer use
 
-In local sessions on macOS and Windows, you can enable computer use to let Copilot interact with desktop applications. This capability is useful for workflows in legacy and GUI-only software that do not provide an API, command-line interface, or MCP integration. For more information, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use).
+In local sessions on macOS, Windows, and Linux, you can enable computer use to let Copilot interact with desktop applications. This capability is useful for workflows in legacy and GUI-only software that do not provide an API, command-line interface, or MCP integration. For more information, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use).
 
 ### Tasks involving GitHub.com
 
@@ -196,7 +197,7 @@ You can interact with Copilot while it's thinking to steer the conversation:
 
 GitHub Copilot CLI automatically manages your conversation context:
 
-* **Auto-compaction**: When your conversation approaches 95% of the token limit, Copilot automatically compresses your history in the background without interrupting your workflow. This enables virtually infinite sessions.
+* **Auto-compaction**: As your conversation approaches the model's context limit, Copilot can automatically compress your history in the background. This lets you continue longer sessions.
 * **Manual control**: Use `/compact` to manually compress context anytime. Press <kbd>Esc</kbd> to cancel if you change your mind.
 * **Visualize usage**: The `/context` command shows a detailed token usage breakdown so you can understand how your context window is being used.
 
@@ -223,13 +224,13 @@ For Copilot Business and Copilot Enterprise users, Copilot CLI respects content 
 
 ### Trusted directories
 
-Trusted directories control where Copilot CLI can read, modify, and execute files.
+Trusting a directory lets Copilot CLI load project configuration, such as project MCP server settings. Folder trust is separate from path permissions and sandboxing.
 
 You should only launch Copilot CLI from directories that you trust. You should not use Copilot CLI in directories that may contain executable files you can't be sure you trust. Similarly, if you launch the CLI from a directory that contains sensitive or confidential data, or files that you don't want to be changed, you could inadvertently expose those files to risk. Typically, you should not launch Copilot CLI from your home directory.
 
-Scoping of permissions is heuristic and GitHub does not guarantee that all files outside trusted directories will be protected. See [Risk mitigation](#risk-mitigation).
+Path-permission checks for shell commands are heuristic, so GitHub does not guarantee that files outside allowed paths are protected. See [Risk mitigation](#risk-mitigation).
 
-When you start a GitHub Copilot CLI session, you'll be asked to confirm that you trust the files in, and below, the directory from which you launched the CLI. See [AUTOTITLE](/copilot/how-tos/copilot-cli/set-up-copilot-cli/configure-copilot-cli#setting-trusted-directories).
+When you start an interactive GitHub Copilot CLI session in a directory that isn't already trusted, you'll be asked to confirm that you trust the files in, and below, that directory. See [AUTOTITLE](/copilot/how-tos/copilot-cli/set-up-copilot-cli/configure-copilot-cli#setting-trusted-directories).
 
 ### Allowed tools
 
@@ -332,15 +333,6 @@ To reduce how often you're prompted for an approval decision, without granting b
 You can mitigate the risks associated with using the automatic approval options by running Copilot CLI in a sandboxed environment. GitHub provides first-party sandboxing for this, with local sandboxing to restrict access on your machine and cloud sandboxing for fully isolated execution. For more information, see [AUTOTITLE](/copilot/concepts/security-governance-and-network-settings/about-cloud-and-local-sandboxes) and [AUTOTITLE](/copilot/concepts/security-governance-and-network-settings/about-cloud-sandboxes).
 
 Alternatively, you can run Copilot CLI in a virtual machine, container, or dedicated system with tightly controlled permissions and network access.
-
-### Known MCP server policy limitations
-
-Copilot CLI can't currently support the following organization-level MCP server policies:
-
-* **MCP servers in Copilot**, which controls whether MCP servers can be used at all by Copilot.
-* **MCP Registry URL**, which controls which MCP registry Copilot will allow MCP servers to be used from.
-
-For more information about these policies, see [AUTOTITLE](/copilot/concepts/enterprise/mcp-management#mcp-allowlists).
 
 ## Model usage
 

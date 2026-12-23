@@ -34,7 +34,7 @@ By default, code scanning analyzes your code periodically on the default branch 
 
 {% ifversion ai-scan-for-repositories %}
 
-AI Scan for repositories adds alerts from on-demand scans of your default branch to the same alert list as CodeQL. You can use existing alert assignment, remediation, security campaign, and issue-linking workflows with these alerts. See [AUTOTITLE](/code-security/concepts/code-scanning/ai-scan-for-repositories).
+AI Scan for repositories adds alerts from scans of your default branch to the same alert list as CodeQL. You can use your existing workflows to assign and remediate these alerts, include them in security campaigns, and link them to issues. See [AUTOTITLE](/code-security/concepts/code-scanning/ai-scan-for-repositories).
 
 {% endif %}
 
@@ -108,7 +108,7 @@ When you click through to see details for the alert, you can see that the file p
 {% ifversion codeql-ml-queries %}
 
 > [!NOTE]
-> Experimental alerts for code scanning were available a public preview release for JavaScript using experimental technology in the CodeQL action. This feature was retired. For more information, see [CodeQL code scanning deprecates ML-powered alerts](https://github.blog/changelog/2023-09-29-codeql-code-scanning-deprecates-ml-powered-alerts/).
+> Experimental alerts for code scanning were available a public preview release for JavaScript using experimental technology in the CodeQL action. This feature was retired. For more information, see [CodeQL code scanning deprecates ML-powered alerts](https://blog.github.com/changelog/2023-09-29-codeql-code-scanning-deprecates-ml-powered-alerts/).
 
 {% endif %}
 

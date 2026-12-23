@@ -14,13 +14,18 @@ category:
 
 With a server-managed deployment, you can configure your enterprise's `managed-settings.json` file to apply different governance settings to groups of users based on their enterprise team membership. The enterprise defines all settings in a central place, and enterprise team membership determines which users receive a given set of values. **If you haven't created the `managed-settings.json` file yet, see [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/get-started).**
 
-To let enterprise teams replace an enterprise default, mark the key as `overridable` in `managed-settings.json`. An overridable key uses the enterprise team's value when set, or falls back to your enterprise default when the enterprise team leaves it unset.
+To let enterprise teams replace an enterprise default, mark the key as `overridable` in `managed-settings.json`. An overridable key uses the enterprise team's value when set, or falls back to your enterprise default when the enterprise team leaves it unset. The default applies to every user without a team value for that key, including users who aren't in any mapped enterprise team.
+
+> [!TIP]
+> You don't need `overridable` to apply a setting to only one enterprise team. If `managed-settings.json` omits a key, an enterprise team file can set it, and only that team's members receive the value. For examples of the effective settings that different users receive, see [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/scope-and-test-settings-for-teams).
 
 ## Supported keys
 
 The `{ "overridable": <VALUE> }` syntax applies to the `model`, `autoTier`,`fusionTier`, `permissions.disableBypassPermissionsMode`, `permissions.deny`, `permissions.ask`, `permissions.allow`, `allowedMcpServers`, `deniedMcpServers`, `extraKnownMarketplaces`, `strictKnownMarketplaces`, `strictPluginOnlyCustomization`, and `sandbox` keys.
 
 `enabledPlugins` works additively. The enterprise `managed-settings.json` sets a baseline, and an enterprise team file can add more plugins on top of it.
+
+Enterprise team overrides are managed policy, not optional plugin defaults. To choose plugins that members can turn off, use organization team customizations. See [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-organization/configure-plugins-for-organization-teams).
 
 For a full description of these keys and their syntax, see [AUTOTITLE](/copilot/reference/enterprise-administrators/enterprise-managed-settings).
 
@@ -41,7 +46,7 @@ After you complete this section, your `.github-private` repository will have the
 
 ## Steps
 
-1. In your enterprise's `copilot/managed-settings.json` file, mark each key you want to make eligible for override using the `{ "overridable": <VALUE> }` syntax. The `json` files you map to enterprise teams can only send different values for keys you mark overridable.
+1. In your enterprise's `copilot/managed-settings.json` file, mark each key you want to make eligible for override using the `{ "overridable": <VALUE> }` syntax.
 
    An `overridable` value you provide in `managed-settings.json` is the default when enterprise team files do not declare a different value for a given key.
    

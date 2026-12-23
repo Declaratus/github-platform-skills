@@ -1696,7 +1696,7 @@ GHE_LICENSE_FILE=/path/license ghe-license import
 
 ### ghe-find-insecure-git-operations
 
-This utility searches your instance's logs and identifies Git operations over SSH that use insecure algorithms or hash functions, including DSA, RSA-SHA-1, HMAC-SHA-1, and CBC ciphers. You can use the output to support each client's transition to a more secure SSH connection. For more information, see [the GitHub Blog](https://github.blog/2022-06-28-improving-git-protocol-security-on-github-enterprise-server) and [AUTOTITLE](/admin/configuring-settings/hardening-security-for-your-enterprise/configuring-ssh-connections-to-your-instance).
+This utility searches your instance's logs and identifies Git operations over SSH that use insecure algorithms or hash functions, including DSA, RSA-SHA-1, HMAC-SHA-1, and CBC ciphers. You can use the output to support each client's transition to a more secure SSH connection. For more information, see [the GitHub Blog](https://blog.github.com/2022-06-28-improving-git-protocol-security-on-github-enterprise-server) and [AUTOTITLE](/admin/configuring-settings/hardening-security-for-your-enterprise/configuring-ssh-connections-to-your-instance).
 
 ```shell
 ghe-find-insecure-git-operations
@@ -1771,7 +1771,7 @@ ssh -p 122 admin@HOSTNAME -- 'ghe-support-bundle -t TICKET_ID'
 
 ### ghe-support-upload
 
-This utility sends information from your appliance to GitHub Enterprise support. You can either specify a local file, or provide a stream of up to 100MB of data via `STDIN`. The uploaded data can optionally be associated with a support ticket.
+This utility sends information from your appliance to GitHub Enterprise support. You can either specify a local file, or provide a stream of up to 100 MB of data via `STDIN`. The uploaded data can optionally be associated with a support ticket.
 
 To send a file to GitHub Support and associate the file with a ticket:
 
@@ -1876,7 +1876,9 @@ When rolling back an upgrade, you must use an upgrade package file with the _.pk
 ghe-upgrade --allow-patch-rollback EARLIER-RELEASE-UPGRADE-PACKAGE.pkg
 ```
 
-A reboot is required after running the command. Rolling back does not affect the data partition, as migrations are not run on patch releases.
+A reboot is required after running the command.
+
+Rolling back does not roll back Elasticsearch data. If the later patch release included a newer version of Elasticsearch, Elasticsearch has already upgraded its data, and the earlier version cannot start. The rollback will then fail. To recover, upgrade to the later patch release again, or restore a virtual machine snapshot taken before the upgrade. If you might need to roll back a patch release, take a snapshot before you upgrade.
 
 ### ghe-upgrade-scheduler
 

@@ -48,22 +48,35 @@ Copilot in the cloud is a connected experience that lets users start and resume 
 
 The **Copilot in the cloud** policy determines:
 
-* Whether users can access the chat interface or assign work to Copilot on the GitHub website and GitHub Mobile
+* Whether users can access the chat interface or assign work to Copilot on the GitHub website
 * Whether users can start sessions in cloud sandboxes from local clients (Copilot CLI and the Copilot app)
+* Whether the **Copilot in GitHub Mobile** child policy can allow access in GitHub Mobile
 
-This feature is enabled by default. To ensure data security, chat sessions are scoped by default to either a single organization or the user's personal repositories. If you have enabled single sign-on (SSO), users will need to authenticate with SSO to access session data from a repository associated with that organization.
+The feature is enabled by default for eligible members, subject to enterprise and organization policies. By default, a chat session is scoped to one organization or the user's personal repositories. If an organization requires single sign-on (SSO), users must authenticate with SSO to access session data associated with its repositories.
 
-## What if I already set policies for Copilot cloud agent and Copilot Chat in GitHub?
+For a comparison of the previous policies and the controls available now, see [AUTOTITLE](/copilot/get-started/whats-changing-with-copilot-in-the-cloud).
 
-The individual policies for Copilot cloud agent, Copilot Chat in GitHub, and Copilot Chat in GitHub Mobile have been replaced by the **Copilot in the cloud** policy. If you previously opted a repository out of Copilot cloud agent, that repository exclusion is carried over to the new experience.
+<a id="what-if-i-already-set-policies-for-copilot-cloud-agent-and-copilot-chat-in-github"></a>
 
-Be aware that coverage of other policies and enterprise managed settings is different for the unified surface. Check that your governance settings still meet your needs. See [AUTOTITLE](/copilot/reference/supported-surfaces-for-policies) and [AUTOTITLE](/copilot/reference/enterprise-administrators/enterprise-managed-settings#supported-keys).
+## How your existing settings were migrated
+
+The **Copilot in the cloud** policy replaced the separate policies for chatting on GitHub.com, chatting on GitHub Mobile, and assigning work to Copilot. To see which organizations can use the feature now, check the current policy in your enterprise's **AI controls** tab. If your enterprise lets organizations decide, check the policy in your organization's Copilot settings.
+
+Your organization's **Repository access** selection carried over. If you previously excluded a repository from delegated work, it remains excluded even when the new policy is enabled. People cannot chat with Copilot about that repository on GitHub.com or GitHub Mobile.
+
+To check which controls apply to your deployment, see [Controls for security and governance](/copilot/get-started/whats-changing-with-copilot-in-the-cloud#controls-for-security-and-governance).
 
 ## Prerequisites
 
 Before enabling Copilot in the cloud, you may want to review your enterprise policies, repository protections, and runner settings to ensure agents will operate in a secure environment. See [AUTOTITLE](/copilot/tutorials/cloud-agent/build-guardrails).
 
 ## Managing the Copilot in the cloud policy
+
+**Copilot in GitHub Mobile** is a child policy of **Copilot in the cloud**. It controls all Copilot features in the GitHub Mobile app, including starting, continuing, and viewing cloud sessions. People can use Copilot in GitHub Mobile only when both policies allow it.
+
+The mobile policy starts enabled and doesn't restore choices from the former mobile policy. To block mobile access, turn off the mobile policy. Copilot in the cloud stays available on other surfaces.
+
+When you turn off the mobile policy, sessions already open in the app can continue until they reconnect or the user reopens the app.
 
 {%- ifversion ghes %}
 1. In the top-right corner of GitHub Enterprise Server, click your profile picture, then click **Enterprise settings**.
@@ -75,13 +88,19 @@ Before enabling Copilot in the cloud, you may want to review your enterprise pol
 1. Under "Features & clients", click **Configure features & clients**.
 1. Select a global policy for Copilot in the cloud, then communicate your decision with your organizations.
 
-   > [!TIP] If you select **Enabled for selected organizations**, click **Manage organizations**, then **Select organizations**. In the "Copilot in the cloud" dialog, select the organizations to enable, then click **Save**. To select organizations based on custom properties instead, use the REST API. See [AUTOTITLE](/rest/copilot/copilot-coding-agent-management#selecting-organizations-with-custom-properties).
+   If you select **Enabled for selected organizations**, click **Manage organizations**, then **Select organizations**. In the "Copilot in the cloud" dialog, select the organizations to enable, then click **Save**.
 
-1. By default, the feature will be available in all repositories in selected organizations. If there are repositories where the cloud agent should be blocked for all users, tell organization owners to configure this setting. See [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-organization/add-copilot-cloud-agent#disabling-or-enabling-copilot-cloud-agent-in-your-repositories).
+1. Under **Copilot in the cloud**, select a policy for **Copilot in GitHub Mobile**.
+
+   * **Let organizations decide:** Each organization owner chooses whether to allow mobile access.
+   * **Enabled everywhere:** People can use Copilot in GitHub Mobile in every organization where Copilot in the cloud is enabled. Organization owners can't disable it.
+   * **Disabled everywhere:** No one who receives a license from your enterprise can use Copilot in GitHub Mobile. Other Copilot in the cloud access is unaffected. Organization owners can't enable it.
+
+1. Ask organization owners to review **Repository access** in the selected organizations. A repository must be included for people to chat about it or delegate work there. See [Configuring repository access](/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud#disabling-the-cloud-agent-in-your-repositories).
 
 ## Configuring permissions for tool calls
 
-By default, cloud sessions run in interactive mode with assisted tool approvals. This gives users the best balance between control and ease of use. Users can also enable "allow-all" mode unless your enterprise has blocked this option.
+By default, cloud sandbox sessions run in interactive mode with assisted tool approvals. Users can also enable "allow-all" mode unless your enterprise has blocked this option.
 
 To disable "allow-all" mode or assisted approval, or configure permissions for specific operations, you can use your enterprise's `managed-settings.json` file. See [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/get-started).
 
@@ -94,7 +113,7 @@ You can enable third-party MCP servers for your enterprise.
 1. In the sidebar, click (icon: mcp) **MCP**.
 1. Set a policy for **MCP servers in Copilot**.
 
-For more granular settings, you can configure an allowlist or denylist in your enterprise's `managed-settings.json` file. See [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-mcp-usage/configure-enterprise-allowlist).
+For cloud sandbox sessions, you can restrict which servers can run with an allowlist or denylist in your enterprise's `managed-settings.json` file. These lists do not apply to sessions running on GitHub Actions. See [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-mcp-usage/configure-enterprise-allowlist).
 
 Organization owners can configure the firewall for their organization to determine which external hosts and URLs the cloud agent can access. For more information, see [AUTOTITLE](/copilot/how-tos/copilot-on-github/customize-copilot/customize-the-firewall).
 
@@ -108,6 +127,8 @@ Agent sessions on GitHub can run in a cloud sandbox or on GitHub Actions. Comput
 For a detailed comparison, see [AUTOTITLE](/copilot/concepts/copilot-surfaces/copilot-on-github#comparison-of-the-two-experiences).
 
 Coverage of policies and enterprise managed settings currently varies between environments. Where users can choose between these environments, cloud sandboxes are the default. However, currently, some interfaces can only run on GitHub Actions (such as assigning an issue to Copilot or mentioning `@Copilot` in a pull request).
+
+For the default environment by entry point, see [Where Copilot uses cloud sandboxes](/copilot/concepts/security-governance-and-network-settings/about-cloud-sandboxes#where-copilot-uses-cloud-sandboxes). Check the column for that environment in [AUTOTITLE](/copilot/reference/supported-surfaces-for-policies) and [Client support by key](/copilot/reference/enterprise-administrators/enterprise-managed-settings#client-support-by-key).
 
 Enabling the **Copilot in the cloud** policy automatically makes cloud sandboxes available to users, and cloud sandboxes cannot be disabled separately. See [AUTOTITLE](/copilot/how-tos/cloud-and-local-sandboxes/enabling-or-disabling-cloud-sandboxes-for-your-organization).
 

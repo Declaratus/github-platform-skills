@@ -48,7 +48,7 @@ Plan which repositories you will migrate with ELM first, and which you can migra
 
 Public repositories are not available on GHE.com, and these will be rejected by ELM. You can change the visibility of these repositories on GitHub Enterprise Server before you start.
 
-You should check that the repositories you choose don't contain release assets that are over 2GB, as this is the limit for ELM.
+You should check that the repositories you choose don't contain release assets that are over 2 GB, as this is the limit for ELM.
 
 Organization-level data, such as organization settings, teams, and projects, is **not** included in the migration and must be reconfigured manually on GHE.com.
 

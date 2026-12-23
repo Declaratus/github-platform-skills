@@ -59,6 +59,15 @@ If your destination organization is on **GitHub.com**, you will need to allow th
 * 2606:50c0::/32
 * 20.99.172.64/28 (added July 28, 2025)
 
+Before your next migration, add the following IP ranges to your allow list. These ranges will be required beginning January 15, 2027. Keep the existing migration IP ranges listed above until GitHub retires them. 
+
+* `9.234.106.48/28`
+* `9.234.98.160/28`
+* `9.234.98.176/28`
+* `9.234.105.0/28`
+* `172.170.1.32/28`
+* `40.78.161.32/28`
+
 If your destination organization is on **GHE.com**, the ranges you need to allow depend on your data residency region. You can get an up-to-date list of IP ranges used by GitHub Enterprise Importer with the `/meta` endpoint of the REST API. The `github_enterprise_importer` key in the response contains a list of IP ranges used for migrations.
 
 ## Allow migrations to bypass repository rulesets

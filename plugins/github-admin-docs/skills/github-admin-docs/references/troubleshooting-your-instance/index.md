@@ -12,5 +12,7 @@ children:
   - /troubleshooting-github-actions-data-and-database-health
   - /troubleshooting-search-webhooks-and-background-jobs
   - /troubleshooting-high-availability-and-replication
+  - /troubleshooting-instance-services-and-availability
+  - /troubleshooting-performance-and-capacity
 shortTitle: Troubleshoot your instance
 ---

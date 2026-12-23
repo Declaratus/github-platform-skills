@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "https://github.com/github/github-well-architected.git",
-  "revision": "2340a6c15f9f79288db3c2ed5ce543279bf8b9bb",
-  "upstream_committed_at": "2026-11-26T23:24:58Z",
+  "revision": "5ac111317c1fec5bfd429009cc512dc4b2f70c5c",
+  "upstream_committed_at": "2026-12-22T18:39:47Z",
   "markdown_pages": 95
 }

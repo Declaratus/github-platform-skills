@@ -49,33 +49,31 @@ This table lists the AI models available in Copilot, along with their release st
 | GPT-6.1 Terra| OpenAI | GA |
 | GPT-6.2 Astra| OpenAI | GA |
 | GPT-6.2 Sol| OpenAI | GA |
-| Claude Fable 5[^claude-fable-5]| Anthropic | GA |
+| GPT-6.3 Astra| OpenAI | GA |
 | Claude Fable 5.1[^claude-fable-5]| Anthropic | GA |
 | Claude Fable 5.2[^claude-fable-5]| Anthropic | GA |
 | Claude Haiku 4.5| Anthropic | GA |
 | Claude Haiku 5.5| Anthropic | GA |
 | Claude Opus 4.8| Anthropic | GA |
-| Claude Opus 4.8 (fast mode) (preview)| Anthropic | GA |
 | Claude Opus 5.5| Anthropic | GA |
+| Claude Opus 5.6[^claude-fable-5]| Anthropic | GA |
 | Claude Sonnet 4.6| Anthropic | GA |
 | Claude Sonnet 5| Anthropic | GA |
 | Claude Sonnet 5.5| Anthropic | GA |
-| Gemini 3.8 Flash| Google | GA |
-| Gemini 4 Argon| Google | GA |
+| Claude Sonnet 5.6| Anthropic | GA |
 | Gemini 4 Carbon| Google | GA |
 | Gemini 4 Hydrogen| Google | GA |
+| Gemini Helium| Google | GA |
 | Gemini 4 Neon| Google | GA |
-| MAI-Code-1.1-Flash[^mai-models]| Microsoft | GA |
 | MAI Code 2[^mai-models]| Microsoft | GA |
 | MAI Code 2 Flash[^mai-models]| Microsoft | GA |
-| Kimi K3| Moonshot AI | GA |
+| Kimi K3.1 Pro| Moonshot AI | GA |
 | Grok 4.5| xAI | GA |
-| Grok 4.6| xAI | GA |
 | Grok 4.7| xAI | GA |
 
 {% endrowheaders %}
 
-[^claude-fable-5]: When Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see [AUTOTITLE](/copilot/how-tos/copilot-on-github/set-up-copilot/configure-access-to-ai-models).
+[^claude-fable-5]: When Claude Fable 5.1, Claude Fable 5.2, or Claude Opus 5.6 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Certain eligible Copilot Business and Copilot Enterprise customers may be approved for zero data retention (ZDR) access. To learn whether your organization qualifies, check your model policy settings or contact your GitHub account team. GitHub Support cannot determine eligibility or enable access. Customers who use Claude Fable 5.1, Claude Fable 5.2, or Claude Opus 5.6 with ZDR agree to use these models only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. For enterprises approved for ZDR, Claude Opus 5.6 follows your default model settings. Otherwise, an administrator must enable it. For more information, see [AUTOTITLE](/copilot/concepts/enterprise/default-availability#default-availability-of-models). Other Claude models, except for Claude Fable 5.1, Claude Fable 5.2, and Claude Opus 5.6, continue to operate under ZDR. To enable these models, see [AUTOTITLE](/copilot/how-tos/copilot-on-github/set-up-copilot/configure-access-to-ai-models).
 
 ## Supported AI models for Auto model selection and Copilot Fusion
 
@@ -83,27 +81,29 @@ This table lists the supported AI models for Auto model selection and Copilot Fu
 
 {% rowheaders %}
 
-| Model | Copilot cloud agent | Copilot Chat | Copilot CLI | GitHub Copilot app |
-| --- | --- | --- | --- | --- |
-| GPT-5.6 Luna | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| GPT-5.6 Sol | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| GPT-6 Astra | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| GPT-6 Luna | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| GPT-6 Sol | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| GPT-6.1 Sol | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| GPT-6.1 Terra | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| GPT-6.2 Astra | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| GPT-6.2 Sol | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Claude Haiku 4.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Claude Opus 5.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Claude Sonnet 5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Claude Sonnet 5.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Gemini 3.8 Flash | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| MAI-Code-1.1-Flash | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| MAI Code 2 | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| MAI Code 2 Flash | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Model | Provider |
+| --- | --- |
+| GPT-5.6 Luna | OpenAI |
+| GPT-5.6 Sol | OpenAI |
+| GPT-6 Astra | OpenAI |
+| GPT-6 Luna | OpenAI |
+| GPT-6 Sol | OpenAI |
+| GPT-6.1 Sol | OpenAI |
+| GPT-6.1 Terra | OpenAI |
+| GPT-6.2 Astra | OpenAI |
+| GPT-6.2 Sol | OpenAI |
+| GPT-6.3 Astra | OpenAI |
+| Claude Opus 5.5 | Anthropic |
+| Claude Opus 5.6[^claude-opus-56-fusion] | Anthropic |
+| Claude Sonnet 5 | Anthropic |
+| Claude Sonnet 5.5 | Anthropic |
+| Claude Sonnet 5.6 | Anthropic |
+| MAI Code 2 | Microsoft |
+| MAI Code 2 Flash | Microsoft |
 
 {% endrowheaders %}
+
+[^claude-opus-56-fusion]: In Copilot Fusion, Claude Opus 5.6 is only available for Copilot Business and Copilot Enterprise, subject to your model policies.
 
 ## Models with extended capabilities
 
@@ -126,11 +126,11 @@ Choosing a larger context window or higher reasoning will impact AI credits cons
 | Claude Sonnet 4.6 | (icon: check) | (icon: check) |
 | Claude Opus 4.8 | (icon: check) | (icon: check) |
 | Claude Opus 5.5 | (icon: check) | (icon: check) |
+| Claude Opus 5.6 | (icon: check) | (icon: check) |
 | Claude Sonnet 5 | (icon: check) | (icon: check) |
 | Claude Sonnet 5.5 | (icon: check) | (icon: check) |
+| Claude Sonnet 5.6 | (icon: check) | (icon: check) |
 | Claude Haiku 5.5 | (icon: check) | (icon: check) |
-| Claude Opus 4.8 (fast mode) (preview) | (icon: x) | (icon: check) |
-| Claude Fable 5 | (icon: check) | (icon: check) |
 | Claude Fable 5.1 | (icon: check) | (icon: check) |
 | Claude Fable 5.2 | (icon: check) | (icon: check) |
 | GPT-5.3-Codex | (icon: check) | (icon: check) |
@@ -143,7 +143,8 @@ Choosing a larger context window or higher reasoning will impact AI credits cons
 | GPT-6.1 Terra | (icon: check)  | (icon: check)  |
 | GPT-6.2 Astra | (icon: check) | (icon: check) |
 | GPT-6.2 Sol | (icon: check) | (icon: check) |
-| Kimi K3 | (icon: check) | (icon: check) |
+| GPT-6.3 Astra | (icon: check) | (icon: check) |
+| Kimi K3.1 Pro | (icon: check) | (icon: check) |
 | MAI Code 2 | (icon: check) | (icon: check) |
 | MAI Code 2 Flash | (icon: check) | (icon: check) |
 
@@ -160,20 +161,18 @@ The following table shows which models are available in each client.
 | Claude Haiku 4.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Haiku 5.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Opus 4.8 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Claude Opus 4.8 (fast mode) (preview) | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Opus 5.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Claude Fable 5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Claude Opus 5.6 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Fable 5.1 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Fable 5.2 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Sonnet 4.6 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: x) | (icon: x) | (icon: x) |
 | Claude Sonnet 5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Sonnet 5.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Gemini 3.8 Flash | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Gemini 4 Argon | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Claude Sonnet 5.6 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Gemini 4 Carbon | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Gemini 4 Hydrogen | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Gemini Helium | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Gemini 4 Neon | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| MAI-Code-1.1-Flash | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | MAI Code 2 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | MAI Code 2 Flash | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | GPT-5.3-Codex | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
@@ -186,10 +185,10 @@ The following table shows which models are available in each client.
 | GPT-6.1 Terra | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | GPT-6.2 Astra | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | GPT-6.2 Sol | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| GPT-6.3 Astra | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Grok 4.5 | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Grok 4.6 | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Grok 4.7 | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Kimi K3 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Kimi K3.1 Pro | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 
 {% endrowheaders %}
 
@@ -204,10 +203,9 @@ Some Copilot models require minimum versions of supported IDEs or Copilot extens
 
 | Model                                                    | Visual Studio Code | Visual Studio | JetBrains IDEs | Xcode | Eclipse |
 |----------------------------------------------------------|----------------------------------------------|------------------------------------------|----------------|-------|---------|
-| Gemini 3.8 Flash     | TBD | `17.14.22` or `18.1.0`         | TBD | TBD | TBD |
-| Gemini 4 Argon      | TBD | `17.14.22` or `18.1.0`         | TBD | TBD | TBD |
 | Gemini 4 Carbon     | TBD | TBD                            | TBD | TBD | TBD |
 | Gemini 4 Hydrogen   | TBD | TBD                            | TBD | TBD | TBD |
+| Gemini Helium       | TBD | TBD                            | TBD | TBD | TBD |
 | Gemini 4 Neon       | TBD | TBD                            | TBD | TBD | TBD |
 | GPT-5.3-Codex        | `v1.104.1` | `17.14.19`                     | `1.5.61` | `0.45.0` | `0.13.0` |
 | GPT-5.6 Luna         | `1.128.0` | TBD | TBD | TBD | TBD |
@@ -219,19 +217,19 @@ Some Copilot models require minimum versions of supported IDEs or Copilot extens
 | GPT-6.1 Terra        | TBD | TBD | TBD | TBD | TBD |
 | GPT-6.2 Astra        | TBD | TBD | TBD | TBD | TBD |
 | GPT-6.2 Sol          | TBD | TBD | TBD | TBD | TBD |
+| GPT-6.3 Astra        | `v1.148` | `17.14.19` | TBD | TBD | TBD |
 | Claude Opus 5.5      | TBD | `17.14.6` | TBD | TBD | TBD |
+| Claude Opus 5.6      | TBD | TBD | TBD | TBD | TBD |
 | Claude Sonnet 5  | `v1.124` | `17.14.6` | TBD | TBD | TBD |
 | Claude Sonnet 5.5 | TBD | `17.14.6` | TBD | TBD | TBD |
+| Claude Sonnet 5.6 | TBD | TBD | TBD | TBD | TBD |
 | Claude Haiku 5.5  | TBD | TBD | TBD | TBD | TBD |
-| Claude Fable 5      | `v1.124` | `17.14.6`                    | TBD | TBD | TBD |
 | Claude Fable 5.1    | TBD | TBD                    | TBD | TBD | TBD |
 | Claude Fable 5.2    | TBD | TBD                    | TBD | TBD | TBD |
-| Kimi K3     | `v1.131` | TBD            | TBD | TBD | TBD |
-| MAI Code 1.1 Flash  | `v1.121` | TBD                            | TBD | TBD | TBD |
+| Kimi K3.1 Pro | `v1.148` | `17.14.22` or `18.1.0` | TBD | TBD | TBD |
 | MAI Code 2          | TBD | `17.14.6` | TBD | TBD | TBD |
 | MAI Code 2 Flash    | TBD | `17.14.6` | TBD | TBD | TBD |
 | Grok 4.5             | TBD | `17.14.19` | TBD | TBD | TBD |
-| Grok 4.6             | TBD | TBD | TBD | TBD | TBD |
 | Grok 4.7             | TBD | `17.14.19` | TBD | TBD | TBD |
 
 {% endrowheaders %}
@@ -252,21 +250,20 @@ The following table shows which AI models are available in each Copilot plan. Fo
 
 | Available models                               | Copilot Pro  | Copilot Pro+ | Copilot Max | Copilot Business | Copilot Enterprise |
 |---------------------------------------------------------|-------------------------------------------------|-----------------------------------------------------|------------------------------------------------|-----------------------------------------------------|-------------------------------------------------------|
-| Claude Haiku 4.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Claude Haiku 4.5[^claude-haiku-45-plans] | (icon: check) | (icon: check) | (icon: x) | (icon: x) | (icon: x) |
 | Claude Haiku 5.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Opus 4.8[^claude-opus-48-plans] | (icon: x) | (icon: check) | (icon: x) | (icon: x) | (icon: x) |
-| Claude Opus 4.8 (fast mode) (preview) | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Opus 5.5 | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Claude Fable 5[^claude-fable-5] | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Claude Opus 5.6[^claude-fable-5] | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Fable 5.1[^claude-fable-5] | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Fable 5.2[^claude-fable-5] | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Sonnet 4.6[^claude-sonnet-46-plans] | (icon: check) | (icon: check) | (icon: x) | (icon: x) | (icon: x) |
 | Claude Sonnet 5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Claude Sonnet 5.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Gemini 3.8 Flash | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Gemini 4 Argon | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Claude Sonnet 5.6 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Gemini 4 Carbon | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Gemini 4 Hydrogen | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Gemini Helium | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Gemini 4 Neon | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | GPT-5.3-Codex | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | GPT-5.4 nano[^gpt54nano] | (icon: x) | (icon: check) | (icon: check) | (icon: x) | (icon: x) |
@@ -279,11 +276,10 @@ The following table shows which AI models are available in each Copilot plan. Fo
 | GPT-6.1 Terra | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | GPT-6.2 Astra | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | GPT-6.2 Sol | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| GPT-6.3 Astra | (icon: x) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Grok 4.5 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Grok 4.6 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | Grok 4.7 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| Kimi K3 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
-| MAI-Code-1.1-Flash | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
+| Kimi K3.1 Pro | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | MAI Code 2 | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 | MAI Code 2 Flash | (icon: check) | (icon: check) | (icon: check) | (icon: check) | (icon: check) |
 
@@ -294,6 +290,8 @@ The following table shows which AI models are available in each Copilot plan. Fo
 [^claude-sonnet-46-plans]: Claude Sonnet 4.6 was retired on September 1, 2026, but remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. It is not available to subscribers on monthly plans.
 
 [^claude-opus-48-plans]: Claude Opus 4.8 was retired on November 16, 2026, but remains available to individual Copilot subscribers on annual plans. It is not available to subscribers on monthly plans.
+
+[^claude-haiku-45-plans]: Claude Haiku 4.5 was retired on December 14, 2026, but remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. It is not available to subscribers on monthly plans.
 
 > [!NOTE]
 > * If you're an organization or enterprise owner, you can enable or restrict access to specific models for your members. See [AUTOTITLE](/copilot/how-tos/copilot-on-github/set-up-copilot/configure-access-to-ai-models#setup-for-organization-and-enterprise-plans).
@@ -335,9 +333,20 @@ The default policy applies to models that you have not explicitly configured. Th
 The following models are **not** in scope. They are disabled by default, regardless of your "Default availability" policy setting.
 
 * Pre-GA models
-* Open weight models (DeepSeek, Kimi K3)
-* Models that are not covered by GitHub's data retention agreement (Claude Fable 5, Claude Fable 5.1, Claude Fable 5.2)
+* Open weight models (DeepSeek, Kimi K3.1 Pro)
+* Models that are not covered by GitHub's data retention agreement (Claude Fable 5.1, Claude Fable 5.2)
+* Claude Opus 5.6, unless your enterprise has been approved for zero data retention (ZDR) access. For approved enterprises, Claude Opus 5.6 follows your default policy.
 * For enterprises that have restricted models to data-resident or FedRAMP-compliant models, any models that do not respect these policies
+
+## Text watermarking
+
+To support transparency about AI-generated content, Copilot uses text watermarking from model providers for text that models generate. A text watermark is an imperceptible signal embedded in the generated text. People can't see it, but detection tools can use it to identify the text as AI-generated.
+
+Each model provider applies its own watermarking technique, so the tools that can detect a watermark vary by provider. Because the watermark is part of the text itself, substantially editing, paraphrasing, or translating the text can weaken or remove it.
+
+Not all Copilot output is watermarked. For example, output from some models and utility models, and next edit suggestions, might not include a watermark.
+
+For information about provenance signals on images that Copilot generates, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation#content-provenance-and-safety).
 
 ## Model support
 
@@ -351,6 +360,14 @@ The following table lists AI models that are retired or scheduled for retirement
 
 | Model name                                                  | Retirement date             | Suggested alternative             |
 |-------------------------------------------------------------|-----------------------------|-----------------------------------|
+| Kimi K3 | 2026-12-18 | Latest Kimi model |
+| MAI-Code-1.1-Flash | 2026-12-18 | Latest MAI Code Flash model |
+| Claude Fable 5 | 2026-12-14 | Latest Claude Fable model |
+| Claude Haiku 4.5[^claude-haiku-45-annual] | 2026-12-14 | Latest Claude Haiku model |
+| Gemini 3.8 Flash | 2026-12-14 | Gemini 4 Hydrogen |
+| Gemini 4 Argon | 2026-12-14 | Gemini 4 Carbon |
+| Grok 4.6 | 2026-12-14 | Latest Grok model |
+| Claude Opus 4.8 (fast mode) (preview) | 2026-11-30 | Latest Claude Opus model |
 | Claude Opus 4.8[^claude-opus-48-annual] | 2026-11-16 | Latest Claude Opus model |
 | Claude Opus 5 | 2026-11-16 | Latest Claude Opus model |
 | GPT-5.6 Terra | 2026-11-16 | Latest GPT Terra model |
@@ -401,6 +418,8 @@ The following table lists AI models that are retired or scheduled for retirement
 [^claude-sonnet-46-annual]: Claude Sonnet 4.6 remains available to individual Copilot subscribers on annual plans. The retirement of Claude Sonnet 4.6 does not apply to these subscribers.
 
 [^claude-opus-48-annual]: Claude Opus 4.8 remains available to individual Copilot subscribers on annual plans. The retirement of Claude Opus 4.8 does not apply to these subscribers.
+
+[^claude-haiku-45-annual]: Claude Haiku 4.5 remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. The retirement of Claude Haiku 4.5 does not apply to these subscribers.
 
 ## Next steps
 

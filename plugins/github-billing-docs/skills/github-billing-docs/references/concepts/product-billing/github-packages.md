@@ -50,11 +50,11 @@ The following amounts of storage and data transfer are included in your GitHub p
 
 Plan | Storage | Data transfer (per month)
 ------- | ------- | ---------
-GitHub Free | 500MB | 1GB
-GitHub Pro | 2GB | 10GB
-GitHub Free for organizations | 500MB | 1GB |
-GitHub Team | 2GB | 10GB
-GitHub Enterprise Cloud | 50GB | 100GB
+GitHub Free | 500 MB | 1 GB
+GitHub Pro | 2 GB | 10 GB
+GitHub Free for organizations | 500 MB | 1 GB |
+GitHub Team | 2 GB | 10 GB
+GitHub Enterprise Cloud | 50 GB | 100 GB
 
 {% endrowheaders %}
 

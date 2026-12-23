@@ -25,7 +25,7 @@ When usage exceeds the included allowances for any Copilot plan, additional usag
 
 If you purchased Copilot Pro, Copilot Pro+, or Copilot Max through an in-app purchase on iOS or Android, you can't buy additional GitHub AI Credits through the app store. However, if your GitHub account has a payment method on file, additional paid usage beyond your included AI credits is billed to that payment method based on your budget settings.
 
-To avoid charges beyond your plan, create or edit a **Bundled AI credits budget**, set it to $0 USD, and enable **Stop usage when budget limit is reached**. See [AUTOTITLE](/billing/how-tos/set-up-budgets#managing-budgets-for-your-personal-account).
+To avoid charges beyond your plan, create or edit an **AI credits budget**, set it to $0 USD, and enable **Stop usage when budget limit is reached**. See [AUTOTITLE](/billing/how-tos/set-up-budgets#managing-budgets-for-your-personal-account).
 
 To manage all Copilot billing in one place, cancel your mobile subscription in the App Store or Google Play and re-subscribe on GitHub.com.
 
@@ -37,7 +37,9 @@ All prices are **per 1 million tokens**.
 
 > [!NOTE] Models with a **Long context** tier, offer extended capabilities and longer context windows. See [AUTOTITLE](/copilot/reference/ai-models/supported-models#models-with-extended-capabilities)
 
-GPT-5.6 Sol, GPT-5.6 Luna, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, and GPT-6.2 Sol include a cache write cost in addition to cached input. Earlier OpenAI models have no cache write cost.
+GPT-5.6 Sol, GPT-5.6 Luna, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, GPT-6.2 Sol, and GPT-6.3 Astra include a cache write cost in addition to cached input. Earlier OpenAI models have no cache write cost.
+
+<div class="table-nowrap-first-column" role="region" aria-label="OpenAI model pricing" tabindex="0">
 
 | Model | Release status | Category | Tier | Threshold (input tokens) | Input | Cached input | Cache write | Output |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
@@ -61,12 +63,18 @@ GPT-5.6 Sol, GPT-5.6 Luna, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-
 | GPT-6.2 Astra | GA | Powerful | Long context | > 272K | $16.00 | $0.80 | $20.00 | $60.00 |
 | GPT-6.2 Sol | GA | Powerful | Default | ≤ 272K | $2.00 | $0.10 | $2.50 | $10.00 |
 | GPT-6.2 Sol | GA | Powerful | Long context | > 272K | $4.00 | $0.20 | $5.00 | $15.00 |
+| GPT-6.3 Astra | GA | Powerful | Default | ≤ 272K | $8.00 | $0.40 | $10.00 | $40.00 |
+| GPT-6.3 Astra | GA | Powerful | Long context | > 272K | $16.00 | $0.80 | $20.00 | $60.00 |
+
+</div>
 
 ### Anthropic
 
 > [!NOTE] Models with a **Long context** tier, offer extended capabilities and longer context windows. See [AUTOTITLE](/copilot/reference/ai-models/supported-models#models-with-extended-capabilities)
 
 Anthropic models include a cache write cost in addition to cached input.
+
+<div class="table-nowrap-first-column" role="region" aria-label="Anthropic model pricing" tabindex="0">
 
 | Model | Release status | Category | Tier | Threshold (input tokens) | Input | Cached input | Cache write | Output |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
@@ -77,64 +85,86 @@ Anthropic models include a cache write cost in addition to cached input.
 | Claude Sonnet 4.6 | GA | Versatile | Default | Not applicable | $3.00 | $0.30 | $3.75 | $15.00 |
 | Claude Opus 4.8 | GA | Powerful | Default | Not applicable | $5.00 | $0.50 | $6.25 | $25.00 |
 | Claude Opus 5.5 | GA | Powerful | Default | Not applicable | $4.00 | $0.20 | $5.00 | $20.00 |
+| Claude Opus 5.6 | GA | Powerful | Default | Not applicable | $4.00 | $0.20 | $5.00 | $20.00 |
 | Claude Sonnet 5 | GA | Versatile | Default | Not applicable | $2.00 | $0.20 | $2.50 | $10.00 |
 | Claude Sonnet 5.5 | GA | Versatile | Default | Not applicable | $2.00 | $0.10 | $2.50 | $10.00 |
-| Claude Opus 4.8 (fast mode) (preview) | GA | Powerful | Default | Not applicable | $10.00 | $1.00 | $12.50 | $50.00 |
-| Claude Fable 5 | GA | Powerful | Default | Not applicable | $10.00 | $1.00 | $12.50 | $50.00 |
+| Claude Sonnet 5.6 | GA | Versatile | Default | Not applicable | $2.00 | $0.10 | $2.50 | $10.00 |
 | Claude Fable 5.1 | GA | Powerful | Default | Not applicable | $10.00 | $0.25 | $12.50 | $50.00 |
 | Claude Fable 5.2 | GA | Powerful | Default | Not applicable | $8.00 | $0.20 | $10.00 | $40.00 |
+
+</div>
 
 ### Google
 
 > [!NOTE] Models with a **Long context** tier, offer extended capabilities and longer context windows. See [AUTOTITLE](/copilot/reference/ai-models/supported-models#models-with-extended-capabilities)
 
+<div class="table-nowrap-first-column" role="region" aria-label="Google model pricing" tabindex="0">
+
 | Model | Release status | Category | Tier | Threshold (input tokens) | Input | Cached input | Output |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: |
-| Gemini 3.8 Flash[^gemini-flash-promo] | GA | Versatile | Default | Not applicable | $0.75 | $0.075 | $3.75 |
-| Gemini 4 Argon[^gemini-4-argon-promo] | GA | Powerful | Default | Not applicable | $2.00 | $0.10 | $10.00 |
-| Gemini 4 Carbon[^gemini-4-carbon-promo] | GA | Powerful | Default | Not applicable | $2.00 | $0.10 | $10.00 |
+| Gemini 4 Carbon | GA | Powerful | Default | Not applicable | $4.00 | $0.20 | $20.00 |
 | Gemini 4 Hydrogen | GA | Versatile | Default | Not applicable | $1.50 | $0.075 | $7.50 |
+| Gemini Helium | GA | Versatile | Default | Not applicable | $1.50 | $0.075 | $7.50 |
 | Gemini 4 Neon | GA | Versatile | Default | Not applicable | $3.00 | $0.15 | $15.00 |
+
+</div>
 
 ### Fine-tuned (GitHub)
 
+<div class="table-nowrap-first-column" role="region" aria-label="Fine-tuned model pricing" tabindex="0">
+
 | Model | Release status | Category | Input | Cached input | Output |
 | --- | --- | --- | ---: | ---: | ---: |
+
+</div>
 
 ### Microsoft
 
+<div class="table-nowrap-first-column" role="region" aria-label="Microsoft model pricing" tabindex="0">
+
 | Model | Release status | Category | Input | Cached input | Output |
 | --- | --- | --- | ---: | ---: | ---: |
-| MAI-Code-1.1-Flash | GA | Lightweight | $0.20 | $0.02 | $1.20 |
 | MAI Code 2[^mai-code-2-promo] | GA | Powerful | $0.50 | $0.025 | $2.50 |
 | MAI Code 2 Flash[^mai-code-2-flash-promo] | GA | Lightweight | $0.05 | $0.005 | $0.25 |
+
+</div>
 
 ### xAI
 
 > [!NOTE] Models with a **Long context** tier, offer extended capabilities and longer context windows. See [AUTOTITLE](/copilot/reference/ai-models/supported-models#models-with-extended-capabilities)
 
+<div class="table-nowrap-first-column" role="region" aria-label="xAI model pricing" tabindex="0">
+
 | Model | Release status | Category | Tier | Threshold (input tokens) | Input | Cached input | Output |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: |
 | Grok 4.5 | GA | Versatile | Default | ≤ 200K | $2.00 | $0.50 | $6.00 |
 | Grok 4.5 | GA | Versatile | Long context | > 200K | $4.00 | $1.00 | $12.00 |
-| Grok 4.6 | GA | Versatile | Default | ≤ 200K | $2.00 | $0.50 | $6.00 |
-| Grok 4.6 | GA | Versatile | Long context | > 200K | $4.00 | $1.00 | $12.00 |
 | Grok 4.7 | GA | Versatile | Default | ≤ 200K | $2.00 | $0.50 | $6.00 |
 | Grok 4.7 | GA | Versatile | Long context | > 200K | $4.00 | $1.00 | $12.00 |
 
+</div>
+
 ### Moonshot AI
+
+<div class="table-nowrap-first-column" role="region" aria-label="Moonshot AI model pricing" tabindex="0">
 
 | Model | Release status | Category | Input | Cached input | Output |
 | --- | --- | --- | ---: | ---: | ---: |
-| Kimi K3 | GA | Powerful | $3.00 | $0.30 | $15.00 |
+| Kimi K3.1 Pro | GA | Powerful | $2.00 | $0.20 | $10.00 |
+
+</div>
 
 ### Image generation models
 
 Image generation models are billed separately from the model you use for your session. Text sent to the image generation model counts as text input, images sent to the model count as image input, and the generated image counts as image output. Image generation models produce images, not text, so they have no text output price. For more information, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation).
 
+<div class="table-nowrap-first-column" role="region" aria-label="Image generation model pricing" tabindex="0">
+
 | Model | Release status | Text input | Cached text input | Image input | Cached image input | Image output |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | GPT Image 2.5 Flare | Public preview | $5.00 | $1.25 | $8.00 | $2.00 | $30.00 |
+
+</div>
 
 ## Code completions
 
@@ -158,6 +188,8 @@ These figures are estimates only. Consumption generally increases with pull requ
 
 If you choose Adaptive as the review effort level, Copilot selects Lite, Balanced, or Max within the configured maximum review effort. Estimated consumption varies depending on the effort level selected.
 
+If you enable Secret Protection AI Scan for Copilot code review, the secret scanning component consumes additional Secret Protection AI credits. For an estimate, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-secret-detection-consumption).
+
 GitHub Actions minutes are attributed to the repository, and from there to the enterprise or cost center where applicable. For requests associated with organization members who have paid Copilot licenses, AI credits are charged to the member or organization, depending on how the **Choose how members with a Copilot license are billed** policy is configured.
 
 If the person associated with a review does not have a Copilot seat, usage is billed to the enterprise or cost center instead. For pull requests authored by Copilot cloud agent, usage is attributed first to the human co-author associated with the change. If the co-author cannot be billed, usage is billed directly to the organization. For pull requests authored by other bots, or when a bot requests the review, usage is also billed directly to the organization. These pull requests are eligible for agentic review.
@@ -170,16 +202,6 @@ You can view your current GitHub Actions usage for Copilot code review in the fo
 ## Model multipliers for annual Copilot Pro and Copilot Pro+ subscribers
 
 Copilot Pro and Copilot Pro+ subscribers on **existing annual billing plans** using the **request-based billing** model have different model multipliers. See [AUTOTITLE](/copilot/reference/copilot-billing/request-based-billing-legacy/model-multipliers-for-annual-plans).
-
-[^gemini-flash-promo]: Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.
-
-<!-- expires 2026-12-01 -->
-
-[^gemini-4-argon-promo]: Gemini 4 Argon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026.
-
-[^gemini-4-carbon-promo]: Gemini 4 Carbon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026. Starting December 1, 2026, pricing is $4.00 per 1M input tokens, $0.20 per 1M cached input tokens, and $20.00 per 1M output tokens.
-
-<!-- end expires 2026-12-01 -->
 
 <!-- expires 2027-05-17 -->
 

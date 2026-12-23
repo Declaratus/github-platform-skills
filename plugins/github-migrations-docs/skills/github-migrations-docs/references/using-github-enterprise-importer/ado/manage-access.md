@@ -67,6 +67,15 @@ If your destination organization is on GitHub.com, you will need to allow the fo
 * 2606:50c0::/32
 * 20.99.172.64/28 (added July 28, 2025)
 
+Before your next migration, add the following IP ranges to your allow list. These ranges will be required beginning January 15, 2027. Keep the existing migration IP ranges listed above until GitHub retires them. 
+
+* `9.234.106.48/28`
+* `9.234.98.160/28`
+* `9.234.98.176/28`
+* `9.234.105.0/28`
+* `172.170.1.32/28`
+* `40.78.161.32/28`
+
 See [AUTOTITLE](/enterprise-cloud@latest/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/managing-allowed-ip-addresses-for-your-organization) and [AUTOTITLE](/enterprise-cloud@latest/admin/configuring-settings/hardening-security-for-your-enterprise/restricting-network-traffic-to-your-enterprise-with-an-ip-allow-list).
 
 ## Temporarily configure your identity provider's (IdP) restrictions

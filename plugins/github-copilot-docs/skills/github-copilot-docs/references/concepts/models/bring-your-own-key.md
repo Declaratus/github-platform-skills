@@ -32,8 +32,8 @@ You can configure your own model provider in the following clients.
 | Client | More information |
 | --- | --- |
 | VS Code | [Add a model from a built in provider](https://code.visualstudio.com/docs/agent-customization/language-models#_add-a-model-from-a-built-in-provider) in the VS Code documentation |
-| JetBrains | [Bring your own key (BYOK) support for JetBrains IDEs and Xcode](https://github.blog/changelog/2025-09-11-bring-your-own-key-byok-support-for-jetbrains-ides-and-xcode-in-public-preview/?utm_source=byok-docs-byok-public-preview-changelog&utm_medium=docs&utm_campaign=universe-2026#try-it-out) on the GitHub Blog |
-| Xcode | [Bring your own key (BYOK) support for JetBrains IDEs and Xcode](https://github.blog/changelog/2025-09-11-bring-your-own-key-byok-support-for-jetbrains-ides-and-xcode-in-public-preview/#try-it-out) on the GitHub Blog |
+| JetBrains | [Bring your own key (BYOK) support for JetBrains IDEs and Xcode](https://blog.github.com/changelog/2025-09-11-bring-your-own-key-byok-support-for-jetbrains-ides-and-xcode-in-public-preview/?utm_source=byok-docs-byok-public-preview-changelog&utm_medium=docs&utm_campaign=universe-2026#try-it-out) on the GitHub Blog |
+| Xcode | [Bring your own key (BYOK) support for JetBrains IDEs and Xcode](https://blog.github.com/changelog/2025-09-11-bring-your-own-key-byok-support-for-jetbrains-ides-and-xcode-in-public-preview/#try-it-out) on the GitHub Blog |
 | Copilot CLI | [AUTOTITLE](/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models) |
 | GitHub Copilot app | [AUTOTITLE](/copilot/how-tos/github-copilot-app/add-llm-models) |
 | Copilot SDK | [AUTOTITLE](/copilot/how-tos/copilot-sdk/auth/byok) |
@@ -60,4 +60,4 @@ For most organizations, we recommend enterprise custom models as the default, wi
 * **Enterprise custom models** keep provider keys under central control, so users never handle credentials. Requests are routed through GitHub, so usage is fully reported in Copilot usage metrics.
 * **BYOK configured by users** fits local or on-device models, air-gapped environments, and experimentation with new providers. Its usage is reported from client telemetry in supported clients only. You can disable it in IDEs with a policy.
 
-To see how each kind is used, see [AUTOTITLE](/copilot/reference/copilot-usage-metrics/copilot-usage-metrics#byok-metrics-fields).
+To see how each kind is used, see [AUTOTITLE](/copilot/reference/copilot-usage-metrics/metrics-api-fields#byok-metrics-fields).

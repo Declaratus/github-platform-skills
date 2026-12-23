@@ -91,15 +91,14 @@ Allowing Copilot Dreaming through an enterprise or organization policy does not 
 1. At the top of the page, click **(icon: copilot) AI controls**.
 1. In the sidebar, click **(icon: copilot) Copilot**.
 1. Under "Features & clients", click **Configure features & clients**.
-1. Find the "Memory" section.
-1. Make sure the policy for Copilot Memory is set to either **Let organizations decide** or **Enabled everywhere**. Enabling Copilot Memory does not, by itself, enable Copilot Dreaming.
-1. Set the policy for Copilot Dreaming:
+1. Find the "Dreaming" section after "Memory".
+1. Select a policy for Copilot Dreaming:
 
    | Policy | Effect |
    | --- | --- |
-   | **Let organizations decide** | Initially Copilot Dreaming is disabled for all organizations, but organization owners can enable, and then disable, Dreaming. |
-   | **Enabled everywhere** | Within the Copilot Memory scope, organizations inherit an enabled policy and cannot disable it at the organization level. |
-   | **Disabled everywhere** | Organizations cannot enable Copilot Dreaming. |
+   | **Let organizations decide** | Organization owners can enable or disable Dreaming and choose which repositories it can run on. It is off by default for organizations with no prior policy. |
+   | **Enabled everywhere** | Organization policies show **Enabled** and repository access shows **All repositories**. Both settings are locked and the repository picker is hidden. Runs still require repository memories to be enabled for each repository. |
+   | **Disabled everywhere** | The policy and repository access controls are disabled at the organization level. Saved repository selections are kept. |
 
    For a pilot, select **Let organizations decide**, then configure only the intended organizations.
 
@@ -107,7 +106,9 @@ Allowing Copilot Dreaming through an enterprise or organization policy does not 
 
 ### Enabling Copilot Dreaming for an organization
 
-If your organization belongs to an enterprise, the enterprise must select **Let organizations decide** before an organization owner can change its Copilot Dreaming policy. A locked setting indicates that the enterprise controls the policy.
+If your organization belongs to an enterprise, the enterprise must select **Let organizations decide** before an organization owner can change the Copilot Dreaming policy or its repository access. If both **User memories** and **Repository memories** are disabled for the organization, you can't enable Dreaming.
+
+Repository access is separate from **Repository memories**. Dreaming can run only on repositories where repository memories are enabled. You don't need to narrow **Repository memories** to pilot Dreaming.
 
 1. In the upper-right corner of GitHub, click your profile picture, then click **(icon: organization) Organizations**.
 1. Select an organization by clicking it.
@@ -115,11 +116,20 @@ If your organization belongs to an enterprise, the enterprise must select **Let 
 
    ![Screenshot of the tabs in an organization's profile. The "Settings" tab is outlined in dark orange.](/assets/images/help/discussions/org-settings-global-nav-update.png)
 1. In the sidebar, under "Code, planning, and automation", click **(icon: copilot) Copilot**, then click **Policies**.
-1. Find the "Memory" section.
-1. Review the **Repository memories** setting before enabling Copilot Dreaming. When you enable Copilot Dreaming, it will be enabled for all of the repositories covered by that setting.
+1. Find the "Dreaming" section after "Memory".
 1. In the **Dreaming** dropdown, select **Enabled**.
 
-   The **Enabled** option only applies to repositories in the Copilot Memory repository selection. Removing a repository from this selection disables both Copilot Memory and Copilot Dreaming for that repository.
+   If you haven't saved a repository access setting, enabling Dreaming starts coverage for all eligible repositories. To limit a pilot, choose **Selected repositories** immediately after enabling the policy.
+
+1. In the **Repository access** dropdown, select an option:
+
+   * **All repositories**: Allow runs on all eligible repositories. This is the default when you haven't saved a choice. It doesn't copy your **Repository memories** selection.
+   * **Selected repositories**: Allow runs only on the eligible repositories you select. Use the repository picker to choose repositories and save your selection. New repositories aren't added automatically.
+   * **No repositories**: Prevent repository runs, including for new repositories. Personal Dreaming remains available to eligible users who enable it.
+
+If the picker tells you to turn on **Repository memories** for a repository, enable repository memories for it first. If a previously selected repository loses eligibility, it can remain selected but won't get new runs while it's ineligible.
+
+When you disable Dreaming, the repository access controls remain visible but disabled. Your saved selection applies again if you re-enable the policy.
 
 ## Viewing Copilot Dreaming results in the Copilot app
 

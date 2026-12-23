@@ -100,7 +100,7 @@ The "User licenses consumed" column shows you how licenses are consumed in your 
 
 If there are outside collaborators in your enterprise, the "total consumed" number of licenses may be larger than the number of people listed for your enterprise. An outside collaborator consumes a license, but is not counted in the total member count displayed next to "people in YOUR-ENTERPRISE". A pending invitation to an outside collaborator also consumes a license, but is not counted in the "By invitations" count in the overview.
 
-For more information about how license usage is calculated across deployments, see [AUTOTITLE](/billing/how-tos/troubleshooting/enterprise-license-usage#about-the-calculation-of-consumed-licenses).
+For more information about how license usage is calculated across deployments, see [AUTOTITLE](/billing/reference/enterprise-license-troubleshooting#users-of-github-enterprise-cloud-and-github-enterprise-server).
 
 #### Deployment
 
@@ -285,7 +285,7 @@ You can see which people in your enterprise have enabled two-factor authenticati
 > [!NOTE]
 > As of March 2023, GitHub required all users who contribute code on GitHub.com to enable one or more forms of two-factor authentication (2FA). If you were in an eligible group, you would have received a notification email when that group was selected for enrollment, marking the beginning of a 45-day 2FA enrollment period, and you would have seen banners asking you to enroll in 2FA on GitHub.com. If you didn't receive a notification, then you were not part of a group required to enable 2FA, though we strongly recommend it.
 >
-> For more information about the 2FA enrollment rollout, see [this blog post](https://github.blog/2023-03-09-raising-the-bar-for-software-security-github-2fa-begins-march-13).
+> For more information about the 2FA enrollment rollout, see [this blog post](https://blog.github.com/2023-03-09-raising-the-bar-for-software-security-github-2fa-begins-march-13).
 {% endif %}
 
 {%- ifversion ghes %}

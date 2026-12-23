@@ -43,12 +43,12 @@ With Copilot access, developers do not automatically receive access to Copilot. 
 
 Copilot access is becoming available gradually.
 
-<!-- expires 2026-12-01 -->
+<!-- expires 2026-12-31 -->
 **If you work with a GitHub or Microsoft account team:** Available starting October 28, 2026. Talk to your sales team about setting up a new enterprise account on this model, or transitioning an existing enterprise account.
 
 **If you manage your own subscription:** Currently unavailable. We are opening this to self-serve customers in stages and will share dates in the coming weeks. Your current subscription is unaffected.
 
-<!-- end expires 2026-12-01 -->
+<!-- end expires 2026-12-31 -->
 
 Copilot access is also unavailable to:
 
@@ -78,10 +78,19 @@ Before your transition takes effect:
 
    If your allowlist permits only `*.business.githubcopilot.com`, add `*.enterprise.githubcopilot.com` to avoid interrupting access. See [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-access/manage-network-access).
 
-## Request a voluntary transition
+## Schedule a voluntary transition
 
-For an existing enterprise with Copilot Business or Copilot Enterprise, contact your GitHub or Microsoft account team. They can confirm eligibility, review the expected access and billing impact, and coordinate an available transition date. Contacting your account team does not itself change access or billing or guarantee a transition date.
+Existing enterprises with Copilot Business or Copilot Enterprise can schedule a transition from their enterprise settings:
 
-Transitions take effect on the first day of a month. Confirm the effective date with your account team.
+1. On the enterprise's **Licensing** page, select **Explore your transition**.
+1. Review billing changes and recommended actions.
 
-Don't have a dedicated account team? [Contact sales](https://github.com/enterprise/contact?utm_source=docs-article-ghec-access-enterprise-contact&utm_medium=docs&utm_campaign=ignite-nov-2026).
+   > [!IMPORTANT]
+   > Lower seat charges do not mean a lower total bill. With no included credits, your total monthly cost may increase or decrease, based on your AI usage.
+
+1. Choose a transition date. It must be the first day of a billing cycle.
+1. Review the transition details, confirm you understand the billing implications, then select **Schedule transition**.
+
+Your current Copilot Business or Copilot Enterprise plan stays in place until the scheduled date. On that date, Copilot access replaces the current plan across the enterprise. You can reschedule or cancel the transition before then.
+
+If self-scheduling isn't available in your enterprise settings, contact your GitHub or Microsoft account team to confirm eligibility and coordinate the transition.

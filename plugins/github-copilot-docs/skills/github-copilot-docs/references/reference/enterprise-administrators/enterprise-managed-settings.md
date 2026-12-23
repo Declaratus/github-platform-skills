@@ -351,7 +351,7 @@ In VS Code, this behavior applies to Copilot sessions that use Agent Host. Do no
 Sets your preferred model as the default for new conversations. This lets you choose the default model that best fits your enterprise's workflows. Users can still select a different model on a per-conversation basis.
 * Set `model` to `"fusion"` to use Copilot Fusion as the default, so new sessions choose a model or execution pattern automatically unless the user specifies a different model on a per-conversation basis. See [AUTOTITLE](/copilot/concepts/models/copilot-fusion).
 * Set `model` to `"auto"` to use auto model selection as the default, so new sessions choose a model automatically unless the user specifies a different model on a per-conversation basis. See [AUTOTITLE](/copilot/concepts/models/auto-model-selection).
-* Set `model` to a specific model and version to make that model the default for new conversations, for example `"kimi-k3"`.
+* Set `model` to a specific model and version to make that model the default for new conversations, for example `"claude-sonnet-5.5"`.
 
 This key is overridable by enterprise team mapping. In your `managed-settings.json`, use the `{ "overridable": "auto" }` syntax to specialize the key's configuration for an enterprise team. You can then set `"model": "unmanaged"` in an enterprise team settings file, providing a specialization that takes precedence over `managed-settings.json` for members of that enterprise team.
 
@@ -404,7 +404,7 @@ In `managed-settings.json`, use a JSON Boolean, for example `"forceRemoteSetting
 
 In VS Code, these granular permission rules apply to Copilot sessions that use Agent Host. The `permissions.disableBypassPermissionsMode` setting has broader VS Code support and isn't limited to Agent Host.
 
-The `permissions.deny`, `permissions.ask`, and `permissions.allow` keys use **deny > ask > allow** precedence. If an MDM-managed, server-managed, or file-based source defines any permission rule—or if any applicable source declares an `allow` list—an unmatched supported operation defaults to requiring approval. Otherwise, it follows the ordinary permission flow.
+The `permissions.deny`, `permissions.ask`, and `permissions.allow` keys use **deny > ask > allow** precedence. If an MDM-managed, server-managed, or file-based source sets any of these keys—or if any applicable source declares an `allow` list—an unmatched supported operation defaults to requiring approval. This includes a key set to an empty list. An empty `allow` list matches no operations, so every supported operation requires approval. Otherwise, it follows the ordinary permission flow.
 
 * `deny` blocks specific operations, regardless of whether they also match an `ask` or `allow` rule. A deny rule set by any managed settings source blocks the operation for all users regardless of rules in the other sources.
 * `ask` requires fresh, one-time approval before a specific operation can proceed, even if the operation would otherwise be allowed. A managed `ask` rule can't be satisfied by bypass mode (also known as allow-all or YOLO mode), an auto-approval setting, a hook or other approval shortcut, or a grant persisted from an earlier approval. The same operation prompts again the next time it's requested.
@@ -419,7 +419,7 @@ Rules use the following selectors:
 | `Edit(...)` | File write and edit paths, matched the same way as `Read(...)`. `Write(...)` is an alias for `Edit(...)`. |
 | `Domain(...)` | Network origins. A bare host defaults to HTTPS, and host matching is case-insensitive. Use `*.` to include subdomains; for example, `*.example.com` matches both example.com and its subdomains. |
 
-Each subkey is overridable for enterprise teams. Set the enterprise value to `{ "overridable": <VALUE> }`, replacing `<VALUE>` with the rule array. Then use the regular syntax to define replacement rules in each enterprise team's file.
+Each subkey is overridable for enterprise teams. Set the enterprise value to `{ "overridable": <VALUE> }`, replacing `<VALUE>` with the rule array. Then use the regular syntax to define replacement rules in each enterprise team's file. An overridable default, including an empty list, applies to every user without a team value. To apply rules only to an enterprise team's members, omit the key from `managed-settings.json` and set it only in the team's file. See [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/scope-and-test-settings-for-teams).
 
 ### disableBypassPermissionsMode
 
@@ -569,13 +569,13 @@ Enforces minimum local sandbox restrictions for Copilot CLI, Copilot Agent Host 
 
 In VS Code, these settings apply to Copilot sessions that use Agent Host's built-in sandbox. This support does not extend to every type of chat session or terminal in VS Code. If your policy permits bypass, users can still turn sandboxing off for the current session when responding to a sandbox-bypass permission prompt. This does not change your organization's policy.
 
-For sessions in the Copilot app, the embedded runtime parses, combines, and enforces the complete managed `sandbox` object, including properties that are not available in the app's repository settings. The app displays the user's repository settings, not the complete effective managed policy, and does not show per-setting managed locks.
+For sessions in the Copilot app, the embedded runtime parses, combines, and enforces the complete managed `sandbox` object, including properties that are not available in the app's repository settings. The app's repository settings show settings that the managed policy enforces as locked, but they don't show the complete effective managed policy.
 
 The following sub-properties are supported:
 
-* `enabled`: `true` requires sandboxing by default. Users cannot disable it through their configuration or the CLI's `--no-sandbox` option. In the GitHub Copilot app, the repository setting and `/sandbox off` command cannot override it. If the effective policy permits bypass, a user can still disable sandboxing for the rest of the current session from an active sandbox-bypass permission prompt. In Copilot CLI, they can also use `/sandbox disable` for this session-only opt-out. Neither changes the saved policy.
+* `enabled`: `true` requires sandboxing by default. Users cannot disable it through their configuration or the CLI's `--no-sandbox` option. In the GitHub Copilot app, the repository setting cannot override it. If the effective policy permits bypass, a user can still disable sandboxing for the rest of the current session, either from an active sandbox-bypass permission prompt or with the `/sandbox` command (`/sandbox disable` in Copilot CLI, or `/sandbox off` in the Copilot app). Neither changes the saved policy.
 * `failIfUnavailable`: `true`, combined with `enabled: true`, makes the managed sandbox mandatory. If Copilot cannot validate, compile, or enforce the sandbox policy with an available sandbox backend, it blocks model and tool execution instead of allowing commands to fail or run unsandboxed. This property does not enable sandboxing by itself.
-* `allowBypass`: `false` prevents individual commands from running outside the sandbox and prevents users from disabling sandboxing for the rest of the current session from an active sandbox-bypass permission prompt. In Copilot CLI, it also prevents users from disabling sandboxing with `/sandbox disable`.
+* `allowBypass`: `false` prevents individual commands from running outside the sandbox and prevents users from disabling sandboxing for the rest of the current session from an active sandbox-bypass permission prompt. It also prevents users from disabling sandboxing with `/sandbox disable` in Copilot CLI or `/sandbox off` in the Copilot app.
 * `addCurrentWorkingDirectory`: `false` prevents the runtime from automatically adding the current working directory to the sandbox's read/write paths.
 * `sandboxMcpServers`: `true` requires local MCP servers started in the session to run in the sandbox. Remote MCP servers do not run in the local sandbox.
 * `sandboxLspServers`: `true` requires language servers started in the session to run in the sandbox. In Copilot CLI, this Boolean defaults to `true` and applies when sandboxing is enabled.
@@ -626,6 +626,29 @@ Configures network access for sandboxed processes. Server-managed settings suppo
 * `allowOutbound`: `false` blocks outbound network access.
 * `allowLocalNetwork`: `false` restricts local network access. Its effect on sandboxed commands differs by operating system. Windows proxying and host rules require local network access, so a policy that combines them with `false` prevents those commands from starting.
 * `proxy`: An object that routes sandboxed network traffic through an upstream HTTP proxy. Set `proxy.url` to the proxy URL. Platform support and enforcement vary.
+* `extraCaCertificates`: An array of absolute paths to additional public CA certificate PEM files for Copilot CLI. Use paths that exist on every device where this policy applies. For mixed-OS fleets, use device-managed settings for OS-specific certificate locations. Device-managed paths are added to, not substituted for, server-managed paths.
+
+For example, add a CA used by a TLS-inspecting proxy to your managed settings:
+
+```json
+{
+  "sandbox": {
+    "userPolicy": {
+      "network": {
+        "extraCaCertificates": [
+          "/etc/ssl/corp-root-ca.pem"
+        ]
+      }
+    }
+  }
+}
+```
+
+Install each file on the device. Each file must be readable and contain one or more X.509 CA certificates, all marked `CA:TRUE`, and no private keys. If a path is relative or a file is missing or unreadable, or the file contains a private key or a non-CA certificate, affected sandboxed launches that use the local proxy stop with an error naming the path. A malformed managed value that is not an array of strings is ignored with a warning.
+
+Restrict write access to managed CA files to administrators. A trusted CA can vouch for any destination. The certificates add to system roots when the local proxy is active. Network permissions and TLS verification still apply.
+
+Server-managed settings, native MDM, and device-managed files can supply CA paths. Managed paths are added to personal CA paths, and users cannot remove paths set by administrators. Repository settings cannot set this key. Do not place this key inside the `sandbox.overridable` wrapper. For deployment methods, see [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/deploy-managed-settings).
 
 In Copilot CLI, `allowedHosts` and `blockedHosts`, including IPv4 and IPv6 CIDR rules, can be configured through user or device-managed settings. These properties are not supported in the server-managed `managed-settings.json` file. For host-rule configuration, validation, and platform limitations, see [Configuring network settings](/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings#configuring-network-settings).
 
