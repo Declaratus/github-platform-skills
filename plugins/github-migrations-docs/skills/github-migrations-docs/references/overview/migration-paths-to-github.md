@@ -47,7 +47,7 @@ You can review the scope and tooling for your migration to GitHub.com, which inc
   * [AUTOTITLE](/migrations/using-github-enterprise-importer)
   * [GitHub Expert Services](https://github.com/services/) website
 * **Caveats:**
-  * For repositories with git or metadata archives greater than 40GB, consider engaging our GitHub Expert Services to help bring your large repositories within Enterprise Cloud Importer limits.
+  * For repositories with git or metadata archives greater than 40 GB, consider engaging our GitHub Expert Services to help bring your large repositories within Enterprise Cloud Importer limits.
   * If an expert-led migration isn't right for you, you can perform a "source and history" migration of the affected repositories instead. For more information, see [Migrations from any Git repository to GitHub.com](#any-git-repository-to-githubcom).
 
 ### GitHub.com to GitHub.com
@@ -60,7 +60,7 @@ Migrations from GitHub.com include GitHub Enterprise Cloud. This path includes a
   * [AUTOTITLE](/migrations/using-github-enterprise-importer)
   * [GitHub Expert Services](https://github.com/services/) website
 * **Caveats:**
-  * For repositories with git or metadata archives greater than 40GB, consider engaging our GitHub Expert Services to help bring your large repositories within Enterprise Cloud Importer limits.
+  * For repositories with git or metadata archives greater than 40 GB, consider engaging our GitHub Expert Services to help bring your large repositories within Enterprise Cloud Importer limits.
   * If an expert-led migration isn't right for you, you can perform a "source and history" migration of the affected repositories instead. For more information, see [Migrations from any Git repository to GitHub.com](#any-git-repository-to-githubcom).
 
 ### Azure DevOps Services (Azure DevOps Cloud) to GitHub.com
@@ -94,7 +94,7 @@ Migrations from GitHub.com include GitHub Enterprise Cloud. This path includes a
   * [AUTOTITLE](/migrations/using-github-enterprise-importer)
   * [GitHub Expert Services](https://github.com/services/) website
 * **Caveats:**
-  * For repositories with git or metadata archives greater than 40GB, consider engaging our GitHub Expert Services to help bring your large repositories within Enterprise Cloud Importer limits.
+  * For repositories with git or metadata archives greater than 40 GB, consider engaging our GitHub Expert Services to help bring your large repositories within Enterprise Cloud Importer limits.
   * If an expert-led migration isn't right for you, you can perform a "source and history" migration of the affected repositories instead. For more information, see [Migrations from any Git repository to GitHub.com](#any-git-repository-to-githubcom).
 
 ### GitLab to GitHub.com
@@ -181,7 +181,7 @@ Follow a link below to review the scope and tooling for your migration to GHE.co
   * [AUTOTITLE](/migrations/elm/about-live-migrations)
   * [GitHub Expert Services](https://github.com/services/) website
 * **Caveats:**
-  * For complex repositories larger than around 40GB, we recommend contacting GitHub Expert Services.
+  * For complex repositories larger than around 40 GB, we recommend contacting GitHub Expert Services.
   * If an expert-led migration isn't right for you, you can perform a "source and history" migration of the affected repositories instead. For more information, see [Migrations from any Git repository to GHE.com](#any-git-repository-to-ghecom).
 
 ### GitHub.com to GHE.com
@@ -192,7 +192,7 @@ Follow a link below to review the scope and tooling for your migration to GHE.co
   * [AUTOTITLE](/migrations/using-github-enterprise-importer)
   * [GitHub Expert Services](https://github.com/services/) website
 * **Caveats:**
-  * For complex repositories larger than around 40GB, we recommend contacting GitHub Expert Services.
+  * For complex repositories larger than around 40 GB, we recommend contacting GitHub Expert Services.
   * If an expert-led migration isn't right for you, you can perform a "source and history" migration of the affected repositories instead. For more information, see [Migrations from any Git repository to GHE.com](#any-git-repository-to-ghecom).
 
 ### GHE.com to GHE.com
@@ -201,7 +201,7 @@ Follow a link below to review the scope and tooling for your migration to GHE.co
 * **Tooling:** GitHub Enterprise Importer
 * **More information:** [AUTOTITLE](/migrations/using-github-enterprise-importer/migrating-between-github-products/migrating-repositories-between-two-data-resident-enterprises)
 * **Caveats:**
-  * Repository archives must be less than 5GB.
+  * Repository archives must be less than 5 GB.
 
 ### Azure DevOps Services (Azure DevOps Cloud) to GHE.com
 
@@ -236,7 +236,7 @@ Follow a link below to review the scope and tooling for your migration to GHE.co
   * [AUTOTITLE](/migrations/using-github-enterprise-importer)
   * [GitHub Expert Services](https://github.com/services/) website
 * **Caveats:**
-  * For complex repositories larger than around 40GB, we recommend contacting GitHub Expert Services.
+  * For complex repositories larger than around 40 GB, we recommend contacting GitHub Expert Services.
   * If an expert-led migration isn't right for you, you can perform a "source and history" migration of the affected repositories instead. For more information, see [Migrations from any Git repository to GHE.com](#any-git-repository-to-ghecom).
 
 ### GitLab to GHE.com

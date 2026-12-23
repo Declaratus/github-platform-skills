@@ -49,10 +49,12 @@ By default, GitHub stores data for GitHub.com in the USA. When you adopt GitHub 
                                                                                                                                             
                                                                                                                                             The available regions are:
                                                                                                                                             
-                                                                                                                                            * EU (includes Azure regions in EFTA countries, currently Norway and Switzerland)
                                                                                                                                             * Australia
-                                                                                                                                            * US
+                                                                                                                                            * Brazil
+                                                                                                                                            * EU (includes Azure regions in EFTA countries, currently Norway and Switzerland)
+                                                                                                                                            * India
                                                                                                                                             * Japan
+                                                                                                                                            * US
                                                                                                                                             
                                                                                                                                             In the future, GitHub plans to offer data residency in more regions.
 

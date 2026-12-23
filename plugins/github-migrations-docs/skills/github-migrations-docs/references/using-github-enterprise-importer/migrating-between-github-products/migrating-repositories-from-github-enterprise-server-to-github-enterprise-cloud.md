@@ -157,11 +157,11 @@ The GitHub CLI supports the following blob storage providers:
 > [!NOTE]
 > You only need to configure blob storage if you use GitHub Enterprise Server versions 3.8 or higher. If you use GitHub Enterprise Server versions 3.7 or lower, skip to [Step 4: Set up a migration source in GitHub Enterprise Cloud](#step-4-set-up-a-migration-source-in-github-enterprise-cloud).
 >
-> Blob storage is required to migrate repositories with large Git source or metadata. If you use GitHub Enterprise Server versions 3.7 or lower, you will not be able to perform migrations where your Git source or metadata exports exceed 2GB. To perform these migrations, update to GitHub Enterprise Server versions 3.8 or higher.
+> Blob storage is required to migrate repositories with large Git source or metadata. If you use GitHub Enterprise Server versions 3.7 or lower, you will not be able to perform migrations where your Git source or metadata exports exceed 2 GB. To perform these migrations, update to GitHub Enterprise Server versions 3.8 or higher.
 
 #### Setting up an AWS S3 storage bucket
 
-In AWS, set up a S3 bucket. For more information, see [Creating a bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) in the AWS documentation.
+In AWS, set up an S3 bucket. For more information, see [Creating a bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) in the AWS documentation.
 
 You will also need an AWS access key and secret key with the following permissions:
 
@@ -379,7 +379,7 @@ You may need to allowlist GitHub's IP ranges. For more information, see [AUTOTIT
 If you're using GitHub-owned blob storage, you will upload your archive to GitHub-owned blob storage using the following process:
 
 1. Create a multipart upload by submitting a POST request
-1. Upload archive in multiple parts up to 100MB in size as PATCH requests
+1. Upload archive in multiple parts up to 100 MB in size as PATCH requests
 1. Submit a PUT request to complete the upload
 
 #### 1. Create the multipart upload
@@ -639,7 +639,7 @@ The GitHub CLI supports the following blob storage providers:
 
 ### Setting up an AWS S3 storage bucket
 
-In AWS, set up a S3 bucket. For more information, see [Creating a bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) in the AWS documentation.
+In AWS, set up an S3 bucket. For more information, see [Creating a bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) in the AWS documentation.
 
 You will also need an AWS access key and secret key with the following permissions:
 
@@ -733,7 +733,7 @@ After you set up an AWS S3 storage bucket or Azure Blob Storage account, configu
 > [!NOTE]
 > You only need to configure your blob storage credentials in the GitHub CLI if you use GitHub Enterprise Server 3.7 or lower. If you use 3.8 or higher, configure blob storage in the Management Console instead.
 >
-> If you configure your blob storage credentials in the GitHub CLI, you will not be able to perform migrations where your Git source or metadata exports exceed 2GB. To perform these migrations, upgrade to GitHub Enterprise Server 3.8 or higher.
+> If you configure your blob storage credentials in the GitHub CLI, you will not be able to perform migrations where your Git source or metadata exports exceed 2 GB. To perform these migrations, upgrade to GitHub Enterprise Server 3.8 or higher.
 
 #### Configuring AWS S3 credentials in the GitHub CLI
 

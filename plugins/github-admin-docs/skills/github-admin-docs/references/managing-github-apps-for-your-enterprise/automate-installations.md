@@ -53,7 +53,7 @@ To follow this guide on your own device, you must:
 
 To request an access token from an app, you need a JSON web token (JWT) generated from the app's client ID and private key. Many programming languages have built-in methods for generating a JWT. In this tutorial, you will use a Bash script to generate a JWT from the command line using `openssl`.
 
-1. Copy the contents of the Bash script for generating a JWT from [AUTOTITLE](/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app#example-using-bash-to-generate-a-jwt).
+1. Copy the contents of the Bash script for generating a JWT from [AUTOTITLE](/apps/creating-github-apps/authenticating-with-a-github-app/obtaining-a-json-web-token-jwt-for-a-github-app#example-using-bash-to-generate-a-jwt).
 1. Save the contents in a new file in your home directory, called `gen-jwt.sh`.
 1. Make the script executable.
 
@@ -79,7 +79,7 @@ The "installer app" will be installed on the enterprise account, and will have p
 
    * Call the app `YOUR-HANDLE-installer-app`, replacing `YOUR-HANDLE` with your GitHub username.
    * Set the "Homepage URL" to `https://github.com`.
-   * Deselect **Expire user authorization tokens** and, under "Webhook", deselect **Active**.
+   * Under "Webhook", deselect **Active**.
    * Under "Enterprise permissions", give the app read and write permissions for **Enterprise organization installations**.
 
 1. After creating the app, copy the **Client ID** and save it as a variable called `INSTALLER_APP_CLIENT_ID`. For example, on the command line:
@@ -110,7 +110,7 @@ The "automation app" will be installed in an organization, and will have permiss
 1. Create a new app under your enterprise account.
    * Call the app `YOUR-HANDLE-automation-app`, replacing `YOUR-HANDLE` with your GitHub username.
    * Set the "Homepage URL" to `https://github.com`.
-   * Deselect **Expire user authorization tokens** and, under "Webhook", deselect **Active**.
+   * Under "Webhook", deselect **Active**.
    * Under "Repository permissions", give the app read and write permissions for **Administration**.
 1. After creating the app, copy the **Client ID** and save it as the `AUTOMATION_APP_CLIENT_ID` variable.
 

@@ -5,7 +5,7 @@ Generated from upstream `src/versions/lib/enterprise-server-releases.ts` and `da
 ## GitHub Enterprise Server releases
 
 Supported, newest first: 3.23, 3.22, 3.21, 3.20, 3.19.
-Release candidate: 3.23 (not yet generally available).
+No release candidate.
 
 ## Feature flags used in these pages
 
@@ -58,13 +58,17 @@ Release candidate: 3.23 (not yet generally available).
 | `ghes-manage-api-cli-extension` | ghes `>=3.11` |
 | `ghes-node-eligibility-service-available` | ghes `<3.23` |
 | `ghes-opentelemetry` | ghes `>=3.18` |
+| `ghes-phased-upgrade` | ghes `>3.18` |
 | `ghes-replication-controller` | ghes `>=3.21` |
 | `ghes-replication-controller-expanded-services` | ghes `>=3.22` |
+| `github-app-workload-federation` | fpt `*`, ghec `*` |
 | `guest-collaborators` | ghec `*` |
 | `idp-tenant-migration` | ghec `*` |
 | `internal-actions` | ghec `*`, ghes `>=3.5` |
 | `mandatory-2fa-dotcom-contributors` | fpt `*`, ghec `*` |
 | `mandatory-2fa-required-overview` | fpt `*`, ghec `*` |
+| `mssql-cu28-recovery` | ghes `>=3.19 <3.23` |
+| `mysql-multi-disk-setup` | ghes `>=3.23` |
 | `oidc-for-emu` | ghec `*` |
 | `pause-audit-log-stream` | ghec `*` |
 | `project-visibility-policy` | ghec `*` |

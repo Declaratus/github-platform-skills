@@ -84,4 +84,4 @@ If you need to return to the previous search architecture, contact GitHub Suppor
 
 * [AUTOTITLE](/admin/monitoring-and-managing-your-instance/configuring-high-availability/about-high-availability-configuration)
 * [AUTOTITLE](/admin/administering-your-instance/administering-your-instance-from-the-command-line/command-line-utilities)
-* [How we rebuilt the search architecture for high availability in GitHub Enterprise Server](https://github.blog/engineering/architecture-optimization/how-we-rebuilt-the-search-architecture-for-high-availability-in-github-enterprise-server/) on the the GitHub Blog
+* [How we rebuilt the search architecture for high availability in GitHub Enterprise Server](https://blog.github.com/engineering/architecture-optimization/how-we-rebuilt-the-search-architecture-for-high-availability-in-github-enterprise-server/) on the the GitHub Blog

@@ -43,6 +43,8 @@ Copilot Memory can be used by Copilot in:
 
 * GitHub Copilot app
 * Copilot CLI
+* Copilot Chat
+* Copilot in Visual Studio Code
 * Copilot code review
 * Copilot cloud agent
 * Agentic Autofix

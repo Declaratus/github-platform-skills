@@ -3,7 +3,7 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list was built on 2026-12-23 and starts at 2025-11-30. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
+This list was built on 2026-12-23 and starts at 2025-12-23. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
 For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
@@ -51,5 +51,3 @@ The feed carries every label, 10 entries per page, with older entries on `?paged
 | 2026-01-29 | New | [Improved search for GitHub Issues in public preview](https://blog.github.com/changelog/2026-01-29-improved-search-for-github-issues-in-public-preview/) |
 | 2026-01-22 | Improvement | [Faster loading for GitHub Issues](https://blog.github.com/changelog/2026-01-22-faster-loading-for-github-issues/) |
 | 2026-01-15 | New | [Hierarchy view now available in GitHub Projects](https://blog.github.com/changelog/2026-01-15-hierarchy-view-now-available-in-github-projects/) |
-| 2025-12-18 | Improvement | [Assigning GitHub Copilot to an issue now adds you as an assignee](https://blog.github.com/changelog/2025-12-18-assigning-github-copilot-to-an-issue-now-adds-you-as-an-assignee/) |
-| 2025-12-03 | Improvement | [Assign issues to Copilot using the API](https://blog.github.com/changelog/2025-12-03-assign-issues-to-copilot-using-the-api/) |

@@ -91,7 +91,7 @@ With these plans you'll receive access to the following features and capabilitie
 > [!NOTE]
 > * Copilot Free plans are only available to individual developers who don't have access to Copilot through an organization or enterprise.
 > * Verified teachers and maintainers of popular open source projects may be eligible for free access to Copilot Pro.
-> * Users on paid plans have access to Copilot in the cloud, subject to applicable organization and enterprise policies. Copilot Free users can continue to use Copilot Chat on GitHub.com and GitHub Mobile, and can upgrade to a paid plan to access Copilot in the cloud.
+> * Copilot in the cloud is available on all plans, including Copilot Free, subject to applicable organization and enterprise policies.
 
 ### GitHub AI Credits allowance by plan
 
@@ -129,21 +129,20 @@ On Copilot Free and Copilot Student plans, access to models is available through
 
 | Available models                               | Copilot Pro  | Copilot Pro+ | Copilot Max |
 |---------------------------------------------------------|-------------------------------------------------|-----------------------------------------------------|------------------------------------------------|
-| Claude Haiku 4.5 | (icon: check) | (icon: check) | (icon: check) |
+| Claude Haiku 4.5[^claude-haiku-45-plans] | (icon: check) | (icon: check) | (icon: x) |
 | Claude Haiku 5.5 | (icon: check) | (icon: check) | (icon: check) |
 | Claude Opus 4.8 | (icon: x) | (icon: check) | (icon: x) |
-| Claude Opus 4.8 (fast mode) (preview) | (icon: x) | (icon: check) | (icon: check) |
 | Claude Opus 5.5 | (icon: x) | (icon: check) | (icon: check) |
-| Claude Fable 5[^claude-fable-5] | (icon: x) | (icon: check) | (icon: check) |
+| Claude Opus 5.6[^claude-fable-5] | (icon: x) | (icon: check) | (icon: check) |
 | Claude Fable 5.1[^claude-fable-5] | (icon: x) | (icon: check) | (icon: check) |
 | Claude Fable 5.2[^claude-fable-5] | (icon: x) | (icon: check) | (icon: check) |
 | Claude Sonnet 4.6 | (icon: check) | (icon: check) | (icon: x) |
 | Claude Sonnet 5 | (icon: check) | (icon: check) | (icon: check) |
 | Claude Sonnet 5.5 | (icon: check) | (icon: check) | (icon: check) |
-| Gemini 3.8 Flash | (icon: check) | (icon: check) | (icon: check) |
-| Gemini 4 Argon | (icon: x) | (icon: check) | (icon: check) |
+| Claude Sonnet 5.6 | (icon: check) | (icon: check) | (icon: check) |
 | Gemini 4 Carbon | (icon: x) | (icon: check) | (icon: check) |
 | Gemini 4 Hydrogen | (icon: check) | (icon: check) | (icon: check) |
+| Gemini Helium | (icon: check) | (icon: check) | (icon: check) |
 | Gemini 4 Neon | (icon: x) | (icon: check) | (icon: check) |
 | GPT-5.3-Codex | (icon: check) | (icon: check) | (icon: check) |
 | GPT-5.4 nano[^gpt54nano] | (icon: x) | (icon: check) | (icon: check) |
@@ -156,11 +155,10 @@ On Copilot Free and Copilot Student plans, access to models is available through
 | GPT-6.1 Terra | (icon: check) | (icon: check) | (icon: check) |
 | GPT-6.2 Astra | (icon: x) | (icon: check) | (icon: check) |
 | GPT-6.2 Sol | (icon: x) | (icon: check) | (icon: check) |
+| GPT-6.3 Astra | (icon: x) | (icon: check) | (icon: check) |
 | Grok 4.5 | (icon: check) | (icon: check) | (icon: check) |
-| Grok 4.6 | (icon: check) | (icon: check) | (icon: check) |
 | Grok 4.7 | (icon: check) | (icon: check) | (icon: check) |
-| Kimi K3 | (icon: check) | (icon: check) | (icon: check) |
-| MAI-Code-1.1-Flash | (icon: check) | (icon: check) | (icon: check) |
+| Kimi K3.1 Pro | (icon: check) | (icon: check) | (icon: check) |
 | MAI Code 2 | (icon: check) | (icon: check) | (icon: check) |
 | MAI Code 2 Flash | (icon: check) | (icon: check) | (icon: check) |
 
@@ -271,21 +269,20 @@ Chat features are available in all plans:
 
 | Available models                               | Copilot Business | Copilot Enterprise and Copilot access |
 |---------------------------------------------------------|-----------------------------------------------------|-------------------------------------------------------|
-| Claude Haiku 4.5 | (icon: check) | (icon: check) |
+| Claude Haiku 4.5 | (icon: x) | (icon: x) |
 | Claude Haiku 5.5 | (icon: check) | (icon: check) |
 | Claude Opus 4.8 | (icon: x) | (icon: x) |
-| Claude Opus 4.8 (fast mode) (preview) | (icon: check) | (icon: check) |
 | Claude Opus 5.5 | (icon: check) | (icon: check) |
-| Claude Fable 5[^claude-fable-5] | (icon: check) | (icon: check) |
+| Claude Opus 5.6[^claude-fable-5] | (icon: check) | (icon: check) |
 | Claude Fable 5.1[^claude-fable-5] | (icon: check) | (icon: check) |
 | Claude Fable 5.2[^claude-fable-5] | (icon: check) | (icon: check) |
 | Claude Sonnet 4.6 | (icon: x) | (icon: x) |
 | Claude Sonnet 5 | (icon: check) | (icon: check) |
 | Claude Sonnet 5.5 | (icon: check) | (icon: check) |
-| Gemini 3.8 Flash | (icon: check) | (icon: check) |
-| Gemini 4 Argon | (icon: check) | (icon: check) |
+| Claude Sonnet 5.6 | (icon: check) | (icon: check) |
 | Gemini 4 Carbon | (icon: check) | (icon: check) |
 | Gemini 4 Hydrogen | (icon: check) | (icon: check) |
+| Gemini Helium | (icon: check) | (icon: check) |
 | Gemini 4 Neon | (icon: check) | (icon: check) |
 | GPT-5.3-Codex | (icon: check) | (icon: check) |
 | GPT-5.4 nano[^gpt54nano] | (icon: x) | (icon: x) |
@@ -298,17 +295,18 @@ Chat features are available in all plans:
 | GPT-6.1 Terra | (icon: check) | (icon: check) |
 | GPT-6.2 Astra | (icon: check) | (icon: check) |
 | GPT-6.2 Sol | (icon: check) | (icon: check) |
+| GPT-6.3 Astra | (icon: check) | (icon: check) |
 | Grok 4.5 | (icon: check) | (icon: check) |
-| Grok 4.6 | (icon: check) | (icon: check) |
 | Grok 4.7 | (icon: check) | (icon: check) |
-| Kimi K3 | (icon: check) | (icon: check) |
-| MAI-Code-1.1-Flash | (icon: check) | (icon: check) |
+| Kimi K3.1 Pro | (icon: check) | (icon: check) |
 | MAI Code 2 | (icon: check) | (icon: check) |
 | MAI Code 2 Flash | (icon: check) | (icon: check) |
 
 {% endrowheaders %}
 
 [^gpt54nano]: GPT-5.4 nano is currently only available in the Codex Visual Studio Code extension (Copilot Pro+ only) and is not available in Copilot Chat.
+
+[^claude-haiku-45-plans]: Claude Haiku 4.5 was retired on December 14, 2026, but remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. It is not available to subscribers on monthly plans.
 
 ### Agents
 
@@ -360,4 +358,4 @@ Chat features are available in all plans:
 * To compare models supported across plans, features, and IDEs, see [AUTOTITLE](/copilot/reference/ai-models/supported-models).
 
 [^1]: Copilot Chat skills in IDEs is available in Visual Studio Code and Visual Studio.
-[^claude-fable-5]: When Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see [AUTOTITLE](/copilot/how-tos/copilot-on-github/set-up-copilot/configure-access-to-ai-models).
+[^claude-fable-5]: When Claude Fable 5.1, Claude Fable 5.2, or Claude Opus 5.6 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Certain eligible Copilot Business and Copilot Enterprise customers may be approved for zero data retention (ZDR) access. To learn whether your organization qualifies, check your model policy settings or contact your GitHub account team. GitHub Support cannot determine eligibility or enable access. Customers who use Claude Fable 5.1, Claude Fable 5.2, or Claude Opus 5.6 with ZDR agree to use these models only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. For enterprises approved for ZDR, Claude Opus 5.6 follows your default model settings. Otherwise, an administrator must enable it. For more information, see [AUTOTITLE](/copilot/concepts/enterprise/default-availability#default-availability-of-models). Other Claude models, except for Claude Fable 5.1, Claude Fable 5.2, and Claude Opus 5.6, continue to operate under ZDR. To enable these models, see [AUTOTITLE](/copilot/how-tos/copilot-on-github/set-up-copilot/configure-access-to-ai-models).

@@ -15,7 +15,7 @@ category:
 
 You can customize which items appear in your views using filters for item metadata, such as assignees and the labels applied to issues, and by the fields in your project. You can combine filters and save them as views. For more information, see [AUTOTITLE](/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/managing-your-views).
 
-To filter a view, click (icon: filter) and start typing the fields and values you would like to filter for. As you type, possible values will appear. You can also open the project command palette, by pressing <kbd>Command</kbd>+<kbd>K</kbd> (Mac) or <kbd>Ctrl</kbd>+<kbd>K</kbd> (Windows/Linux), and type "Filter by" to choose from the available filters.
+To filter a view, click (icon: filter) and start typing the fields and values you would like to filter for. As you type, possible values will appear.
 
 ![Screenshot of "Mona's project". A field labeled "Filter by keyword or by field" is highlighted with an orange outline.](/assets/images/help/projects-v2/filter-example.png)
 
@@ -174,7 +174,7 @@ You can also use `..` to filter for an inclusive range. When working with a rang
 | ---------- | -------------
 | <code>field:<em>VALUE</em>..<em>VALUE</em></code> | **priority:1..3** will show items with a priority of 1, 2, or 3.
 |                                                   | **date:2022-01-01..2022-12-31** will show items from the year 2022.
-|                                                   | **points:\*..10** will show items with an points value of anything up to and including 10.
+|                                                   | **points:\*..10** will show items with a points value of anything up to and including 10.
 |                                                   | **iteration:"Iteration 1..Iteration 4"** will show items in "Iteration 1", "Iteration 2", "Iteration 3", and "Iteration 4."
 
 ## Filtering assignees and reviewers using keywords

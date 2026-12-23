@@ -36,7 +36,7 @@ You can control the use of Copilot CLI by configuring a policy.
 
 ## How do other AI controls affect Copilot CLI?
 
-Not all enterprise-level AI controls and policies apply to Copilot CLI. These are the controls that **do apply**:
+Not all enterprise-level AI controls and policies apply to Copilot CLI. The following controls **apply**:
 
 ### Copilot CLI enablement
 
@@ -56,11 +56,13 @@ Enterprise-configured custom agents are available to use with Copilot CLI.
 
 ### Content exclusion
 
-Content exclusion policies configured at the enterprise, organization, and repository levels apply to Copilot CLI. Excluded files are not used as context. For more information, see [AUTOTITLE](/copilot/concepts/context/content-exclusion).
+Content exclusion policies configured at the enterprise, organization, and repository levels apply to Copilot CLI. Before Copilot's file tools read a file, the CLI checks the file against the exclusion rules it has available. If the CLI cannot fetch the latest rules, some file reads can proceed based on cached rules, or without exclusions if no rules are available.
+
+Even with the latest rules, these checks do not screen every file that can reach Copilot's context. When you use a Copilot agent in an IDE, GitHub Copilot CLI, or the GitHub Copilot app, content exclusion prevents the agent from accessing excluded files through Copilot tools and checks identifiable file paths in commands and scripts before running them, but might not detect indirect file access. Content exclusion is not a substitute for operating-system permissions or other access controls. For more information, see [AUTOTITLE](/copilot/concepts/context/content-exclusion).
 
 ### MCP server policies
 
-Enterprise and organization MCP policies apply to Copilot CLI. You can configure an MCP registry URL so developers can discover approved servers, and set an allowlist policy to restrict which MCP servers can run. For more information, see [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-mcp-usage/restrict-based-on-registry).
+Enterprise and organization MCP policies apply to Copilot CLI. If the **MCP servers in Copilot** policy is disabled, Copilot CLI can't use any MCP servers, including the built-in GitHub MCP server. You can configure an MCP registry URL so developers can discover approved servers, and set an allowlist policy to restrict which MCP servers can run. For more information, see [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-mcp-usage/restrict-based-on-registry).
 
 ### Copilot cloud agent enablement
 
@@ -76,13 +78,11 @@ Users must have an assigned GitHub Copilot seat to access Copilot CLI.
 
 ### Controls that do not apply
 
-All other controls do **not** affect Copilot CLI, notably:
-
-* **IDE-specific policies**: Policies configured for specific IDEs or editor extensions
+Policies configured for specific IDEs or editor extensions do not apply to Copilot CLI. This includes the `vscode` block in enterprise-managed settings. For supported managed settings, see [AUTOTITLE](/copilot/reference/enterprise-administrators/enterprise-managed-settings#client-support-by-key).
 
 ## Applying guardrails so teams follow organizational policies
 
-You can apply guardrails to keep developer's use within organizational policies. First, work with platform and security teams to decide which Copilot CLI actions need review, ultimately agreeing on what usage information to log. Prefer collecting only the minimum data needed (for example, metadata rather than full prompt contents), and redact or mask secrets and personal data before writing any logs. If teams configure repository-scoped hooks to log prompts and tool use, ensure log access is restricted to authorized personnel and follow your organization's retention and deletion requirements so sensitive data is not stored longer than necessary. These hooks can also block selected command patterns. See [AUTOTITLE](/copilot/tutorials/copilot-cli-hooks).
+You can apply guardrails to keep developers' use within organizational policies. First, work with platform and security teams to decide which Copilot CLI actions need review, ultimately agreeing on what usage information to log. Prefer collecting only the minimum data needed (for example, metadata rather than full prompt contents), and redact or mask secrets and personal data before writing any logs. If teams configure repository-scoped hooks to log prompts and tool use, ensure log access is restricted to authorized personnel. Also follow your organization's retention and deletion requirements for these logs, so sensitive data is not stored longer than necessary. These hooks can also block selected command patterns. See [AUTOTITLE](/copilot/tutorials/copilot-cli-hooks).
 
 ## Why can't my developers access Copilot CLI?
 
@@ -90,7 +90,7 @@ If you expect a user to have access to Copilot CLI and they don't:
 
 1. Ensure the user has a valid GitHub Copilot seat assignment from an organization in your enterprise.
 1. Verify the **enterprise-level policy.** If you set the policy to "Enabled everywhere" or "Disabled everywhere," this overrides all organization-level settings.
-1. If the enterprise policy is set to "Let organizations decide," check the organizations where the user receives their GitHub Copilot license. Copilot CLI must be enabled in **at least one** of the organization granting them a GitHub Copilot license.
+1. If the enterprise policy is set to "Let organizations decide," check the organizations where the user receives their GitHub Copilot license. Copilot CLI must be enabled in **at least one** of the organizations granting them a GitHub Copilot license.
 
 One way to ensure consistent access across all organizations is to set the policy to **Enabled everywhere** at the enterprise level.
 

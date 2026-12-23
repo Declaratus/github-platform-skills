@@ -41,6 +41,7 @@ Feature, model, and privacy settings for users are set according to the **least 
 | Allow members without a Copilot license to use Copilot code review in GitHub.com | Most restrictive organization | [AUTOTITLE](/copilot/responsible-use/agents) |
 | Copilot can search the web | Least restrictive organization | [AUTOTITLE](/copilot/responsible-use/chat) |
 | Copilot in the cloud | Least restrictive organization | [AUTOTITLE](/copilot/concepts/copilot-surfaces/copilot-on-github) |
+| Copilot in GitHub Mobile | Least restrictive organization, when both the Copilot in the cloud and mobile policies allow access. An enterprise-level restriction takes precedence. | [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-organization/manage-copilot-in-the-cloud) |
 | Copilot Chat in the IDE | Least restrictive organization | [AUTOTITLE](/copilot/responsible-use/chat) |
 | Copilot Agent Mode in IDE Chat | Least restrictive organization | [AUTOTITLE](/copilot/responsible-use/chat) |
 | Copilot code review | Least restrictive organization | [AUTOTITLE](/copilot/responsible-use/agents) |

@@ -89,7 +89,7 @@ To set up the audit log stream, follow the instructions for your provider:
 
 {% ifversion ghec %}
 
->[!NOTE] To get a list of IP address ranges that GitHub uses for connections to the streaming endpoint, use the REST API. The `meta` endpoint for GitHub.com includes a `hooks` key with a list of the IP addresses. See [AUTOTITLE](/rest/meta/meta#get-github-enterprise-cloud-meta-information).
+> [!NOTE] To get a list of IP address ranges that GitHub uses for connections to the streaming endpoint, use the REST API. The `meta` endpoint for GitHub.com includes a `hooks` key with a list of the IP addresses. See [AUTOTITLE](/rest/meta/meta#get-github-enterprise-cloud-meta-information). With GitHub Enterprise Cloud with data residency, adding these IP ranges to an Azure Blob Storage firewall does not enable audit log streaming. See [Setting up streaming to Azure Blob Storage](#setting-up-streaming-to-azure-blob-storage).
 
 {% endif %}
 
@@ -97,9 +97,13 @@ To set up the audit log stream, follow the instructions for your provider:
 
 ### Streaming to multiple endpoints
 
->[!NOTE] This feature is currently in public preview and subject to change.
+> [!NOTE] Streaming audit logs to multiple endpoints is in public preview and subject to change.
 
-You can stream audit logs to multiple endpoints. For example, you can stream your audit log to two endpoints of the same type, or you can stream to two different providers. To set up multiple streams, follow the instructions for each provider.
+You can configure up to two audit log streams per enterprise. You can use two endpoints of the same type or two different providers. Paused streams count toward the limit.
+
+Once you have two configured streams, **Configure stream** no longer appears in your enterprise settings. To add a new stream, delete one of the existing streams first. To set up each stream, follow the instructions for its provider.
+
+If you try to create a third stream using the REST API, the request returns HTTP `422`. See [AUTOTITLE](/rest/enterprise-admin/audit-log#create-an-audit-log-streaming-configuration-for-an-enterprise) in the REST API documentation.
 
 {% endif %}
 
@@ -272,6 +276,12 @@ You can consolidate your audit logs by integrating streaming to S3 with AWS Clou
 ### Setting up streaming to Azure Blob Storage
 
 > [!NOTE] Audit log streaming to blob storage in Azure Government is not supported.
+
+{% ifversion ghec %}
+
+> [!NOTE] With GitHub Enterprise Cloud with data residency, audit log streaming to Azure Blob Storage does not support IP firewall restrictions on the storage account in any region. To use Azure Blob Storage, allow access from all networks in the storage account's networking settings. The stream still authenticates using a shared access signature (SAS) scoped to the container, with only `Create` and `Write` permissions as described below. This configuration does not restrict network access to GitHub's IP addresses.
+
+{% endif %}
 
 Before setting up a stream in GitHub, first create a storage account and a container in Microsoft Azure. See [Introduction to Azure Blob Storage](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction) in the Microsoft documentation.
 

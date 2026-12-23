@@ -39,11 +39,9 @@ A pull request can qualify for automatic review from several independent sources
 
 ## Configuring your Copilot review effort
 
-You can choose the Copilot review effort (**Lite**, **Balanced**, or **Max**) that Copilot code review uses for the reviews you request. 
+You can choose the Copilot review effort (**Lite**, **Balanced**, or **Max**) that Copilot code review uses for the reviews you request.
 
-Alternatively, you can set **Adaptive** and let Copilot choose the review effort level based on the complexity and risk of your pull request. Adaptive never picks a level above the maximum review effort level set for your enterprise, organization, or repository. Unless you set a different default, the review effort level defaults to Balanced, not Adaptive.
-
-> [!NOTE] Adaptive is currently in public preview and subject to change.
+Alternatively, you can set **Adaptive** and let Copilot choose the review effort level based on the complexity and risk of your pull request. Adaptive never picks a level above the maximum review effort level set for your enterprise, organization, or repository. Unless you set a different default, the review effort level defaults to Balanced.
 
 Your choice applies to automatic reviews and to reviews you request manually. For an overview of the levels and how Copilot decides which to use, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#review-effort-level).
 
@@ -104,8 +102,8 @@ You can configure how Copilot code review completes code reviews in your reposit
    * **Adaptive**: Let Copilot choose the review effort level based on the complexity and risk of your pull request.
 
    Balanced and Max reviews use more AI credits, and may consume marginally more GitHub Actions minutes. See [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption).
-1. To limit the review effort available within the repository, next to "Maximum review effort," select **No limit**, **Lite**, **Balanced**, or **Max**. 
-   
+1. To limit the review effort available within the repository, next to "Maximum review effort," select **No limit**, **Lite**, **Balanced**, or **Max**.
+
    If Adaptive is the default for the repository, Copilot won't select a review effort level above the configured maximum.
 1. To choose whether Copilot can approve pull requests in your repository, configure the settings under "Auto-approval."
    * **Allow Copilot to approve pull requests**: Toggle on to let Copilot submit approving reviews.
@@ -117,6 +115,13 @@ You can configure how Copilot code review completes code reviews in your reposit
 
    > [!NOTE]
    > Cross-repository context for Copilot code review is in public preview and subject to change.
+
+1. To choose which comments Copilot includes in reviews, next to "Filter comments by severity," select an option. Copilot always includes high-severity comments.
+   * **Show all comments**: Include comments of every severity. This is the default.
+   * **Show medium and high**: Filter out low-severity comments.
+   * **Show high only**: Filter out low- and medium-severity comments.
+
+   The filter applies to both manual and automatic reviews in the repository. Copilot doesn't post the comments it filters out.
 
 ## Configuring automatic code review for repositories in an organization
 
@@ -175,8 +180,8 @@ You can configure how Copilot code review completes code reviews in repositories
    * **Adaptive**: Let Copilot choose the review effort level based on the complexity and risk of your pull request.
 
     Balanced and Max reviews use more AI credits, and may consume marginally more GitHub Actions minutes. See [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption).
-1. To limit the review effort available across the organization, next to "Maximum review effort," select **No limit**, **Lite**, **Balanced**, or **Max**. This maximum applies to every repository in the organization. Repositories can choose the selected effort level or a lower level, but cannot exceed the maximum. 
-   
+1. To limit the review effort available across the organization, next to "Maximum review effort," select **No limit**, **Lite**, **Balanced**, or **Max**. This maximum applies to every repository in the organization. Repositories can choose the selected effort level or a lower level, but cannot exceed the maximum.
+
    If Adaptive is the default, Copilot won't select a review effort level above the configured maximum.
 1. To choose how AI credits usage associated with members who have paid Copilot licenses is billed, next to **Choose how members with a Copilot license are billed**, select an option.
    * **Default**: Bill the organization that owns the repository. This option appears when an administrator has not saved a billing choice.
@@ -185,7 +190,7 @@ You can configure how Copilot code review completes code reviews in repositories
 
    If your enterprise enforces a billing choice, you cannot override it at the organization level.
 
-   This choice applies to both manually requested and automatic code reviews, and changes billing only. It does not grant access to Copilot code review or enable reviews for members without a license. To use **Organization**, AI credits paid usage must be enabled for the organization. Setting a budget is optional. See [AUTOTITLE](/copilot/concepts/billing/organizations-and-enterprises/usage-based-billing#what-happens-if-i-exceed-my-included-ai-credits).
+   This choice applies to both manually requested and automatic code reviews, and changes billing only. It does not grant access to Copilot code review or enable reviews for members without a license. To use **Organization**, AI credits paid usage must be enabled for the organization. Setting a budget is optional. See [AUTOTITLE](/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing#what-happens-if-i-exceed-my-included-ai-credits).
 1. To choose whether Copilot can approve pull requests in your repositories, select an option under "Approvals," next to "Count Copilot approvals toward merge requirements."
    * **Enabled everywhere**: Copilot approvals can count toward merge requirements in every repository in the organization.
    * **Let repositories decide**: Repository admins can decide this in repository settings.
@@ -220,7 +225,7 @@ You can configure how Copilot code review completes code reviews for your enterp
 1. Under "Features & clients", click **Configure features & clients**.
 1. Next to "Copilot code review", select a policy.
 1. To choose the depth of Copilot code reviews, next to "Default review effort level," select the default effort level for your enterprise. Organizations and repositories can override this default. Alternatively, select **Adaptive** to let Copilot choose the review effort level based on the risk and complexity of the pull request.
-1. To limit the review effort available across the enterprise, next to "Maximum review effort," select **No limit**, **Lite**, **Balanced**, or **Max**. Organizations and repositories can choose the selected effort level or a lower level, but cannot exceed the maximum. 
+1. To limit the review effort available across the enterprise, next to "Maximum review effort," select **No limit**, **Lite**, **Balanced**, or **Max**. Organizations and repositories can choose the selected effort level or a lower level, but cannot exceed the maximum.
 
    If Adaptive is the default, Copilot won't select a review effort level above the configured maximum.
 1. To choose who is billed for Copilot code review usage by members with a paid Copilot license, next to "Choose how members with a Copilot license are billed," select a policy.
@@ -237,12 +242,68 @@ You can configure how Copilot code review completes code reviews for your enterp
    * **Enable for selected organizations**: Copilot approvals are enabled only for the organizations you select.
    * **Disabled everywhere**: Organizations cannot enable Copilot approvals. This is the default.
 
+## Configuring dependency scans
+
+Enable **Dependency vulnerabilities** or **License compliance** to include the respective scan in pull request reviews on GitHub.com. The scans are off by default.
+
+Organization settings provide the default for repositories in the organization. A repository administrator can override either setting for an individual repository. After a repository setting is changed, the repository keeps its own value.
+
+For information about what the scans check and their limits, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#dependency-scans).
+
+### Set the organization defaults
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **(icon: organization) Organizations**.
+1. Select an organization by clicking it.
+1. Under your organization name, click **(icon: gear) Settings**. If you cannot see the "Settings" tab, select the **(icon: kebab-horizontal)** dropdown menu, then click **Settings**.
+
+   ![Screenshot of the tabs in an organization's profile. The "Settings" tab is outlined in dark orange.](/assets/images/help/discussions/org-settings-global-nav-update.png)
+1. In the sidebar, under "Code, planning, and automation", click **(icon: copilot) Copilot**, then **Code review**.
+1. Under "Security," turn **Dependency vulnerabilities** or **License compliance** on or off.
+
+### Override a setting for a repository
+
+1. On GitHub, navigate to the main page of the repository.
+1. Under your repository name, click **(icon: gear) Settings**. If you cannot see the "Settings" tab, select the **(icon: kebab-horizontal)** dropdown menu, then click **Settings**.
+
+   ![Screenshot of a repository header showing the tabs. The "Settings" tab is highlighted by a dark orange outline.](/assets/images/help/repository/repo-actions-settings.png)
+1. In the sidebar, under "Code, planning, and automation", click **(icon: copilot) Copilot**, then **Code review**.
+1. Under "Security," turn **Dependency vulnerabilities** or **License compliance** on or off.
+
+## Enabling Secret Protection AI Scan
+
+Enable **Secret Protection AI Scan** to include secret detection in pull request reviews. The setting is opt in. Once enabled, secret detection runs at all review effort levels (Lite, Balanced, and Max). For more information, see [Review effort level](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#review-effort-level).
+
+Organization settings provide the default for repositories in the organization. Repository administrators can override the default for individual repositories.
+
+### Set the organization default
+
+1. In the upper-right corner of GitHub, click your profile picture, then click **(icon: organization) Organizations**.
+1. Select an organization by clicking it.
+1. Under your organization name, click **(icon: gear) Settings**. If you cannot see the "Settings" tab, select the **(icon: kebab-horizontal)** dropdown menu, then click **Settings**.
+
+   ![Screenshot of the tabs in an organization's profile. The "Settings" tab is outlined in dark orange.](/assets/images/help/discussions/org-settings-global-nav-update.png)
+1. In the sidebar, under "Code, planning, and automation", click **(icon: copilot) Copilot**, then **Code review**.
+1. Under "Security," turn **Secret Protection AI Scan** on or off.
+
+### Override the setting for a repository
+
+1. On GitHub, navigate to the main page of the repository.
+1. Under your repository name, click **(icon: gear) Settings**. If you cannot see the "Settings" tab, select the **(icon: kebab-horizontal)** dropdown menu, then click **Settings**.
+
+   ![Screenshot of a repository header showing the tabs. The "Settings" tab is highlighted by a dark orange outline.](/assets/images/help/repository/repo-actions-settings.png)
+1. In the sidebar, under "Code, planning, and automation", click **(icon: copilot) Copilot**, then **Code review**.
+1. Under "Security," turn **Secret Protection AI Scan** on or off. If you have not set a repository override, the repository uses the organization default.
+
+To run a review, request Copilot on a pull request or configure automatic reviews. See [AUTOTITLE](/copilot/how-tos/use-copilot-agents/use-code-review).
+
+For information about what the scan detects and how it is billed, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#secret-protection-ai-scan).
+
 ## Configuring Copilot code review with the API
 
 You can use the GitHub REST and GraphQL APIs to manage some Copilot code review settings.
 
 * **Enterprise**: Enable or disable Copilot code review for all organizations, or let organization owners decide.
 * **Organization**: Enable or disable Copilot code review when the enterprise lets organization owners decide, set the default review effort level, and configure the runner that Copilot code review uses.
-* **Repository**: Set the review effort level and choose whether reviews use custom instructions and MCP servers.
+* **Repository**: Set the review effort level, filter comments by severity, and choose whether reviews use custom instructions and MCP servers.
 
 Other settings on this page, such as maximum review effort, billing, and approvals, are not available through the API. For more information, see [AUTOTITLE](/rest/copilot/copilot-code-review) and [GraphQL API reference for Copilot](/graphql/reference/copilot).

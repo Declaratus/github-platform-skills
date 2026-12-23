@@ -70,7 +70,7 @@ We recommend a high-performance SSD with high input/output operations per second
 Your instance requires a persistent data disk separate from the root disk. For more information, see [AUTOTITLE](/admin/overview/system-overview).
 
 >[!WARNING]
->Root storage refers to the total size of your instance's root disk. When the instance is booted you will see {% ifversion ghes %}200GB available on the root filesystem. The remaining 200GB{% else %}100GB available on the root filesystem. The remaining 100GB{% endif %} is reserved for upgrades. For more information, see [AUTOTITLE](/admin/overview/system-overview#storage-architecture).
+>Root storage refers to the total size of your instance's root disk. When the instance is booted you will see {% ifversion ghes %}200 GB available on the root filesystem. The remaining 200 GB{% else %}100 GB available on the root filesystem. The remaining 100 GB{% endif %} is reserved for upgrades. For more information, see [AUTOTITLE](/admin/overview/system-overview#storage-architecture).
 
 {% ifversion ghes %}
 
@@ -130,6 +130,9 @@ To configure the instance, you must upload a license file, set the root Manageme
 
 1. Copy the virtual machine's public DNS name, and paste it into a web browser.
 1. At the prompt, upload your license file and set a management console password. For more information, see [AUTOTITLE](/billing/how-tos/manage-server-licenses/download-your-license).
+{%- ifversion mysql-multi-disk-setup %}
+1. Optionally, to store MySQL data on a dedicated disk, follow [AUTOTITLE](/admin/monitoring-and-managing-your-instance/multiple-data-disks/configuring-multiple-data-disks#adding-a-mysql-data-disk-during-initial-setup) to enable MySQL multi-disk storage, attach a blank disk, and detect and select it before saving the instance settings.
+{%- endif %}
 1. In the [Management Console](/admin/administering-your-instance/administering-your-instance-from-the-web-ui), configure and save your desired settings. For more information, see [AUTOTITLE](/admin/configuring-settings).
 1. The instance will restart automatically.
 1. Click **Visit your instance**.

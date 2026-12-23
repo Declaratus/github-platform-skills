@@ -1,7 +1,7 @@
 ---
 title: Enabling extended metadata checks for your repository
 shortTitle: Enable metadata checks
-intro: Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that help you assess and remediate leaks faster.
+intro: Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that helps you assess and remediate leaks faster.
 product: "Extended metadata checks are available for the following repository types:\n\n{% ifversion fpt %}\n* Organization-owned repositories on GitHub Team with [GitHub Secret Protection](/get-started/learning-about-github/about-github-advanced-security) enabled{% endif %}\n\n{% ifversion ghec %}\n* Organization-owned repositories on GitHub Team or GitHub Enterprise Cloud with [GitHub Secret Protection](/get-started/learning-about-github/about-github-advanced-security) enabled{% endif %}\n\n{% ifversion ghes %}\n\n* Organization-owned repositories on GitHub Enterprise Server with [GitHub Secret Protection](/get-started/learning-about-github/about-github-advanced-security) enabled{% endif %}"
 permissions: 'Repository owners, organization owners, security managers, and users with the **admin** role'
 versions:

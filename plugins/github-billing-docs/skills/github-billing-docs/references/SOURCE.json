@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "repository": "https://github.com/github/docs.git",
-  "revision": "e350b34925a57614128545a48f95ba18627dd84f",
-  "upstream_committed_at": "2026-11-30T15:27:04-08:00",
+  "revision": "4810584fb4e8cbac9a162cda0bdcad0b35de0dea",
+  "upstream_committed_at": "2026-12-23T12:31:10-08:00",
   "markdown_pages": 100,
   "source_inputs": [
     "content/billing",

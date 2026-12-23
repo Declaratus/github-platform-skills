@@ -58,15 +58,11 @@ Users will be able to see available models for your region in the model selector
 <!-- Note: US data resident and FedRAMP compliant models are currently the same, but this may not always be the case. However, we should be able to add new models after this reusable reference in the relevant article -->
 * GPT-4o mini
 * GPT-4o
-* GPT-4.1
-* GPT-5.2
 * GPT-5.3-Codex
-* Claude Haiku 4.5
 * Claude Haiku 5.5
 * Claude Sonnet 5
 * Claude Sonnet 5.5
 * Claude Opus 5.5
-* Gemini 4 Argon
 * Gemini 4 Carbon
 * Gemini 4 Hydrogen
 * Gemini 4 Neon
@@ -74,8 +70,6 @@ Users will be able to see available models for your region in the model selector
 ### European Union
 
 * GPT-4o mini
-* GPT-4.1
-* GPT-5.2
 * GPT-5.3-Codex
 * GPT-5.4 nano
 * GPT-5.6 Luna
@@ -86,12 +80,11 @@ Users will be able to see available models for your region in the model selector
 * GPT-6.1 Sol
 * GPT-6.2 Astra
 * GPT-6.2 Sol
-* Claude Haiku 4.5
+* GPT-6.3 Astra
 * Claude Haiku 5.5
 * Claude Opus 5.5
 * Claude Sonnet 5
 * Claude Sonnet 5.5
-* Gemini 4 Argon
 * Gemini 4 Carbon
 * Gemini 4 Hydrogen
 * Gemini 4 Neon

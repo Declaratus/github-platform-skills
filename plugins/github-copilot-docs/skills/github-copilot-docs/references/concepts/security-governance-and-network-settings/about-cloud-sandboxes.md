@@ -45,18 +45,21 @@ For more information about local sandboxing, see [AUTOTITLE](/copilot/concepts/s
 
 ## Where Copilot uses cloud sandboxes
 
-By default, Copilot runs a cloud session in a cloud sandbox when you start it from any of these places:
+By default, Copilot uses a cloud sandbox when creating a cloud session. The following clients create cloud sessions by default:
 
 * The chat interface on the GitHub website
 * GitHub Mobile
 * Slack and Microsoft Teams
+
+Additionally, the following Copilot clients run sessions on your machine by default, but can create cloud sessions as well:
+
 * The GitHub Copilot app
 * Visual Studio Code
-* Cloud sessions in the Copilot SDK
+* Copilot CLI
+* JetBrains IDEs
+* Copilot SDK
 
-In Copilot CLI, sessions run on your machine by default. You can also start a session in a cloud sandbox. See [Starting a cloud session from Copilot CLI](#starting-a-cloud-session-from-copilot-cli).
-
-In JetBrains IDEs, you can choose to run a session in a cloud sandbox (public preview). See [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide?tool=jetbrains#running-a-session-in-a-cloud-sandbox).
+See [Starting a cloud session from Copilot CLI](#starting-a-cloud-session-from-copilot-cli) and [AUTOTITLE](/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide?tool=jetbrains#running-a-session-in-a-cloud-sandbox).
 
 ## Choosing where Copilot runs
 
@@ -89,6 +92,10 @@ The `--cloud` option applies only to the session that you start with it. To run 
 
 When you come back to a session, it resumes with your files and in-progress work intact. While a session is stopped, the cloud sandbox keeps a snapshot of its state so you can pick up where you left off.
 
+## Inspecting and testing Copilot's work
+
+You can access the sandbox where Copilot works, so you can debug and test its changes like you would locally. Browse and transfer files, open a terminal to run commands, and forward ports to open the apps that Copilot runs in your browser. See [AUTOTITLE](/copilot/how-tos/cloud-and-local-sandboxes/inspecting-and-testing-copilots-work-in-a-cloud-sandbox).
+
 ## Isolation and network access
 
 Each cloud sandbox is isolated from your machine and from other sessions. Because the session doesn't run on your computer, the commands that Copilot runs in a cloud sandbox can't read or change the files on your computer.
@@ -96,6 +103,8 @@ Each cloud sandbox is isolated from your machine and from other sessions. Becaus
 Network access from a cloud sandbox follows the same firewall settings as Copilot cloud agent, including the recommended allowlist and any custom allowlist rules that organization or repository owners add. For more information, see [AUTOTITLE](/copilot/how-tos/copilot-on-github/customize-copilot/customize-the-firewall).
 
 If Copilot needs to reach a host that isn't on the allowlist, add the host to the allowlist, then start a new session. Allowlist changes don't apply to sessions that are already running.
+
+To let Copilot reach resources on your private network, such as internal package registries, connect cloud sandbox sessions to your Tailscale network. See [AUTOTITLE](/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/connect-to-a-private-network).
 
 ## Customizing a cloud sandbox session
 
@@ -116,6 +125,18 @@ If you a higher level of customization, you can register a Linux machine or code
 Cloud sandboxes use your existing Copilot authentication. You don't need to configure a separate cloud provider, manage API keys, or set up infrastructure.
 
 Cloud sandboxes don't have a separate access policy. If you get Copilot through an organization or enterprise, the **Copilot in the cloud** policy controls whether you can start sessions that run in a cloud sandbox. The policy is enabled by default. For information for administrators, see [AUTOTITLE](/copilot/how-tos/cloud-and-local-sandboxes/enabling-or-disabling-cloud-sandboxes-for-your-organization).
+
+## Sandbox sizes
+
+The size of a cloud sandbox sets how many vCPUs and how much memory a session gets. By default, cloud sandboxes use the Small size.
+
+| Size | vCPUs | Memory |
+| --- | --- | --- |
+| Small (default) | 2 | 8 GB |
+| Medium | 4 | 16 GB |
+| Large | 8 | 32 GB |
+
+Repository administrators can choose a different size for a repository, for example if its builds or tests need more resources. If a session works across multiple repositories, the sandbox uses the largest size that those repositories set. A new size applies to new sandboxes, and existing sandboxes keep their current size. Larger sizes cost more while a session is running, as described in [Billing](#billing). To change the size, see [AUTOTITLE](/copilot/how-tos/use-copilot-agents/cloud-agent/configuring-agent-settings#choosing-a-sandbox-size).
 
 ## Billing
 

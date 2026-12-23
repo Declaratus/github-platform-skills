@@ -55,6 +55,14 @@ With licenses assigned through organizations on Copilot Business or Copilot Ente
 
 For assignment instructions, see [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-access/grant-access) or [AUTOTITLE](/copilot/how-tos/administer-copilot/manage-for-organization/manage-access/grant-access).
 
+## Where users can use their license
+
+A Copilot license assigned by your organization or enterprise can be used in all repositories the user has access to, including their personal repositories and repositories in organizations outside your enterprise. You can't restrict an enterprise-granted license to repositories owned by your enterprise.
+
+Usage attributed to the user's license, including AI credit usage, is allocated to the organization or enterprise that **provided the license**, not the account that owns the repository where the usage occurred. Depending on your plan, usage may draw from an included pool before additional usage is billed. This usage can appear in your usage reports, including usage in repositories you don't own.
+
+A user can't have a personal Copilot plan and an organization- or enterprise-granted license on the same account. If you assign a license to a user with a paid personal plan, their personal plan is automatically canceled.
+
 ## Billing cycles
 
 You can add or remove seats during a billing cycle. The effect on billing and access depends on your plan and the action taken.
@@ -68,6 +76,8 @@ Removing a member's seat with **Remove access** retains their access until the e
 Billed users are calculated at the end of each billing cycle, based on the number of GitHub Copilot seats that are assigned. You can add or remove seats at any time during the billing cycle.
 
 When you add seats, you will be billed pro rata for those seats for the rest of the billing cycle. Included AI credits for the seats may also be prorated. If you pay by credit card or PayPal, you will need to pay a prorated amount upfront to cover the seats for the rest of the current billing cycle.
+
+The upfront prorated charge may be rounded. Any remaining balance, which may be as little as $0.01 USD for each seat purchase, is charged when billing is finalized at the end of the current billing cycle. On your invoice, this adjustment may appear as "GitHub Copilot Usage" alongside any additional usage charges.
 
 When you remove seats, billing for those seats continues until the end of the current billing cycle.
 
