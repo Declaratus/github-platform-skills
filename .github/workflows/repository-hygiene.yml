@@ -25,17 +25,31 @@ jobs:
       - name: Check SKILL.md paths
         run: python3 -m unittest discover -s build/tests -p test_skill_paths.py -v
 
+  workflow-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the proposed tree
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      # The image bundles shellcheck, so run: blocks are linted too.
+      - name: Lint workflows
+        run: >-
+          docker run --rm -v "$PWD:/repo:ro" -w /repo
+          rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667 -color
+
   # The org tier-oss-public ruleset requires this check by name. if: always() keeps
   # it from being skipped when a job above fails, since a skipped check counts as passing.
   ci-summary:
     name: ci-summary
-    needs: [generated-artifacts]
+    needs: [generated-artifacts, workflow-lint]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Verify required jobs succeeded
         env:
           GENERATED_ARTIFACTS: ${{ needs.generated-artifacts.result }}
+          WORKFLOW_LINT: ${{ needs.workflow-lint.result }}
         run: |
-          echo "generated-artifacts=$GENERATED_ARTIFACTS"
-          [ "$GENERATED_ARTIFACTS" = success ]
+          echo "generated-artifacts=$GENERATED_ARTIFACTS workflow-lint=$WORKFLOW_LINT"
+          [ "$GENERATED_ARTIFACTS" = success ] && [ "$WORKFLOW_LINT" = success ]

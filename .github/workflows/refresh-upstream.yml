@@ -100,5 +100,5 @@ jobs:
           else
             draft=$([ "$TESTS" = success ] || echo --draft)
             gh pr create --base main --head "$BRANCH" --title 'Refresh upstream references' \
-              --body-file .build-cache/pr-body.md $draft
+              --body-file .build-cache/pr-body.md ${draft:+"$draft"}
           fi
