@@ -31,7 +31,7 @@ Say which branch you used ("on GHES 3.20 and later..."), so the user can spot a 
 
 ## Check for newer changes
 
-The docs snapshot lags the product. For Enterprise Cloud and GHE.com, read `changelog.md` (next to this file) when the question is about recent features or preview vs GA status. It lists GitHub Changelog entries up to its build date and names the label feeds for anything later. Compare against `upstream_committed_at` in `references/SOURCE.json`.
+The docs snapshot lags the product. For Enterprise Cloud and GHE.com, read `changelog.md` (next to this file) when the question is about recent features or preview vs GA status. It lists GitHub Changelog entries up to its build date and names the feed and labels to check for anything later. Compare against `upstream_committed_at` in `references/SOURCE.json`.
 
 GHES release notes are not bundled (the local `release-notes.md` and `all-releases.md` are layout stubs). For known issues, deprecations, patch-level fixes or upgrade planning on a specific version, use the live pages:
 

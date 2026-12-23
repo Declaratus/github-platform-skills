@@ -3,47 +3,53 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list covers 2025-11-30 to 2026-12-01. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it. For anything after 2026-12-01, check the label feeds:
+This list was built on 2026-12-23 and starts at 2025-11-30. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
-- https://github.blog/changelog/label/projects-and-issues/feed/
+For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
-Older entries are on `?paged=2`, `?paged=3` and so on.
+The feed carries every label, 10 entries per page, with older entries on `?paged=2`, `?paged=3` and so on. Keep the items whose `changelog-label` category is one of these (the links are for a browser and show the current year only):
+
+- Projects and Issues: https://blog.github.com/changelog/?label=projects-and-issues
 
 | Date | Type | Entry |
 |---|---|---|
-| 2026-11-23 | New | [Issue statuses and repository boards are in public preview](https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview) |
-| 2026-11-11 | Improvement | [Issue types and fields are available for personal accounts](https://github.blog/changelog/2026-11-11-issue-types-and-fields-are-available-for-personal-accounts) |
-| 2026-10-28 | New | [Issue artifacts are now in public preview](https://github.blog/changelog/2026-10-28-issue-artifacts-are-now-in-public-preview) |
-| 2026-10-08 | Improvement | [Screen readers can navigate timelines as lists](https://github.blog/changelog/2026-10-08-screen-readers-can-navigate-timelines-as-lists) |
-| 2026-09-25 | Improvement | [Private saved views for repository issues and “Relates to” issue relationship is generally available](https://github.blog/changelog/2026-09-25-personal-saved-views-for-repository-issues-and-more) |
-| 2026-08-27 | Improvement | [Better label management on issues is generally available](https://github.blog/changelog/2026-08-27-label-archiving-is-generally-available) |
-| 2026-08-20 | Improvement | [Pinning saved views to the repository issues sidebar is generally available and more](https://github.blog/changelog/2026-08-20-pin-projects-views-and-milestones-to-the-repository-sidebar) |
-| 2026-08-10 | Deprecation | [Custom thread subscriptions are being deprecated](https://github.blog/changelog/2026-08-10-custom-thread-subscriptions-are-being-deprecated) |
-| 2026-08-07 | New | [“Relates to” issue relationship in public preview and multi-select fields is generally available](https://github.blog/changelog/2026-08-07-connecting-issues-and-multi-select-field-support) |
-| 2026-07-23 | Improvement | [Multi-select fields for Projects and Issues in public preview](https://github.blog/changelog/2026-07-23-multi-select-fields-for-projects-and-issues-in-public-preview) |
-| 2026-07-23 | New | [Agent automation controls in GitHub Issues in public preview](https://github.blog/changelog/2026-07-23-agent-automation-controls-in-github-issues-in-public-preview) |
-| 2026-07-16 | Improvement | [Advanced search for Projects is generally available](https://github.blog/changelog/2026-07-16-advanced-search-for-projects-is-generally-available) |
-| 2026-07-02 | New | [Issue fields are now generally available](https://github.blog/changelog/2026-07-02-issue-fields-are-now-generally-available) |
-| 2026-06-25 | New | [Saved views for repository issues – Public Preview and adjustable row heights in projects](https://github.blog/changelog/2026-06-25-saved-views-for-repository-issues-and-adjustable-row-heights-in-projects) |
-| 2026-06-18 | New | [Detecting Duplicate Issues – Public Preview and issue fields MCP support for GitHub Issues](https://github.blog/changelog/2026-06-18-duplicate-detection-and-issue-fields-mcp-support-for-github-issues) |
-| 2026-05-21 | New | [Issue fields are now in public preview for all organizations](https://github.blog/changelog/2026-05-21-issue-fields-are-now-in-public-preview-for-all-organizations) |
-| 2026-05-20 | New | [Semantic issue search in Copilot Chat](https://github.blog/changelog/2026-05-20-semantic-issue-search-in-copilot-chat) |
-| 2026-05-15 | Improvement | [Timestamp fields in GitHub Projects](https://github.blog/changelog/2026-05-15-timestamp-fields-in-github-projects) |
-| 2026-04-23 | New | [View and manage agent sessions from issues and projects](https://github.blog/changelog/2026-04-23-view-and-manage-agent-sessions-from-issues-and-projects) |
-| 2026-04-09 | Improvement | [Release information in issue sidebar and default values for project fields](https://github.blog/changelog/2026-04-09-release-info-in-issue-sidebar-and-project-defaults) |
-| 2026-04-02 | Improvement | [Improved search for GitHub Issues is now generally available](https://github.blog/changelog/2026-04-02-improved-search-for-github-issues-is-now-generally-available) |
-| 2026-03-30 | New | [Create issues from Slack with Copilot](https://github.blog/changelog/2026-03-30-create-issues-from-slack-with-copilot) |
-| 2026-03-26 | New | [Agent activity in GitHub Issues and Projects](https://github.blog/changelog/2026-03-26-agent-activity-in-github-issues-and-projects) |
-| 2026-03-19 | Improvement | [Hierarchy view in GitHub Projects is now generally available](https://github.blog/changelog/2026-03-19-hierarchy-view-in-github-projects-is-now-generally-available) |
-| 2026-03-12 | New | [Issue fields: Structured issue metadata is in public preview](https://github.blog/changelog/2026-03-12-issue-fields-structured-issue-metadata-is-in-public-preview) |
-| 2026-03-05 | Improvement | [Hierarchy view improvements and file uploads in issue forms](https://github.blog/changelog/2026-03-05-hierarchy-view-improvements-and-file-uploads-in-issue-forms) |
-| 2026-02-26 | Improvement | [Improved search on the issues dashboard](https://github.blog/changelog/2026-02-26-improved-search-on-the-issues-dashboard) |
-| 2026-02-19 | New | [GitHub Projects: Import items based on a query and hierarchy view improvements](https://github.blog/changelog/2026-02-19-github-projects-import-items-based-on-a-query-and-hierarchy-view-improvements) |
-| 2026-02-14 | Improvement | [Updated GitHub status page experience](https://github.blog/changelog/2026-02-13-updated-status-experience) |
-| 2026-02-13 | New | [GitHub Agentic Workflows are now in technical preview](https://github.blog/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview) |
-| 2026-02-05 | New | [Pinned comments on GitHub Issues](https://github.blog/changelog/2026-02-05-pinned-comments-on-github-issues) |
-| 2026-01-29 | New | [Improved search for GitHub Issues in public preview](https://github.blog/changelog/2026-01-29-improved-search-for-github-issues-in-public-preview) |
-| 2026-01-22 | Improvement | [Faster loading for GitHub Issues](https://github.blog/changelog/2026-01-22-faster-loading-for-github-issues) |
-| 2026-01-15 | New | [Hierarchy view now available in GitHub Projects](https://github.blog/changelog/2026-01-15-hierarchy-view-now-available-in-github-projects) |
-| 2025-12-18 | Improvement | [Assigning GitHub Copilot to an issue now adds you as an assignee](https://github.blog/changelog/2025-12-18-assigning-github-copilot-to-an-issue-now-adds-you-as-an-assignee) |
-| 2025-12-03 | Improvement | [Assign issues to Copilot using the API](https://github.blog/changelog/2025-12-03-assign-issues-to-copilot-using-the-api) |
+| 2026-12-21 | Improvement | [Issue timeline preview on by default and draft issue status](https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/) |
+| 2026-12-10 | Improvement | [Issue statuses and repository boards preview improvements](https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/) |
+| 2026-12-10 | New | [Issue artifacts are now generally available](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/) |
+| 2026-12-03 | New | [Focused issue timeline in public preview](https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/) |
+| 2026-11-23 | New | [Issue statuses and repository boards are in public preview](https://blog.github.com/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/) |
+| 2026-11-11 | Improvement | [Issue types and fields are available for personal accounts](https://blog.github.com/changelog/2026-11-11-issue-types-and-fields-are-available-for-personal-accounts/) |
+| 2026-10-28 | New | [Issue artifacts are now in public preview](https://blog.github.com/changelog/2026-10-28-issue-artifacts-are-now-in-public-preview/) |
+| 2026-10-08 | Improvement | [Screen readers can navigate timelines as lists](https://blog.github.com/changelog/2026-10-08-screen-readers-can-navigate-timelines-as-lists/) |
+| 2026-09-25 | Improvement | [Private saved views for repository issues and “Relates to” issue relationship is generally available](https://blog.github.com/changelog/2026-09-25-personal-saved-views-for-repository-issues-and-more/) |
+| 2026-08-27 | Improvement | [Better label management on issues is generally available](https://blog.github.com/changelog/2026-08-27-label-archiving-is-generally-available/) |
+| 2026-08-20 | Improvement | [Pinning saved views to the repository issues sidebar is generally available and more](https://blog.github.com/changelog/2026-08-20-pin-projects-views-and-milestones-to-the-repository-sidebar/) |
+| 2026-08-10 | Deprecation | [Custom thread subscriptions are being deprecated](https://blog.github.com/changelog/2026-08-10-custom-thread-subscriptions-are-being-deprecated/) |
+| 2026-08-07 | New | [“Relates to” issue relationship in public preview and multi-select fields is generally available](https://blog.github.com/changelog/2026-08-07-connecting-issues-and-multi-select-field-support/) |
+| 2026-07-23 | Improvement | [Multi-select fields for Projects and Issues in public preview](https://blog.github.com/changelog/2026-07-23-multi-select-fields-for-projects-and-issues-in-public-preview/) |
+| 2026-07-23 | New | [Agent automation controls in GitHub Issues in public preview](https://blog.github.com/changelog/2026-07-23-agent-automation-controls-in-github-issues-in-public-preview/) |
+| 2026-07-16 | Improvement | [Advanced search for Projects is generally available](https://blog.github.com/changelog/2026-07-16-advanced-search-for-projects-is-generally-available/) |
+| 2026-07-02 | New | [Issue fields are now generally available](https://blog.github.com/changelog/2026-07-02-issue-fields-are-now-generally-available/) |
+| 2026-06-25 | New | [Saved views for repository issues – Public Preview and adjustable row heights in projects](https://blog.github.com/changelog/2026-06-25-saved-views-for-repository-issues-and-adjustable-row-heights-in-projects/) |
+| 2026-06-18 | New | [Detecting Duplicate Issues – Public Preview and issue fields MCP support for GitHub Issues](https://blog.github.com/changelog/2026-06-18-duplicate-detection-and-issue-fields-mcp-support-for-github-issues/) |
+| 2026-05-21 | New | [Issue fields are now in public preview for all organizations](https://blog.github.com/changelog/2026-05-21-issue-fields-are-now-in-public-preview-for-all-organizations/) |
+| 2026-05-20 | New | [Semantic issue search in Copilot Chat](https://blog.github.com/changelog/2026-05-20-semantic-issue-search-in-copilot-chat/) |
+| 2026-05-15 | Improvement | [Timestamp fields in GitHub Projects](https://blog.github.com/changelog/2026-05-15-timestamp-fields-in-github-projects/) |
+| 2026-04-23 | New | [View and manage agent sessions from issues and projects](https://blog.github.com/changelog/2026-04-23-view-and-manage-agent-sessions-from-issues-and-projects/) |
+| 2026-04-09 | Improvement | [Release information in issue sidebar and default values for project fields](https://blog.github.com/changelog/2026-04-09-release-info-in-issue-sidebar-and-project-defaults/) |
+| 2026-04-02 | Improvement | [Improved search for GitHub Issues is now generally available](https://blog.github.com/changelog/2026-04-02-improved-search-for-github-issues-is-now-generally-available/) |
+| 2026-03-30 | New | [Create issues from Slack with Copilot](https://blog.github.com/changelog/2026-03-30-create-issues-from-slack-with-copilot/) |
+| 2026-03-26 | New | [Agent activity in GitHub Issues and Projects](https://blog.github.com/changelog/2026-03-26-agent-activity-in-github-issues-and-projects/) |
+| 2026-03-19 | Improvement | [Hierarchy view in GitHub Projects is now generally available](https://blog.github.com/changelog/2026-03-19-hierarchy-view-in-github-projects-is-now-generally-available/) |
+| 2026-03-12 | New | [Issue fields: Structured issue metadata is in public preview](https://blog.github.com/changelog/2026-03-12-issue-fields-structured-issue-metadata-is-in-public-preview/) |
+| 2026-03-05 | Improvement | [Hierarchy view improvements and file uploads in issue forms](https://blog.github.com/changelog/2026-03-05-hierarchy-view-improvements-and-file-uploads-in-issue-forms/) |
+| 2026-02-26 | Improvement | [Improved search on the issues dashboard](https://blog.github.com/changelog/2026-02-26-improved-search-on-the-issues-dashboard/) |
+| 2026-02-19 | New | [GitHub Projects: Import items based on a query and hierarchy view improvements](https://blog.github.com/changelog/2026-02-19-github-projects-import-items-based-on-a-query-and-hierarchy-view-improvements/) |
+| 2026-02-13 | Improvement | [Updated GitHub status page experience](https://blog.github.com/changelog/2026-02-13-updated-status-experience/) |
+| 2026-02-13 | New | [GitHub Agentic Workflows are now in technical preview](https://blog.github.com/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/) |
+| 2026-02-05 | New | [Pinned comments on GitHub Issues](https://blog.github.com/changelog/2026-02-05-pinned-comments-on-github-issues/) |
+| 2026-01-29 | New | [Improved search for GitHub Issues in public preview](https://blog.github.com/changelog/2026-01-29-improved-search-for-github-issues-in-public-preview/) |
+| 2026-01-22 | Improvement | [Faster loading for GitHub Issues](https://blog.github.com/changelog/2026-01-22-faster-loading-for-github-issues/) |
+| 2026-01-15 | New | [Hierarchy view now available in GitHub Projects](https://blog.github.com/changelog/2026-01-15-hierarchy-view-now-available-in-github-projects/) |
+| 2025-12-18 | Improvement | [Assigning GitHub Copilot to an issue now adds you as an assignee](https://blog.github.com/changelog/2025-12-18-assigning-github-copilot-to-an-issue-now-adds-you-as-an-assignee/) |
+| 2025-12-03 | Improvement | [Assign issues to Copilot using the API](https://blog.github.com/changelog/2025-12-03-assign-issues-to-copilot-using-the-api/) |

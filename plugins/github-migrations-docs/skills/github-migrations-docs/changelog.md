@@ -3,15 +3,18 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list covers 2025-11-30 to 2026-12-01. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it. For anything after 2026-12-01, check the label feeds:
+This list was built on 2026-12-23 and starts at 2025-11-30. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
-- https://github.blog/changelog/label/enterprise-management-tools/feed/
+For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
-Older entries are on `?paged=2`, `?paged=3` and so on.
+The feed carries every label, 10 entries per page, with older entries on `?paged=2`, `?paged=3` and so on. Keep the items whose `changelog-label` category is one of these (the links are for a browser and show the current year only):
+
+- Enterprise Management Tools: https://blog.github.com/changelog/?label=enterprise-management-tools
 
 | Date | Type | Entry |
 |---|---|---|
-| 2026-11-19 | New | [Enterprise Live Migrations from Azure DevOps generally available](https://github.blog/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available) |
-| 2026-09-01 | New | [Enterprise Live Migrations from GHES to ghe.com generally available](https://github.blog/changelog/2026-09-01-enterprise-live-migrations-from-ghes-to-ghe-com-generally-available) |
-| 2026-08-03 | New | [Migrate from GitLab to GitHub with GitHub Enterprise Importer](https://github.blog/changelog/2026-08-03-migrate-from-gitlab-to-github-with-github-enterprise-importer) |
-| 2026-05-07 | New | [Enterprise Live Migrations is now in public preview](https://github.blog/changelog/2026-05-07-enterprise-live-migrations-is-now-in-public-preview) |
+| 2026-12-16 | Improvement | [New IP ranges for GitHub Enterprise Importer](https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/) |
+| 2026-11-19 | New | [Enterprise Live Migrations from Azure DevOps generally available](https://blog.github.com/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available/) |
+| 2026-09-01 | New | [Enterprise Live Migrations from GHES to ghe.com generally available](https://blog.github.com/changelog/2026-09-01-enterprise-live-migrations-from-ghes-to-ghe-com-generally-available/) |
+| 2026-08-03 | New | [Migrate from GitLab to GitHub with GitHub Enterprise Importer](https://blog.github.com/changelog/2026-08-03-migrate-from-gitlab-to-github-with-github-enterprise-importer/) |
+| 2026-05-07 | New | [Enterprise Live Migrations is now in public preview](https://blog.github.com/changelog/2026-05-07-enterprise-live-migrations-is-now-in-public-preview/) |
