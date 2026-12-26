@@ -3,9 +3,9 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list was built on 2026-12-23 and starts at 2026-08-25. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
+This list was built on 2026-12-26 and starts at 2026-08-25. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
-For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
+For anything dated 2026-12-25 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
 The feed carries every label, 10 entries per page, with older entries on `?paged=2`, `?paged=3` and so on. Keep the items whose `changelog-label` category is one of these (the links are for a browser and show the current year only):
 
