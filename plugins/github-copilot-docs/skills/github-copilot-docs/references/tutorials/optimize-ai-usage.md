@@ -41,18 +41,13 @@ See [AUTOTITLE](/copilot/reference/ai-models/supported-models#models-with-extend
 
 Copilot Fusion evaluates each task and uses capability signals for reasoning, code generation, debugging, and tool use, to select the most efficient execution pattern that meets the quality bar for your chosen effort level. Execution patterns either choose a single best model for the task or use multiple models to do review passes for the best result for your task.
 
-Selecting an effort level lets you prioritize the quality, cost, and capability tradeoffs that the system prioritizes for each prompt. There are three effort levels you can choose from: 
+Selecting an effort level lets you prioritize the quality, cost, and capability tradeoffs that the system prioritizes for each prompt. There are three effort levels you can choose from:
 
 * **Fusion Standard**: Balances cost, quality, and latency.
 * **Fusion High**: Balanced orchestration with moderate token savings.
-* **Fusion Max**: Frontier capability while still considering token efficiency. 
+* **Fusion Max**: Frontier capability while still considering token efficiency.
 
 Copilot Fusion keeps your main conversation on the same model whenever possible, so the conversation continues to benefit from cached tokens. Models that assist, such as a reviewer, receive only the context they need. To understand more about why this matters, see [4. Preserve the cache](#4-preserve-the-cache).
-
-<!-- expires 2026-12-31 -->
-> [!NOTE]
-> Through December 31, 2026, users on paid Copilot plans receive a 30% discount on model costs when using Copilot Fusion.
-<!-- end expires 2026-12-31 -->
 
 For more information, see [AUTOTITLE](/copilot/concepts/models/copilot-fusion).
 

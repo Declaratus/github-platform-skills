@@ -19,11 +19,6 @@ category:
   - Move review earlier and make it smarter
 ---
 
-<!-- expires 2026-12-31 -->
-> [!NOTE]
-> Through December 31, 2026, automatic Copilot code reviews run with Adaptive effort will receive a 30% discount. [Terms](http://gh.io/ccr-holiday-promotion-2026) apply.
-<!-- end expires 2026-12-31 -->
-
 ## Introduction
 
 Copilot code review reviews code written in any language, and provides feedback. It reviews your code from multiple angles to identify issues and suggest fixes. You can apply suggested changes with a couple of clicks.
@@ -127,11 +122,6 @@ If you choose Adaptive as the review effort level, Copilot selects Lite, Balance
 Repository and organization administrators can set the default review effort level for automatic code reviews. For configuration steps, see [AUTOTITLE](/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review#customizing-copilot-code-review-1).
 
 ## Code review usage and billing
-
-<!-- expires 2026-12-31 -->
-> [!NOTE]
-> Through December 31, 2026, automatic Copilot code reviews run with Adaptive effort will receive a 30% discount. [Terms](http://gh.io/ccr-holiday-promotion-2026) apply.
-<!-- end expires 2026-12-31 -->
 
 Each time Copilot reviews a pull request or reviews code in your IDE, the interaction consumes AI credits. The amount depends on the model used and the number of tokens processed.
 
