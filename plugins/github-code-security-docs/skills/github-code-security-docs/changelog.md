@@ -3,9 +3,9 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list was built on 2026-12-23 and starts at 2026-06-26. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
+This list was built on 2027-01-02 and starts at 2026-07-04. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
-For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
+For anything dated 2027-01-01 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
 The feed carries every label, 10 entries per page, with older entries on `?paged=2`, `?paged=3` and so on. Keep the items whose `changelog-label` category is one of these (the links are for a browser and show the current year only):
 
@@ -14,6 +14,7 @@ The feed carries every label, 10 entries per page, with older entries on `?paged
 
 | Date | Type | Entry |
 |---|---|---|
+| 2026-12-26 | Improvement | [Secret scanning adds Anthropic and Baseten detectors](https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/) |
 | 2026-12-23 | Improvement | [Secret scanning adds CrowdStrike and GoDaddy detectors](https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/) |
 | 2026-12-22 | Improvement | [Secret scanning adds a detector for Confluent](https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/) |
 | 2026-12-22 | Improvement | [Public monitoring adds alerts for generic patterns](https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/) |
@@ -161,11 +162,3 @@ The feed carries every label, 10 entries per page, with older entries on `?paged
 | 2026-07-08 | New | [Innersource security advisories are generally available](https://blog.github.com/changelog/2026-07-08-innersource-security-advisories-are-generally-available/) |
 | 2026-07-08 | Deprecation | [npm install-time security and GAT bypass2fa deprecation](https://blog.github.com/changelog/2026-07-08-npm-install-time-security-and-gat-bypass2fa-deprecation/) |
 | 2026-07-07 | New | [Secret scanning extended metadata and multipart validation](https://blog.github.com/changelog/2026-07-07-secret-scanning-extended-metadata-and-multipart-validation/) |
-| 2026-07-01 | New | [Secret scanning public monitoring for enterprises](https://blog.github.com/changelog/2026-07-01-secret-scanning-public-monitoring-for-enterprises/) |
-| 2026-07-01 | Improvement | [Secret scanning adds validators for Asana, IBM, and MessageBird](https://blog.github.com/changelog/2026-07-01-secret-scanning-adds-validators-for-asana-ibm-and-messagebird/) |
-| 2026-06-30 | Improvement | [GitHub code coverage merge protection for pull requests](https://blog.github.com/changelog/2026-06-30-github-code-coverage-merge-protection-for-pull-requests/) |
-| 2026-06-30 | New | [Open source license compliance is in public preview](https://blog.github.com/changelog/2026-06-30-open-source-license-compliance-is-in-public-preview/) |
-| 2026-06-30 | Improvement | [Dependabot no longer infers .npmrc](https://blog.github.com/changelog/2026-06-30-dependabot-no-longer-infers-npmrc/) |
-| 2026-06-30 | Improvement | [Upcoming cloud data retention policy for closed security alerts](https://blog.github.com/changelog/2026-06-30-cloud-data-retention-policy-for-closed-security-alerts/) |
-| 2026-06-30 | Deprecation | [Upcoming access restrictions to public API endpoints and UI views](https://blog.github.com/changelog/2026-06-30-upcoming-access-restrictions-to-public-api-endpoints-and-ui-views/) |
-| 2026-06-26 | Improvement | [Read-only Actions cache for untrusted triggers](https://blog.github.com/changelog/2026-06-26-read-only-actions-cache-for-untrusted-triggers/) |

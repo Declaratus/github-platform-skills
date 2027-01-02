@@ -3,9 +3,9 @@
 
 github/docs does not carry the GitHub Changelog. The bundled `references/` tree is a snapshot (see `upstream_committed_at` in `references/SOURCE.json`), and features often ship, change status or get renamed before the docs catch up.
 
-This list was built on 2026-12-23 and starts at 2026-08-25. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
+This list was built on 2027-01-02 and starts at 2026-09-02. Where an entry and the docs disagree, the newer dated source wins; say which one you used and read the linked entry for scope and limits before relying on it.
 
-For anything dated 2026-12-22 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
+For anything dated 2027-01-01 or later, also check the changelog feed, because the last two days here may be incomplete: https://blog.github.com/changelog/feed/
 
 The feed carries every label, 10 entries per page, with older entries on `?paged=2`, `?paged=3` and so on. Keep the items whose `changelog-label` category is one of these (the links are for a browser and show the current year only):
 
@@ -87,11 +87,3 @@ The feed carries every label, 10 entries per page, with older entries on `?paged
 | 2026-09-08 | New | [New customer portal help.github.com](https://blog.github.com/changelog/2026-09-08-new-customer-portal-help-github-com/) |
 | 2026-09-03 | New | [Reopening Copilot Business and Enterprise signups](https://blog.github.com/changelog/2026-09-03-reopening-copilot-business-and-enterprise-signups/) |
 | 2026-09-02 | Improvement | [Enterprise-managed settings support any default model](https://blog.github.com/changelog/2026-09-02-enterprise-managed-settings-support-any-default-model/) |
-| 2026-09-01 | New | [Enterprise Live Migrations from GHES to ghe.com generally available](https://blog.github.com/changelog/2026-09-01-enterprise-live-migrations-from-ghes-to-ghe-com-generally-available/) |
-| 2026-09-01 | Improvement | [Set an expiration date for individual user budgets](https://blog.github.com/changelog/2026-09-01-set-an-expiration-date-for-individual-user-budgets/) |
-| 2026-08-31 | Improvement | [Copilot model access update for GitHub Team plans](https://blog.github.com/changelog/2026-08-31-copilot-model-access-update-for-github-team-plans/) |
-| 2026-08-26 | Improvement | [Enterprise-managed settings now support autoUpdate for plugin marketplaces](https://blog.github.com/changelog/2026-08-26-enterprise-managed-settings-now-support-autoupdate-for-plugin-marketplaces/) |
-| 2026-08-26 | Improvement | [Global model policy generally available](https://blog.github.com/changelog/2026-08-26-global-model-policy-generally-available/) |
-| 2026-08-26 | New | [GitHub Apps can now access enterprise billing data](https://blog.github.com/changelog/2026-08-26-github-apps-can-now-access-enterprise-billing-data/) |
-| 2026-08-25 | Improvement | [Rule insights dashboard generally available](https://blog.github.com/changelog/2026-08-25-rule-insights-dashboard-generally-available/) |
-| 2026-08-25 | Improvement | [Push rules in rulesets now support path exceptions](https://blog.github.com/changelog/2026-08-25-push-rules-in-rulesets-now-support-path-exceptions/) |
